@@ -7,7 +7,7 @@ if [ -x .venv/bin/python ] &&
   PYTHON=.venv/bin/python
 else
   PYTHON=""
-  for candidate in python3.13 python3.12 python3.11 python3; do
+  for candidate in python3.13 python3.12 python3.11 python3 ../.venv/bin/python; do
     if command -v "$candidate" >/dev/null 2>&1 &&
        "$candidate" -c 'import sys; raise SystemExit(sys.version_info < (3, 11))' 2>/dev/null; then
       PYTHON="$candidate"
