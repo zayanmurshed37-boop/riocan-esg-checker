@@ -324,6 +324,10 @@ with tab_gap:
         guidance = comparison_result["guidance"]
         comparison = comparison_result["comparison"]
         st.info(f"{comparison_result['mode']} · {guidance['stage']} · Published {guidance['published']}")
+        if comparison_result.get("model"):
+            st.caption(f"Checked {comparison_result.get('checked', 'earlier')} · "
+                       f"OpenRouter model {comparison_result['model']} · "
+                       f"Prompt {comparison_result.get('prompt_version', 'earlier')}")
         st.markdown(f"**What changed:** {guidance['change']}")
         st.markdown(f"[Open official guidance]({guidance['url']}) · {guidance['publisher']}")
         if guidance.get("source_location"):

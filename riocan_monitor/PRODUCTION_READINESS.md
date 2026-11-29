@@ -17,6 +17,7 @@ The class documents require the zipped folder and setup instructions, and say a 
 ## Current state
 
 - The ESG Report, Supplement, and linked Annual Report passages are indexed; the saved baseline resolves 36 cited RioCan locations. Two prepared guidance examples work offline. These are demonstrations, not a measured operational accuracy result.
+- A [dated Live GRESB smoke test](testing/ESG_LIVE_SMOKE_TEST.md) completed on 2026-11-29: the official PDF was extracted, the change was compared against RioCan's public disclosures, and all three cited RioCan locations resolved. This is one case, not an ESG accuracy score.
 - Live AI comparison currently requires a local OpenRouter key in `.env`; the distributable ZIP intentionally excludes that secret. Without a key, Sample mode and the new public-disclosure keyword search work, but fresh **AI** comparisons do not. A recipient can still investigate a new guidance topic by pasting its wording into the no-AI search and opening the returned RioCan source passages.
 - The app runs on localhost with local SQLite/JSON state and no login. That fits a single-user ZIP. A public hosted service would require extra access, abuse, cost, and storage controls.
 - The citation audit checks addresses and nonempty content only. It cannot determine whether a passage supports a full standard requirement. An AI-only evaluation can improve the screen but cannot turn it into certified compliance advice.

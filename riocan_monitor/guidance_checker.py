@@ -15,7 +15,7 @@ CHECKS_PATH = os.path.join(os.path.dirname(DB_PATH), "guidance_checks.json")
 REVIEWS_PATH = os.path.join(os.path.dirname(DB_PATH), "guidance_reviews.json")
 REVIEW_STATUSES = ("Not reviewed", "Needs follow-up", "Confirmed action", "Dismissed")
 OFFICIAL_HOSTS = ("frascanada.ca", "ifrs.org", "osc.ca", "gresb.com")
-PROMPT_VERSION = "2026-11-28-reit-relevance-1"
+PROMPT_VERSION = "2026-11-29-framework-applicability-2"
 REFERENCE_GUIDANCE = {
     "url": "https://www.frascanada.ca/en/sustainability/projects/amendments-csds2-ghg-emissions/in-brief-amendments-csds2-amendments-ghg-emissions",
     "title": "Proposed amendments to CSDS 2: GHG emissions disclosures",
@@ -52,6 +52,8 @@ Return only JSON with keys:
 COMPARE_PROMPT = """Screen a change in public ESG reporting guidance against RioCan's public disclosure passages.
 This is a research aid, not a legal compliance determination. A passage missing from this selection is not
 proof that RioCan omitted the disclosure. Distinguish a proposed change from a final requirement.
+For GRESB guidance, describe any effect on a GRESB submission as conditional on participation and
+the relevant assets. Do not call a framework update binding on RioCan or imply a legal obligation.
 
 GUIDANCE: {change}
 STAGE: {stage}
@@ -172,7 +174,10 @@ def compare_monitored_update(item):
     key = _source_id(url)
     if (key in cache and cache[key].get("source_hash") == source_hash and
             cache[key].get("disclosure_stamp") == disclosure_stamp):
-        return cache[key]["result"]
+        result = cache[key]["result"]
+        result.setdefault("model", AI_MODEL)
+        result.setdefault("prompt_version", PROMPT_VERSION)
+        return result
 
     change = _ask_ai(EXTRACT_PROMPT.format(
         title=item["title"], publisher=item.get("outlet") or "official source",
@@ -219,7 +224,8 @@ def compare_monitored_update(item):
                                       (f"#page={passages[index]['page']}" if passages[index].get("page") else "")}
                               for index in selected],
         }
-    result = {"id": key, "mode": "Live", "guidance": guidance, "comparison": comparison,
+    result = {"id": key, "mode": "Live", "model": AI_MODEL, "prompt_version": PROMPT_VERSION,
+              "guidance": guidance, "comparison": comparison,
               "checked": datetime.now().astimezone().isoformat(timespec="minutes")}
     cache[key] = {"source_hash": source_hash, "disclosure_stamp": disclosure_stamp, "result": result}
     _write_json(CHECKS_PATH, cache)
