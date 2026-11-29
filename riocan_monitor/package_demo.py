@@ -5,9 +5,10 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 PROJECT = Path(__file__).resolve().parent
 DEFAULT_OUTPUT = PROJECT.parent / "output" / "riocan_monitor_presentation.zip"
-EXCLUDED_DIRS = {".venv", "__pycache__", ".git", ".pytest_cache"}
+EXCLUDED_DIRS = {".venv", "__pycache__", ".git", ".pytest_cache", "digests"}
 EXCLUDED_FILES = {".env", ".DS_Store", "guidance_reviews.json", "guidance_checks.json",
-                  "last_gap_check.json", "annual_refresh_progress.json"}
+                  "last_gap_check.json", "annual_refresh_progress.json", "last_run.json",
+                  "monitor.db", "evaluate_log.txt"}
 
 
 def included(path):
@@ -25,10 +26,10 @@ def package(output):
     temporary.replace(output)
     with ZipFile(output) as archive:
         names = archive.namelist()
-        if (not names or any(name.endswith("/.env") for name in names) or
+        if (not names or any(name.endswith("/.env") or name.endswith("/monitor.db") for name in names) or
                 not any(name.endswith("/data/report_index.json") for name in names) or
                 not any(name.endswith("/sample_data/saved_live_gap_check.json") for name in names)):
-            raise RuntimeError("Presentation ZIP is missing its index or saved screening result, or contains a credential file")
+            raise RuntimeError("Presentation ZIP is missing its index or saved screening result, or contains local state")
     return len(names)
 
 

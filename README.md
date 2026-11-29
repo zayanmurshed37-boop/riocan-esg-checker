@@ -2,6 +2,8 @@
 
 The working prototype is in [`riocan_monitor/`](riocan_monitor/). The four course PDFs are preserved in [`project_requirements/`](project_requirements/). Treat those PDFs as the project specification; the code's own README describes the current implementation. The prototype also includes RioCan's public 2026 ESG Supplement so the checker can search it alongside the ESG Report.
 
+For a ready-to-unzip copy, download the ZIP from the [latest GitHub release](https://github.com/zayanmurshed37-boop/riocan-esg-checker/releases/latest). The repository and release are private; access requires the owner's GitHub account or an invitation.
+
 ## Run the prototype
 
 From `riocan_monitor/`, create a Python 3.11+ virtual environment, install `requirements.txt`, and start Streamlit:
