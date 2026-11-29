@@ -1,0 +1,165 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "batches": [
+    {
+      "batch": "1-5",
+      "cases": [
+        {
+          "id": 1,
+          "status": "Partial",
+          "reason": "The ESG Report (P9) states there is proper oversight and accountability with escalation to executive leadership for high risks, indicating board and management roles. However, the Supplement (T9-10) points to the Annual Report for detailed descriptions, which are not included here, leaving some elements unestablished.",
+          "source_ids": [
+            "P9",
+            "T9-10"
+          ],
+          "limitation": "Key detailed descriptions of board and management roles are only referenced in the Annual Report, which is outside the provided excerpts."
+        },
+        {
+          "id": 2,
+          "status": "Partial",
+          "reason": "The ESG Report (P9) describes identified physical climate risks and a framework to manage them, linking to business and strategy impacts. However, detailed descriptions of risks and opportunities over time and their impacts are referenced only in the Annual Report (T11-12), which is not provided.",
+          "source_ids": [
+            "P9",
+            "T11-12"
+          ],
+          "limitation": "The Annual Report references contain critical details on climate risks/opportunities and impacts but are not included in the excerpts."
+        },
+        {
+          "id": 3,
+          "status": "Partial",
+          "reason": "The ESG Report (P9) describes use of a third-party climate risk tool analyzing risks through 2050 under a high-emissions scenario and mentions plans to integrate assessments into asset lifecycle. The Supplement (T13) references the Annual Report for scenario resilience, which is not provided, leaving the 2°C or lower scenario consideration unconfirmed.",
+          "source_ids": [
+            "P9",
+            "T13"
+          ],
+          "limitation": "Scenario analysis for a 2°C or lower scenario is only referenced in the Annual Report, not included here."
+        },
+        {
+          "id": 4,
+          "status": "Covered",
+          "reason": "The ESG Report (P9, P10) outlines RioCan’s climate strategy objectives and specific initiatives to reduce emissions, including energy efficiency projects and REC purchases. The Supplement (C16-19) provides explicit near- and long-term GHG reduction targets and net-zero commitment.",
+          "source_ids": [
+            "P9",
+            "P10",
+            "C16-19"
+          ],
+          "limitation": "While targets and initiatives are clear, detailed implementation plans or timelines beyond 2025 initiatives are limited."
+        },
+        {
+          "id": 5,
+          "status": "Covered",
+          "reason": "The ESG Report (P9) provides a detailed description of the Physical Climate Risk Framework, including identification, assessment using a third-party tool, management processes, and integration plans into asset lifecycle. The Supplement (T14-16) references the Annual Report for further details but the ESG excerpt alone sufficiently covers the process.",
+          "source_ids": [
+            "P9",
+            "T14-16"
+          ],
+          "limitation": "Further integration details are referenced in the Annual Report but the provided excerpt already covers key elements."
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2278,
+        "completion_tokens": 643,
+        "total_tokens": 2921,
+        "cost": 0.00194,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00194,
+          "upstream_inference_prompt_cost": 0.0009112,
+          "upstream_inference_completions_cost": 0.0010288
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    {
+      "batch": "6-10",
+      "cases": [
+        {
+          "id": 6,
+          "status": "Covered",
+          "reason": "The excerpts provide clear evidence of RioCan's Scope 1 and Scope 2 GHG emissions data, boundary approach, and accounting practices aligned with the GHG Protocol.",
+          "source_ids": [
+            "C22",
+            "C37-41"
+          ],
+          "limitation": "The data is limited to 2019, 2024, and 2025 with no detailed methodology beyond boundary consolidation."
+        },
+        {
+          "id": 7,
+          "status": "Covered",
+          "reason": "RioCan discloses Scope 3 emissions measurement approach for downstream-leased assets and provides quantitative Scope 3 emissions data for multiple years.",
+          "source_ids": [
+            "C8",
+            "C33",
+            "C37-42"
+          ],
+          "limitation": "Scope 3 coverage is limited to select categories (downstream-leased assets) and does not clarify full Scope 3 categories."
+        },
+        {
+          "id": 8,
+          "status": "Covered",
+          "reason": "The excerpts include explicit near-term and long-term climate-related targets for Scope 1, 2, and 3 emissions reductions with base years and progress data.",
+          "source_ids": [
+            "C16-19",
+            "C37-42"
+          ],
+          "limitation": "Progress data is limited to emissions figures without explicit narrative on progress or challenges."
+        },
+        {
+          "id": 9,
+          "status": "Partial",
+          "reason": "Energy and water consumption metrics are disclosed with portfolio-level data and some SASB indicators, but tenant sustainability metrics such as sub-metering are not tracked or reported.",
+          "source_ids": [
+            "E45",
+            "E67",
+            "E159",
+            "E168"
+          ],
+          "limitation": "Tenant-level sustainability data is missing, limiting full coverage of tenant sustainability metrics."
+        },
+        {
+          "id": 10,
+          "status": "Review needed",
+          "reason": "RioCan references use of the GHG Protocol for emissions accounting, while CSSB proposes a conditional exception for alternative frameworks effective 2028. The proposal is not yet a current obligation.",
+          "source_ids": [
+            "G",
+            "C22"
+          ],
+          "limitation": "The proposal is forward-looking and conditional; RioCan's current compliance or future plans relative to this are not disclosed."
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 2063,
+        "completion_tokens": 507,
+        "total_tokens": 2570,
+        "cost": 0.0016364,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0016364,
+          "upstream_inference_prompt_cost": 0.0008252,
+          "upstream_inference_completions_cost": 0.0008112
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  ]
+}

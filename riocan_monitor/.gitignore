@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/guidance_checks.json
+data/guidance_reviews.json
+data/last_gap_check.json

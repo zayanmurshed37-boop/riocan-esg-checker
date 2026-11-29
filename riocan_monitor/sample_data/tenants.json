@@ -1,0 +1,432 @@
+{
+  "source": "RioCan Third Quarter 2026 Report to Unitholders (MD&A), p. 13, 'Top 30 Commercial Tenants' as at September 30, 2026 – % of annualized contractual gross rent, locations, NLA, remaining lease term; brands from RioCan's footnotes",
+  "source_url": "https://s29.q4cdn.com/937534249/files/content_files/REI-Q3-2026-Report-to-Unitholders.pdf",
+  "note": "'brands' = tenant name and brands listed in RioCan's own footnotes (for ranks 11-30, names chosen to avoid false matches, e.g. 'Staples Canada' not 'staples'). 'team_aliases' = names added by our team, shown separately when used. Top 30 = 43.6% of rent.",
+  "tenants": [
+    {
+      "rank": 1,
+      "name": "Canadian Tire Corporation",
+      "rent_pct": 4.9,
+      "locations": 54,
+      "nla_k_sqft": 1822,
+      "lease_term_yrs": 7.4,
+      "brands": [
+        "Canadian Tire",
+        "PartSource",
+        "Mark's",
+        "Sport Chek",
+        "Sports Experts",
+        "National Sports",
+        "Atmosphere",
+        "Party City"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 2,
+      "name": "The TJX Companies, Inc.",
+      "rent_pct": 4.4,
+      "locations": 63,
+      "nla_k_sqft": 1841,
+      "lease_term_yrs": 5.6,
+      "brands": [
+        "TJX",
+        "Winners",
+        "HomeSense",
+        "Marshalls"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 3,
+      "name": "Loblaws/Shoppers Drug Mart",
+      "rent_pct": 4.2,
+      "locations": 55,
+      "nla_k_sqft": 1400,
+      "lease_term_yrs": 8.2,
+      "brands": [
+        "Loblaws",
+        "Shoppers Drug Mart",
+        "No Frills",
+        "Fortinos",
+        "Zehrs Markets",
+        "Joe Fresh",
+        "Maxi",
+        "T&T Supermarket"
+      ],
+      "team_aliases": [
+        "Loblaw",
+        "Real Canadian Superstore"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Metro/Jean Coutu",
+      "rent_pct": 2.6,
+      "locations": 34,
+      "nla_k_sqft": 1315,
+      "lease_term_yrs": 8.0,
+      "brands": [
+        "Metro",
+        "Jean Coutu",
+        "Super C",
+        "Loeb",
+        "Food Basics",
+        "Adonis"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 5,
+      "name": "Cineplex",
+      "rent_pct": 2.3,
+      "locations": 14,
+      "nla_k_sqft": 808,
+      "lease_term_yrs": 3.8,
+      "brands": [
+        "Cineplex",
+        "Galaxy Cinemas"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 6,
+      "name": "Dollarama",
+      "rent_pct": 2.0,
+      "locations": 70,
+      "nla_k_sqft": 699,
+      "lease_term_yrs": 6.7,
+      "brands": [
+        "Dollarama"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 7,
+      "name": "Sobeys/Safeway",
+      "rent_pct": 1.9,
+      "locations": 23,
+      "nla_k_sqft": 813,
+      "lease_term_yrs": 10.3,
+      "brands": [
+        "Sobeys",
+        "Safeway",
+        "Farm Boy",
+        "Longo's",
+        "FreshCo"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 8,
+      "name": "Walmart",
+      "rent_pct": 1.9,
+      "locations": 11,
+      "nla_k_sqft": 1399,
+      "lease_term_yrs": 4.9,
+      "brands": [
+        "Walmart"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 9,
+      "name": "Shopify",
+      "rent_pct": 1.5,
+      "locations": 2,
+      "nla_k_sqft": 275,
+      "lease_term_yrs": 9.7,
+      "brands": [
+        "Shopify"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 10,
+      "name": "GoodLife Fitness",
+      "rent_pct": 1.4,
+      "locations": 23,
+      "nla_k_sqft": 542,
+      "lease_term_yrs": 8.2,
+      "brands": [
+        "GoodLife Fitness",
+        "GoodLife"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 11,
+      "name": "Michaels",
+      "rent_pct": 1.4,
+      "locations": 22,
+      "nla_k_sqft": 481,
+      "lease_term_yrs": 7.9,
+      "brands": [
+        "Michaels Stores",
+        "Michaels Canada",
+        "Michaels craft"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 12,
+      "name": "Recipe Unlimited",
+      "rent_pct": 1.3,
+      "locations": 61,
+      "nla_k_sqft": 301,
+      "lease_term_yrs": 6.5,
+      "brands": [
+        "Recipe Unlimited",
+        "Montana's",
+        "Harvey's",
+        "Swiss Chalet",
+        "Kelseys",
+        "The Keg",
+        "East Side Mario's"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 13,
+      "name": "Staples/Business Depot",
+      "rent_pct": 1.2,
+      "locations": 23,
+      "nla_k_sqft": 470,
+      "lease_term_yrs": 5.1,
+      "brands": [
+        "Staples Canada",
+        "Business Depot",
+        "Staples store",
+        "Staples stores"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 14,
+      "name": "TD Bank",
+      "rent_pct": 1.1,
+      "locations": 41,
+      "nla_k_sqft": 198,
+      "lease_term_yrs": 4.6,
+      "brands": [
+        "TD Bank",
+        "Toronto-Dominion"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 15,
+      "name": "PetSmart",
+      "rent_pct": 1.1,
+      "locations": 23,
+      "nla_k_sqft": 353,
+      "lease_term_yrs": 7.4,
+      "brands": [
+        "PetSmart"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 16,
+      "name": "Value Village",
+      "rent_pct": 1.0,
+      "locations": 16,
+      "nla_k_sqft": 405,
+      "lease_term_yrs": 7.7,
+      "brands": [
+        "Value Village",
+        "Savers Value Village"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 17,
+      "name": "Rona Inc.",
+      "rent_pct": 0.9,
+      "locations": 6,
+      "nla_k_sqft": 780,
+      "lease_term_yrs": 4.0,
+      "brands": [
+        "RONA",
+        "Rona Inc"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 18,
+      "name": "Chapters/Indigo",
+      "rent_pct": 0.9,
+      "locations": 13,
+      "nla_k_sqft": 274,
+      "lease_term_yrs": 5.4,
+      "brands": [
+        "Indigo Books",
+        "Chapters Indigo",
+        "Chapters/Indigo",
+        "Indigo Books & Music"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 19,
+      "name": "Bank Of Montreal",
+      "rent_pct": 0.8,
+      "locations": 29,
+      "nla_k_sqft": 157,
+      "lease_term_yrs": 5.0,
+      "brands": [
+        "Bank of Montreal",
+        "BMO"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 20,
+      "name": "Royal Bank Of Canada",
+      "rent_pct": 0.8,
+      "locations": 15,
+      "nla_k_sqft": 125,
+      "lease_term_yrs": 10.6,
+      "brands": [
+        "Royal Bank of Canada",
+        "RBC"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 21,
+      "name": "Restaurant Brands International",
+      "rent_pct": 0.7,
+      "locations": 59,
+      "nla_k_sqft": 139,
+      "lease_term_yrs": 6.7,
+      "brands": [
+        "Restaurant Brands International",
+        "Tim Hortons",
+        "Burger King",
+        "Popeyes",
+        "Firehouse Subs"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 22,
+      "name": "DSW/The Shoe Company",
+      "rent_pct": 0.7,
+      "locations": 27,
+      "nla_k_sqft": 209,
+      "lease_term_yrs": 3.9,
+      "brands": [
+        "DSW",
+        "The Shoe Company",
+        "Designer Shoe Warehouse"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 23,
+      "name": "Liquor Control Board of Ontario (LCBO)",
+      "rent_pct": 0.7,
+      "locations": 21,
+      "nla_k_sqft": 177,
+      "lease_term_yrs": 6.3,
+      "brands": [
+        "LCBO",
+        "Liquor Control Board of Ontario"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 24,
+      "name": "Leon's/The Brick",
+      "rent_pct": 0.6,
+      "locations": 8,
+      "nla_k_sqft": 226,
+      "lease_term_yrs": 4.1,
+      "brands": [
+        "Leon's",
+        "The Brick"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 25,
+      "name": "LA Fitness",
+      "rent_pct": 0.6,
+      "locations": 6,
+      "nla_k_sqft": 265,
+      "lease_term_yrs": 10.6,
+      "brands": [
+        "LA Fitness"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 26,
+      "name": "Best Buy",
+      "rent_pct": 0.6,
+      "locations": 9,
+      "nla_k_sqft": 217,
+      "lease_term_yrs": 4.0,
+      "brands": [
+        "Best Buy"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 27,
+      "name": "The Bank Of Nova Scotia",
+      "rent_pct": 0.6,
+      "locations": 22,
+      "nla_k_sqft": 113,
+      "lease_term_yrs": 3.3,
+      "brands": [
+        "Scotiabank",
+        "Bank of Nova Scotia"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 28,
+      "name": "Gap Inc.",
+      "rent_pct": 0.5,
+      "locations": 19,
+      "nla_k_sqft": 174,
+      "lease_term_yrs": 4.5,
+      "brands": [
+        "Gap Inc",
+        "Old Navy",
+        "Banana Republic"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 29,
+      "name": "Canadian Imperial Bank of Commerce",
+      "rent_pct": 0.5,
+      "locations": 19,
+      "nla_k_sqft": 104,
+      "lease_term_yrs": 3.5,
+      "brands": [
+        "CIBC",
+        "Canadian Imperial Bank of Commerce"
+      ],
+      "team_aliases": []
+    },
+    {
+      "rank": 30,
+      "name": "Genuine Canadian Corp.",
+      "rent_pct": 0.5,
+      "locations": 24,
+      "nla_k_sqft": 111,
+      "lease_term_yrs": 3.5,
+      "brands": [
+        "Genuine Canadian Corp",
+        "Carter's",
+        "OshKosh B'gosh",
+        "OshKosh"
+      ],
+      "team_aliases": []
+    }
+  ]
+}

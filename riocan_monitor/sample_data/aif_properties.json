@@ -1,0 +1,2870 @@
+{
+ "source": "RioCan 2026 Annual Information Form (as at December 31, 2025), property schedule pp. 42-51",
+ "note": "Major tenants as listed by RioCan (* = non-owned anchor next to the property). Coordinates from RioCan's leasing website where the property names match. Missing coordinates filled from OpenStreetMap Nominatim (geocode_missing.py). Missing coordinates filled from OpenStreetMap Nominatim (geocode_missing.py).",
+ "properties": [
+  {
+   "name": "5th & 3rd - East Village",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 150269,
+   "nla_site_sqft": 150269,
+   "major_tenants": [
+    "Real Canadian Superstore",
+    "TD Bank",
+    "Winners"
+   ],
+   "pct_leased": 96.0,
+   "lat": 51.045937,
+   "lng": -114.050705,
+   "leasing_site_name": null,
+   "coord_source": "OpenStreetMap Nominatim: '5th & 3rd - East Village, Calgary, AB, Canada'"
+  },
+  {
+   "name": "East Hills",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 40,
+   "nla_riocan_sqft": 182330,
+   "nla_site_sqft": 455826,
+   "major_tenants": [
+    "Walmart",
+    "Staples",
+    "Sport Chek",
+    "Marshalls",
+    "HomeSense",
+    "Michaels",
+    "Cineplex",
+    "Costco"
+   ],
+   "pct_leased": 99.8,
+   "lat": 51.04126338,
+   "lng": -113.9132534,
+   "leasing_site_name": "East Hills Shopping Centre"
+  },
+  {
+   "name": "Edmonton Walmart Centre",
+   "city": "Edmonton",
+   "province": "AB",
+   "ownership_pct": 40,
+   "nla_riocan_sqft": 128196,
+   "nla_site_sqft": 320490,
+   "major_tenants": [
+    "Walmart",
+    "Goodwill",
+    "Golf Town"
+   ],
+   "pct_leased": 98.4,
+   "lat": 53.546205,
+   "lng": -113.491241,
+   "leasing_site_name": null,
+   "coord_source": "APPROXIMATE: city centre (property not found on OpenStreetMap)"
+  },
+  {
+   "name": "Fourth Street Lofts (Residential)",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 101580,
+   "nla_site_sqft": 203160,
+   "major_tenants": [],
+   "pct_leased": 32.0,
+   "lat": 51.045606,
+   "lng": -114.057541,
+   "leasing_site_name": null,
+   "coord_source": "APPROXIMATE: city centre (property not found on OpenStreetMap)"
+  },
+  {
+   "name": "Fourth Street Lofts (Retail)",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 845,
+   "nla_site_sqft": 1690,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 51.045606,
+   "lng": -114.057541,
+   "leasing_site_name": null,
+   "coord_source": "APPROXIMATE: city centre (property not found on OpenStreetMap)"
+  },
+  {
+   "name": "Jasper Gates Shopping Centre",
+   "city": "Edmonton",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 102183,
+   "nla_site_sqft": 102183,
+   "major_tenants": [
+    "London Drugs",
+    "FreshCo"
+   ],
+   "pct_leased": 90.8,
+   "lat": 53.54030703,
+   "lng": -113.5798425,
+   "leasing_site_name": "Jasper Gates Shopping Centre"
+  },
+  {
+   "name": "Lowe’s Sunridge Centre",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 213100,
+   "nla_site_sqft": 213100,
+   "major_tenants": [
+    "Rona +",
+    "GoodLife Fitness",
+    "Golf Town"
+   ],
+   "pct_leased": 100.0,
+   "lat": 51.06903,
+   "lng": -113.99485,
+   "leasing_site_name": "Lowe's Sunridge Centre"
+  },
+  {
+   "name": "Market At Citadel Village",
+   "city": "Edmonton",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 50801,
+   "nla_site_sqft": 50801,
+   "major_tenants": [
+    "Shoppers Drug Mart"
+   ],
+   "pct_leased": 100.0,
+   "lat": 53.546205,
+   "lng": -113.491241,
+   "leasing_site_name": null,
+   "coord_source": "APPROXIMATE: city centre (property not found on OpenStreetMap)"
+  },
+  {
+   "name": "Northgate Village Shopping Centre",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 276789,
+   "nla_site_sqft": 276789,
+   "major_tenants": [
+    "Safeway",
+    "Gold’s Gym",
+    "Centre for Newcomers",
+    "Home Depot"
+   ],
+   "pct_leased": 90.2,
+   "lat": 51.0558287,
+   "lng": -113.9821049,
+   "leasing_site_name": "Northgate Village Shopping Centre"
+  },
+  {
+   "name": "RioCan Beacon Hill",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 527874,
+   "nla_site_sqft": 527874,
+   "major_tenants": [
+    "H Mart",
+    "Canadian Tire",
+    "PetSmart",
+    "Mark's Work Wearhouse",
+    "Sport Chek",
+    "The Brick",
+    "Winners",
+    "HomeSense",
+    "Michaels",
+    "Crunch Fitness",
+    "Costco",
+    "Home Depot"
+   ],
+   "pct_leased": 100.0,
+   "lat": 51.15641317,
+   "lng": -114.1588659,
+   "leasing_site_name": "RioCan Beacon Hill"
+  },
+  {
+   "name": "RioCan Brentwood",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 292767,
+   "nla_site_sqft": 292767,
+   "major_tenants": [
+    "Safeway",
+    "London Drugs",
+    "HomeSense",
+    "Ashley Home Furniture"
+   ],
+   "pct_leased": 97.6,
+   "lat": 51.08576557,
+   "lng": -114.1263941,
+   "leasing_site_name": "RioCan Brentwood"
+  },
+  {
+   "name": "RioCan Glenmore",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 73583,
+   "nla_site_sqft": 147165,
+   "major_tenants": [
+    "Safeway"
+   ],
+   "pct_leased": 91.5,
+   "lat": 50.97368682,
+   "lng": -114.0978619,
+   "leasing_site_name": "RioCan Glenmore"
+  },
+  {
+   "name": "RioCan Mayfield",
+   "city": "Edmonton",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 433876,
+   "nla_site_sqft": 433876,
+   "major_tenants": [
+    "Save-on-Foods",
+    "Value Village",
+    "Winners",
+    "HomeSense",
+    "JYSK",
+    "Pro Hockey Life"
+   ],
+   "pct_leased": 100.0,
+   "lat": 53.54328042,
+   "lng": -113.6118365,
+   "leasing_site_name": "RioCan Mayfield"
+  },
+  {
+   "name": "RioCan Meadows",
+   "city": "Edmonton",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 325349,
+   "nla_site_sqft": 325349,
+   "major_tenants": [
+    "Home Depot",
+    "PetSmart",
+    "Staples",
+    "Value Village",
+    "Winners",
+    "Real Canadian Superstore"
+   ],
+   "pct_leased": 100.0,
+   "lat": 53.47934917,
+   "lng": -113.372492,
+   "leasing_site_name": "RioCan Meadows"
+  },
+  {
+   "name": "RioCan Shawnessy",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 306489,
+   "nla_site_sqft": 306489,
+   "major_tenants": [
+    "Staples",
+    "Best Buy",
+    "Sport Chek",
+    "Winners",
+    "Michaels",
+    "Walmart",
+    "Co-op",
+    "Canadian Tire",
+    "Home Depot"
+   ],
+   "pct_leased": 100.0,
+   "lat": 50.90135696,
+   "lng": -114.0648327,
+   "leasing_site_name": "RioCan Shawnessy"
+  },
+  {
+   "name": "RioCan Shoppes At Shawnessy",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 157244,
+   "nla_site_sqft": 157244,
+   "major_tenants": [
+    "London Drugs",
+    "Value Village",
+    "The Brick"
+   ],
+   "pct_leased": 100.0,
+   "lat": 50.90135696,
+   "lng": -114.0648327,
+   "leasing_site_name": "RioCan Shawnessy"
+  },
+  {
+   "name": "RioCan Signal Hill Centre",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 481743,
+   "nla_site_sqft": 481743,
+   "major_tenants": [
+    "Rona +",
+    "Staples",
+    "Winners",
+    "Marshalls",
+    "Indigo",
+    "Michaels",
+    "Real Canadian Superstore"
+   ],
+   "pct_leased": 99.5,
+   "lat": 51.01899193,
+   "lng": -114.171487,
+   "leasing_site_name": "RioCan Signal Hill Centre"
+  },
+  {
+   "name": "Riverbend Square Shopping Centre",
+   "city": "Edmonton",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 138799,
+   "nla_site_sqft": 138799,
+   "major_tenants": [
+    "Safeway"
+   ],
+   "pct_leased": 99.3,
+   "lat": 53.468932636643,
+   "lng": -113.5876211388,
+   "leasing_site_name": "RioCan Riverbend"
+  },
+  {
+   "name": "Sage Hill Crossing",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 390278,
+   "nla_site_sqft": 390278,
+   "major_tenants": [
+    "T&T Supermarket (Loblaws)",
+    "Walmart",
+    "Liquor Depot"
+   ],
+   "pct_leased": 99.2,
+   "lat": 51.16959951,
+   "lng": -114.1464139,
+   "leasing_site_name": "Sage Hill Crossing"
+  },
+  {
+   "name": "South Edmonton Common",
+   "city": "Edmonton",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 394370,
+   "nla_site_sqft": 394370,
+   "major_tenants": [
+    "London Drugs",
+    "Old Navy",
+    "The Brick",
+    "Michaels",
+    "Real Canadian Superstore",
+    "Walmart",
+    "Canadian Tire",
+    "Home Depot",
+    "Staples",
+    "Best Buy",
+    "Cineplex"
+   ],
+   "pct_leased": 93.0,
+   "lat": 53.45375,
+   "lng": -113.485381,
+   "leasing_site_name": "South Edmonton Common"
+  },
+  {
+   "name": "South Trail Crossing",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 309820,
+   "nla_site_sqft": 309820,
+   "major_tenants": [
+    "Staples",
+    "Sport Chek",
+    "Winners",
+    "Marshalls",
+    "HomeSense"
+   ],
+   "pct_leased": 97.2,
+   "lat": 50.93015719,
+   "lng": -113.9711177,
+   "leasing_site_name": "South Trail Crossing"
+  },
+  {
+   "name": "Southbank Centre",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 75,
+   "nla_riocan_sqft": 108908,
+   "nla_site_sqft": 145210,
+   "major_tenants": [
+    "Winners",
+    "GoodLife Fitness",
+    "Michaels",
+    "Save-On-Foods",
+    "Costco",
+    "Home Depot"
+   ],
+   "pct_leased": 100.0,
+   "lat": 50.70516978,
+   "lng": -113.9481446,
+   "leasing_site_name": "Southbank Centre"
+  },
+  {
+   "name": "Summerwood Centre",
+   "city": "Edmonton",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 84132,
+   "nla_site_sqft": 84132,
+   "major_tenants": [
+    "Save-On Foods",
+    "Shoppers Drug Mart"
+   ],
+   "pct_leased": 94.0,
+   "lat": 53.55758,
+   "lng": -113.2743076,
+   "leasing_site_name": "Summerwood Centre"
+  },
+  {
+   "name": "The Underwood (Residential)",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 79413,
+   "nla_site_sqft": 158826,
+   "major_tenants": [],
+   "pct_leased": 82.7,
+   "lat": 51.039949,
+   "lng": -114.066333,
+   "leasing_site_name": null,
+   "coord_source": "OpenStreetMap Nominatim: 'The Underwood, Calgary, AB, Canada'"
+  },
+  {
+   "name": "The Underwood (Retail)",
+   "city": "Calgary",
+   "province": "AB",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 7189,
+   "nla_site_sqft": 14377,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 51.039949,
+   "lng": -114.066333,
+   "leasing_site_name": null,
+   "coord_source": "OpenStreetMap Nominatim: 'The Underwood, Calgary, AB, Canada'"
+  },
+  {
+   "name": "Timberlea Landing (Retail)",
+   "city": "Fort McMurray",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 57425,
+   "nla_site_sqft": 57425,
+   "major_tenants": [],
+   "pct_leased": 97.8,
+   "lat": 56.7569513,
+   "lng": -111.4560096,
+   "leasing_site_name": "Timberlea Landing"
+  },
+  {
+   "name": "Timberlea Landing (Residential)",
+   "city": "Fort McMurray",
+   "province": "AB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 29434,
+   "nla_site_sqft": 29434,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 56.7569513,
+   "lng": -111.4560096,
+   "leasing_site_name": "Timberlea Landing"
+  },
+  {
+   "name": "Grandview Corners",
+   "city": "Surrey",
+   "province": "BC",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 530958,
+   "nla_site_sqft": 530958,
+   "major_tenants": [
+    "Walmart",
+    "Best Buy",
+    "Indigo",
+    "The Brick",
+    "Home Depot"
+   ],
+   "pct_leased": 100.0,
+   "lat": 49.04558799,
+   "lng": -122.7797933,
+   "leasing_site_name": "Grandview Corners"
+  },
+  {
+   "name": "RioCan Clearbrook",
+   "city": "Abbottsford",
+   "province": "BC",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 189475,
+   "nla_site_sqft": 189475,
+   "major_tenants": [
+    "Safeway",
+    "Staples",
+    "GoodLife Fitness"
+   ],
+   "pct_leased": 97.8,
+   "lat": 49.05036472,
+   "lng": -122.3245191,
+   "leasing_site_name": "RioCan Clearbrook"
+  },
+  {
+   "name": "RioCan Langley North",
+   "city": "Langley",
+   "province": "BC",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 151737,
+   "nla_site_sqft": 151737,
+   "major_tenants": [
+    "PetSmart",
+    "Leon’s",
+    "Chapters"
+   ],
+   "pct_leased": 100.0,
+   "lat": 49.103929,
+   "lng": -122.657047,
+   "leasing_site_name": null,
+   "coord_source": "APPROXIMATE: city centre (property not found on OpenStreetMap)"
+  },
+  {
+   "name": "RioCan Langley South",
+   "city": "Langley",
+   "province": "BC",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 228490,
+   "nla_site_sqft": 228490,
+   "major_tenants": [
+    "No Frills",
+    "HomeSense",
+    "Marshalls",
+    "Michaels"
+   ],
+   "pct_leased": 100.0,
+   "lat": 49.103929,
+   "lng": -122.657047,
+   "leasing_site_name": null,
+   "coord_source": "APPROXIMATE: city centre (property not found on OpenStreetMap)"
+  },
+  {
+   "name": "Corbett Centre",
+   "city": "Fredericton",
+   "province": "NB",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 237287,
+   "nla_site_sqft": 237287,
+   "major_tenants": [
+    "No Frills",
+    "Princess Auto",
+    "Winners",
+    "Michaels",
+    "NB Liquor",
+    "Costco",
+    "Home Depot"
+   ],
+   "pct_leased": 99.2,
+   "lat": 45.92913722,
+   "lng": -66.66246037,
+   "leasing_site_name": "Corbett Centre"
+  },
+  {
+   "name": "11 Yorkville Avenue",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 2753,
+   "nla_site_sqft": 2753,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 43.671676,
+   "lng": -79.388148,
+   "leasing_site_name": null,
+   "coord_source": "OpenStreetMap Nominatim: '11 Yorkville Avenue, Toronto, ON, Canada'"
+  },
+  {
+   "name": "1208 Dundas Street East",
+   "city": "Whitby",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 7263,
+   "nla_site_sqft": 7263,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 43.884923,
+   "lng": -78.921424,
+   "leasing_site_name": null,
+   "coord_source": "OpenStreetMap Nominatim: '1208 Dundas Street East, Whitby, ON, Canada'"
+  },
+  {
+   "name": "1293 Bloor Street West",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 7105,
+   "nla_site_sqft": 7105,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 43.6581311,
+   "lng": -79.4431165,
+   "leasing_site_name": "1293 Bloor Street West"
+  },
+  {
+   "name": "1301 Bloor St (Residential)",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 18918,
+   "nla_site_sqft": 18918,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 43.658139,
+   "lng": -79.443225,
+   "leasing_site_name": null,
+   "coord_source": "OpenStreetMap Nominatim: '1301 Bloor St, Toronto, ON, Canada'"
+  },
+  {
+   "name": "1650-1660 Carling Avenue",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 147032,
+   "nla_site_sqft": 147032,
+   "major_tenants": [
+    "Altea"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.37943,
+   "lng": -75.74905,
+   "leasing_site_name": "1650 - 1660 Carling Avenue"
+  },
+  {
+   "name": "1860 Bayview Avenue",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 74155,
+   "nla_site_sqft": 74155,
+   "major_tenants": [
+    "Whole Foods (Dark)",
+    "Shoppers Drug Mart"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.71434446,
+   "lng": -79.37816258,
+   "leasing_site_name": "1860 Bayview"
+  },
+  {
+   "name": "1910 Bank Street",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 8709,
+   "nla_site_sqft": 8709,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 45.368259,
+   "lng": -75.663096,
+   "leasing_site_name": "1910 Bank St"
+  },
+  {
+   "name": "2323 Yonge Street",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 99753,
+   "nla_site_sqft": 199506,
+   "major_tenants": [
+    "Shoppers Drug Mart"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.708313,
+   "lng": -79.39827,
+   "leasing_site_name": "2323 Yonge Street"
+  },
+  {
+   "name": "2950 Carling Avenue",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 10500,
+   "nla_site_sqft": 10500,
+   "major_tenants": [
+    "Dollarama"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.355848,
+   "lng": -75.80225,
+   "leasing_site_name": "2950 Carling Avenue"
+  },
+  {
+   "name": "2955 Bloor Street West",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 19087,
+   "nla_site_sqft": 19087,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 43.647786,
+   "lng": -79.508511,
+   "leasing_site_name": "2955 Bloor Street West"
+  },
+  {
+   "name": "2990 Eglinton Avenue East",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 20018,
+   "nla_site_sqft": 20018,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 43.740602,
+   "lng": -79.232904,
+   "leasing_site_name": "2990 Eglinton Avenue East"
+  },
+  {
+   "name": "3180 Dufferin Street",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 25280,
+   "nla_site_sqft": 50559,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 43.71778,
+   "lng": -79.456084,
+   "leasing_site_name": null,
+   "coord_source": "OpenStreetMap Nominatim: '3180 Dufferin Street, Toronto, ON, Canada'"
+  },
+  {
+   "name": "3302 Dufferin Street",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 10027,
+   "nla_site_sqft": 10027,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 43.722,
+   "lng": -79.45682,
+   "leasing_site_name": null,
+   "coord_source": "OpenStreetMap Nominatim: '3302 Dufferin Street, Toronto, ON, Canada'"
+  },
+  {
+   "name": "404 Town Centre",
+   "city": "Newmarket",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 265490,
+   "nla_site_sqft": 265490,
+   "major_tenants": [
+    "Metro",
+    "Walmart",
+    "Shoppers Drug Mart",
+    "SVP Sports"
+   ],
+   "pct_leased": 99.2,
+   "lat": 44.06818085,
+   "lng": -79.43079343,
+   "leasing_site_name": "404 Town Centre"
+  },
+  {
+   "name": "450 The Well (Residential)",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 196483,
+   "nla_site_sqft": 392966,
+   "major_tenants": [],
+   "pct_leased": 94.4,
+   "lat": 43.6423515,
+   "lng": -79.39621729999999,
+   "leasing_site_name": "The Well"
+  },
+  {
+   "name": "491 College Street",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 12218,
+   "nla_site_sqft": 24436,
+   "major_tenants": [
+    "LCBO"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.65582,
+   "lng": -79.40949,
+   "leasing_site_name": "491 College Street"
+  },
+  {
+   "name": "555 College Street",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 26537,
+   "nla_site_sqft": 53073,
+   "major_tenants": [],
+   "pct_leased": 69.0,
+   "lat": 43.65535,
+   "lng": -79.41199,
+   "leasing_site_name": null,
+   "coord_source": "OpenStreetMap Nominatim: '555 College Street, Toronto, ON, Canada'"
+  },
+  {
+   "name": "620 King Street West",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 26807,
+   "nla_site_sqft": 53613,
+   "major_tenants": [],
+   "pct_leased": 31.3,
+   "lat": 43.644822,
+   "lng": -79.40089,
+   "leasing_site_name": null,
+   "coord_source": "OpenStreetMap Nominatim: '620 King Street West, Toronto, ON, Canada'"
+  },
+  {
+   "name": "642 King Street West",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 12312,
+   "nla_site_sqft": 24624,
+   "major_tenants": [],
+   "pct_leased": 30.0,
+   "lat": 43.644442,
+   "lng": -79.401585,
+   "leasing_site_name": "642 King Street West"
+  },
+  {
+   "name": "649 Queen Street West",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 14200,
+   "nla_site_sqft": 14200,
+   "major_tenants": [
+    "CB2"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.6471,
+   "lng": -79.40361,
+   "leasing_site_name": null,
+   "coord_source": "OpenStreetMap Nominatim: '649 Queen Street West, Toronto, ON, Canada'"
+  },
+  {
+   "name": "6666 Lundy’s Lane",
+   "city": "Niagara Falls",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 8434,
+   "nla_site_sqft": 8434,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 43.088814,
+   "lng": -79.106517,
+   "leasing_site_name": "6666 Lundy's Lane"
+  },
+  {
+   "name": "945 Smyth Road",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 8532,
+   "nla_site_sqft": 8532,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 45.401277,
+   "lng": -75.626395,
+   "leasing_site_name": "945 Smyth Road"
+  },
+  {
+   "name": "Ajax Walmart Centre",
+   "city": "Ajax",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 299723,
+   "nla_site_sqft": 299723,
+   "major_tenants": [
+    "Walmart",
+    "Canadian Tire",
+    "Cineplex"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.850529,
+   "lng": -79.020881,
+   "leasing_site_name": null,
+   "coord_source": "APPROXIMATE: city centre (property not found on OpenStreetMap)"
+  },
+  {
+   "name": "Ajax Marketplace",
+   "city": "Ajax",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 70724,
+   "nla_site_sqft": 70724,
+   "major_tenants": [
+    "Metro",
+    "Dollarama"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.86797151,
+   "lng": -79.03846361,
+   "leasing_site_name": "Ajax Marketplace"
+  },
+  {
+   "name": "Albion Centre",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 375170,
+   "nla_site_sqft": 375170,
+   "major_tenants": [
+    "No Frills",
+    "Canadian Tire"
+   ],
+   "pct_leased": 98.0,
+   "lat": 43.741771,
+   "lng": -79.584605,
+   "leasing_site_name": "Albion Centre"
+  },
+  {
+   "name": "Bathurst College Centre",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 146339,
+   "nla_site_sqft": 146339,
+   "major_tenants": [
+    "FreshCo",
+    "Winners",
+    "UHN",
+    "Uber"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.6533,
+   "lng": -79.40645,
+   "leasing_site_name": "Bathurst College Centre"
+  },
+  {
+   "name": "Bridge (Residential)",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 75641,
+   "nla_site_sqft": 151281,
+   "major_tenants": [],
+   "pct_leased": 32.6,
+   "lat": 43.665422,
+   "lng": -79.317635,
+   "leasing_site_name": "Bridge"
+  },
+  {
+   "name": "Bridge (Retail)",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 750,
+   "nla_site_sqft": 1500,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 43.665422,
+   "lng": -79.317635,
+   "leasing_site_name": "Bridge"
+  },
+  {
+   "name": "Burlington Centre",
+   "city": "Burlington",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 299337,
+   "nla_site_sqft": 598674,
+   "major_tenants": [
+    "Denninger’s",
+    "Canadian Tire",
+    "PetSmart",
+    "Sport Chek",
+    "Winners",
+    "HomeSense",
+    "GoodLife Fitness",
+    "Indigo"
+   ],
+   "pct_leased": 95.1,
+   "lat": 43.3485131,
+   "lng": -79.7935979,
+   "leasing_site_name": "Burlington Centre"
+  },
+  {
+   "name": "Chapman Mills Marketplace",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 451523,
+   "nla_site_sqft": 451523,
+   "major_tenants": [
+    "Walmart",
+    "Staples",
+    "Winners",
+    "Indigo",
+    "Galaxy Cinemas (Cineplex)",
+    "Loblaws"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.26996782,
+   "lng": -75.74222529,
+   "leasing_site_name": "Chapman Mills Marketplace"
+  },
+  {
+   "name": "Clarkson Village Shopping Centre",
+   "city": "Mississauga",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 62187,
+   "nla_site_sqft": 62187,
+   "major_tenants": [
+    "Food Basics"
+   ],
+   "pct_leased": 94.8,
+   "lat": 43.51562921,
+   "lng": -79.62620539,
+   "leasing_site_name": "Clarkson Village Shopping Centre"
+  },
+  {
+   "name": "Dufferin Plaza",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 33333,
+   "nla_site_sqft": 66665,
+   "major_tenants": [
+    "Staples"
+   ],
+   "pct_leased": 90.0,
+   "lat": 43.71684422,
+   "lng": -79.45647726,
+   "leasing_site_name": "Dufferin Plaza"
+  },
+  {
+   "name": "Dundas 427 Marketplace",
+   "city": "Mississauga",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 97885,
+   "nla_site_sqft": 97885,
+   "major_tenants": [
+    "Starsky Foods",
+    "Fit 4 Less"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.62179519,
+   "lng": -79.56910992,
+   "leasing_site_name": "Dundas 427 Marketplace"
+  },
+  {
+   "name": "Eagles Landing",
+   "city": "Vaughan",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 176890,
+   "nla_site_sqft": 176890,
+   "major_tenants": [
+    "Yummy Market"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.86295674,
+   "lng": -79.48516574,
+   "leasing_site_name": "Eagles Landing"
+  },
+  {
+   "name": "Ecentral (Residential)",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 145570,
+   "nla_site_sqft": 291139,
+   "major_tenants": [],
+   "pct_leased": 92.7,
+   "lat": 43.707809,
+   "lng": -79.397655,
+   "leasing_site_name": null,
+   "coord_source": "OpenStreetMap Nominatim: 'Ecentral, Toronto, ON, Canada'"
+  },
+  {
+   "name": "Elmvale Acres",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 141778,
+   "nla_site_sqft": 141778,
+   "major_tenants": [
+    "Loblaws",
+    "Pharma Plus"
+   ],
+   "pct_leased": 92.7,
+   "lat": 45.39892065,
+   "lng": -75.62408713,
+   "leasing_site_name": "RioCan Elmvale"
+  },
+  {
+   "name": "Eplace",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 10949,
+   "nla_site_sqft": 21898,
+   "major_tenants": [
+    "TD Bank"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.70708412,
+   "lng": -79.39800431,
+   "leasing_site_name": "ePlace"
+  },
+  {
+   "name": "Garrard & Taunton",
+   "city": "Whitby",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 146835,
+   "nla_site_sqft": 146835,
+   "major_tenants": [
+    "Rona +"
+   ],
+   "pct_leased": 96.5,
+   "lat": 43.92569748,
+   "lng": -78.91709482,
+   "leasing_site_name": "Garrard & Taunton"
+  },
+  {
+   "name": "Georgian Mall",
+   "city": "Barrie",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 246278,
+   "nla_site_sqft": 492556,
+   "major_tenants": [
+    "Sobey's",
+    "Mark's Work Wearhouse",
+    "Sport Chek",
+    "LL Bean",
+    "GoodLife Fitness",
+    "H&M",
+    "Structube"
+   ],
+   "pct_leased": 91.1,
+   "lat": 44.4133652,
+   "lng": -79.70799239,
+   "leasing_site_name": "Georgian Mall"
+  },
+  {
+   "name": "Glendale Marketplace",
+   "city": "Pickering",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 53963,
+   "nla_site_sqft": 53963,
+   "major_tenants": [
+    "Loblaws",
+    "Pharma Plus"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.848374,
+   "lng": -79.106641,
+   "leasing_site_name": "Glendale Marketplace"
+  },
+  {
+   "name": "Grant Crossing",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 235254,
+   "nla_site_sqft": 235254,
+   "major_tenants": [
+    "Green Fresh Supermarket",
+    "Value Village",
+    "Winners",
+    "HomeSense",
+    "Michaels",
+    "Rona+"
+   ],
+   "pct_leased": 99.6,
+   "lat": 45.28876085,
+   "lng": -75.90563674,
+   "leasing_site_name": "Grant Crossing"
+  },
+  {
+   "name": "Halton Hills Centre",
+   "city": "Georgetown",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 73030,
+   "nla_site_sqft": 73030,
+   "major_tenants": [
+    "Food Basics"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.655383,
+   "lng": -79.919045,
+   "leasing_site_name": null,
+   "coord_source": "APPROXIMATE: city centre (property not found on OpenStreetMap)"
+  },
+  {
+   "name": "Hamilton Walmart Centre",
+   "city": "Hamilton",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 339941,
+   "nla_site_sqft": 339941,
+   "major_tenants": [
+    "Walmart",
+    "Staples",
+    "Winners",
+    "Canadian Tire"
+   ],
+   "pct_leased": 95.6,
+   "lat": 43.17456161,
+   "lng": -79.78684179,
+   "leasing_site_name": "Hamilton Walmart Centre"
+  },
+  {
+   "name": "Heart Lake Town Centre",
+   "city": "Brampton",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 106593,
+   "nla_site_sqft": 106593,
+   "major_tenants": [
+    "Metro"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.72833002,
+   "lng": -79.79569092,
+   "leasing_site_name": "Heart Lake Town Centre"
+  },
+  {
+   "name": "Herongate Square",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 139926,
+   "nla_site_sqft": 139926,
+   "major_tenants": [
+    "Metro",
+    "PetSmart",
+    "GoodLife Fitness"
+   ],
+   "pct_leased": 99.2,
+   "lat": 45.37901,
+   "lng": -75.64527,
+   "leasing_site_name": "Herongate Square"
+  },
+  {
+   "name": "Hunt Club Centre",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 63088,
+   "nla_site_sqft": 63088,
+   "major_tenants": [
+    "Metro"
+   ],
+   "pct_leased": 97.5,
+   "lat": 45.35062347,
+   "lng": -75.67159763,
+   "leasing_site_name": "Hunt Club Centre"
+  },
+  {
+   "name": "Hunt Club Lowe's",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 143815,
+   "nla_site_sqft": 143815,
+   "major_tenants": [
+    "Rona +"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.420878,
+   "lng": -75.690111,
+   "leasing_site_name": null,
+   "coord_source": "APPROXIMATE: city centre (property not found on OpenStreetMap)"
+  },
+  {
+   "name": "Kendalwood Park Plaza",
+   "city": "Whitby",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 158669,
+   "nla_site_sqft": 158669,
+   "major_tenants": [
+    "FreshCo",
+    "Shoppers Drug Mart",
+    "Value Village"
+   ],
+   "pct_leased": 98.4,
+   "lat": 43.88709384,
+   "lng": -78.90390497,
+   "leasing_site_name": "Kendalwood Park Plaza"
+  },
+  {
+   "name": "King Portland Centre",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 136691,
+   "nla_site_sqft": 273381,
+   "major_tenants": [
+    "Shopify (office)",
+    "Indigo (office)"
+   ],
+   "pct_leased": 96.9,
+   "lat": 43.644574,
+   "lng": -79.400784,
+   "leasing_site_name": "King Portland Centre"
+  },
+  {
+   "name": "Lawrence Allen Centre",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 570227,
+   "nla_site_sqft": 570227,
+   "major_tenants": [
+    "Fortino’s",
+    "Canadian Tire",
+    "PetSmart",
+    "Marshalls",
+    "HomeSense",
+    "Structube"
+   ],
+   "pct_leased": 97.0,
+   "lat": 43.71688059,
+   "lng": -79.44709782,
+   "leasing_site_name": "Lawrence Allen Centre"
+  },
+  {
+   "name": "Lawrence Plaza",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 133277,
+   "nla_site_sqft": 266553,
+   "major_tenants": [
+    "Metro",
+    "Shoppers Drug Mart",
+    "Winners"
+   ],
+   "pct_leased": 95.8,
+   "lat": 43.720013,
+   "lng": -79.432481,
+   "leasing_site_name": "Lawrence Plaza"
+  },
+  {
+   "name": "Lincoln Fields Shopping Centre",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 66420,
+   "nla_site_sqft": 66420,
+   "major_tenants": [
+    "Metro",
+    "Pharma Plus"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.36501288,
+   "lng": -75.78629695,
+   "leasing_site_name": "RioCan Lincoln"
+  },
+  {
+   "name": "Meadow Ridge Plaza",
+   "city": "Ajax",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 112460,
+   "nla_site_sqft": 112460,
+   "major_tenants": [
+    "BestCo",
+    "GoodLife Fitness"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.89153276,
+   "lng": -79.0531133,
+   "leasing_site_name": "Meadow Ridge Plaza"
+  },
+  {
+   "name": "Millcroft Shopping Centre",
+   "city": "Burlington",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 157726,
+   "nla_site_sqft": 315452,
+   "major_tenants": [
+    "Metro",
+    "Value Village",
+    "Movati",
+    "Canadian Tire"
+   ],
+   "pct_leased": 99.0,
+   "lat": 43.39463467,
+   "lng": -79.79423309,
+   "leasing_site_name": "Millcroft Shopping Centre"
+  },
+  {
+   "name": "Oakville Place",
+   "city": "Oakville",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 223138,
+   "nla_site_sqft": 446275,
+   "major_tenants": [
+    "Nations Fresh Foods",
+    "Shoppers Drug Mart",
+    "PetSmart",
+    "L.L Bean",
+    "Sport Chek",
+    "GoodLife Fitness",
+    "H&M"
+   ],
+   "pct_leased": 97.3,
+   "lat": 43.46163601,
+   "lng": -79.68702308,
+   "leasing_site_name": "Oakville Place"
+  },
+  {
+   "name": "Pivot (Residential)",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 128885,
+   "nla_site_sqft": 257769,
+   "major_tenants": [],
+   "pct_leased": 96.1,
+   "lat": 43.650769,
+   "lng": -79.478671,
+   "leasing_site_name": null,
+   "coord_source": "OpenStreetMap Nominatim: 'Pivot, Toronto, ON, Canada'"
+  },
+  {
+   "name": "Rhythm (Residential)",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 72791,
+   "nla_site_sqft": 145581,
+   "major_tenants": [],
+   "pct_leased": 93.4,
+   "lat": 45.386888,
+   "lng": -75.734645,
+   "leasing_site_name": "Rhythm"
+  },
+  {
+   "name": "Rhythm (Retail)",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 8570,
+   "nla_site_sqft": 17139,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 45.386888,
+   "lng": -75.734645,
+   "leasing_site_name": "Rhythm"
+  },
+  {
+   "name": "RioCan Bristol",
+   "city": "Mississauga",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 92541,
+   "nla_site_sqft": 92541,
+   "major_tenants": [
+    "Value Village"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.61479456,
+   "lng": -79.66154857,
+   "leasing_site_name": "RioCan Bristol"
+  },
+  {
+   "name": "RioCan Centre Barrie",
+   "city": "Barrie",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 244589,
+   "nla_site_sqft": 244589,
+   "major_tenants": [
+    "Loblaws",
+    "Rona +",
+    "Mountain Equipment Co-op"
+   ],
+   "pct_leased": 100.0,
+   "lat": 44.35630415,
+   "lng": -79.69430133,
+   "leasing_site_name": "RioCan Centre Barrie"
+  },
+  {
+   "name": "RioCan Centre Belcourt",
+   "city": "Orleans",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 260618,
+   "nla_site_sqft": 260618,
+   "major_tenants": [
+    "Food Basics",
+    "Movati Fitness",
+    "Landmark Cinemas",
+    "Rona+"
+   ],
+   "pct_leased": 82.7,
+   "lat": 45.45009075,
+   "lng": -75.51453268,
+   "leasing_site_name": "RioCan Centre Belcourt"
+  },
+  {
+   "name": "RioCan Centre Burloak",
+   "city": "Oakville",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 281652,
+   "nla_site_sqft": 281652,
+   "major_tenants": [
+    "Longo's",
+    "Costco",
+    "Winners",
+    "Cineplex",
+    "Home Depot"
+   ],
+   "pct_leased": 97.2,
+   "lat": 43.39688755,
+   "lng": -79.75008553,
+   "leasing_site_name": "RioCan Centre Burloak"
+  },
+  {
+   "name": "RioCan Centre Milton",
+   "city": "Milton",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 171063,
+   "nla_site_sqft": 171063,
+   "major_tenants": [
+    "LA Fitness",
+    "Cineplex",
+    "Longos",
+    "Home Depot"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.53716629,
+   "lng": -79.87346138,
+   "leasing_site_name": "RioCan Centre Milton"
+  },
+  {
+   "name": "RioCan Centre Sudbury",
+   "city": "Sudbury",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 373202,
+   "nla_site_sqft": 373202,
+   "major_tenants": [
+    "No Frills",
+    "Staples",
+    "Winners",
+    "HomeSense",
+    "Chapters",
+    "Michaels",
+    "Cineplex",
+    "Costco",
+    "Home Depot"
+   ],
+   "pct_leased": 100.0,
+   "lat": 46.50207826,
+   "lng": -80.9445803,
+   "leasing_site_name": "RioCan Centre Sudbury"
+  },
+  {
+   "name": "RioCan Clarkson",
+   "city": "Mississauga",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 230237,
+   "nla_site_sqft": 230237,
+   "major_tenants": [
+    "Metro",
+    "Shoppers Drug Mart",
+    "Canadian Tire",
+    "HomeSense"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.50879249,
+   "lng": -79.63047169,
+   "leasing_site_name": "Clarkson Crossing"
+  },
+  {
+   "name": "RioCan Colossus",
+   "city": "Vaughan",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 571179,
+   "nla_site_sqft": 571179,
+   "major_tenants": [
+    "Longo's",
+    "PetSmart",
+    "Staples",
+    "Marshalls",
+    "HomeSense",
+    "Golf Town",
+    "Cineplex",
+    "Costco"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.78642692,
+   "lng": -79.5439099,
+   "leasing_site_name": "RioCan Colossus"
+  },
+  {
+   "name": "RioCan Dixie & Dundas",
+   "city": "Mississauga",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 175722,
+   "nla_site_sqft": 175722,
+   "major_tenants": [
+    "FreshCo",
+    "Talize",
+    "LA Fitness"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.6098068,
+   "lng": -79.58665751,
+   "leasing_site_name": "RioCan Dixie & Dundas"
+  },
+  {
+   "name": "RioCan Donald",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 299401,
+   "nla_site_sqft": 299401,
+   "major_tenants": [
+    "Food Basics",
+    "Adonis",
+    "Giant Tiger",
+    "Decathlon",
+    "Winners"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.429619,
+   "lng": -75.639908,
+   "leasing_site_name": "RioCan Donald"
+  },
+  {
+   "name": "RioCan Durham",
+   "city": "Ajax",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 526953,
+   "nla_site_sqft": 526953,
+   "major_tenants": [
+    "DSW",
+    "Sport Chek",
+    "Winners",
+    "Marshalls",
+    "HomeSense",
+    "Chapters",
+    "Michaels",
+    "Costco",
+    "Home Depot"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.8649831,
+   "lng": -79.0192761,
+   "leasing_site_name": "RioCan Durham"
+  },
+  {
+   "name": "RioCan Elgin Mills",
+   "city": "Richmond Hill",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 320395,
+   "nla_site_sqft": 320395,
+   "major_tenants": [
+    "Costco",
+    "PetSmart",
+    "Staples",
+    "Michaels",
+    "Home Depot"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.90099077,
+   "lng": -79.39328005,
+   "leasing_site_name": "RioCan Elgin Mills Crossing"
+  },
+  {
+   "name": "RioCan Empress",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 179573,
+   "nla_site_sqft": 179573,
+   "major_tenants": [
+    "Shoppers Drug Mart",
+    "Cineplex",
+    "Loblaws"
+   ],
+   "pct_leased": 98.0,
+   "lat": 43.7687181,
+   "lng": -79.41225915,
+   "leasing_site_name": "RioCan Empress"
+  },
+  {
+   "name": "RioCan Five Points",
+   "city": "Oshawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 197762,
+   "nla_site_sqft": 197762,
+   "major_tenants": [
+    "Metro",
+    "Value Village",
+    "JYSK",
+    "LA Fitness"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.93306393,
+   "lng": -78.86675271,
+   "leasing_site_name": "RioCan Five Points"
+  },
+  {
+   "name": "RioCan Grand Park",
+   "city": "Mississauga",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 118681,
+   "nla_site_sqft": 118681,
+   "major_tenants": [
+    "Shoppers Drug Mart",
+    "Staples",
+    "Winners"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.57997022,
+   "lng": -79.64773542,
+   "leasing_site_name": "RioCan Grand Park"
+  },
+  {
+   "name": "RioCan Green Lane",
+   "city": "Newmarket",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 176326,
+   "nla_site_sqft": 176326,
+   "major_tenants": [
+    "PetSmart",
+    "Value Village",
+    "Michaels",
+    "Real Canadian Superstore",
+    "Costco"
+   ],
+   "pct_leased": 95.6,
+   "lat": 44.07049737,
+   "lng": -79.48772036,
+   "leasing_site_name": "RioCan Green Lane"
+  },
+  {
+   "name": "RioCan Hall",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 227326,
+   "nla_site_sqft": 227326,
+   "major_tenants": [
+    "No Frills",
+    "Marshalls",
+    "Michaels",
+    "GoodLife Fitness",
+    "Cineplex"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.64851458,
+   "lng": -79.39133168,
+   "leasing_site_name": "RioCan Hall"
+  },
+  {
+   "name": "RioCan Harwood",
+   "city": "Ajax",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 65141,
+   "nla_site_sqft": 65141,
+   "major_tenants": [
+    "Best Buy",
+    "Real Canadian Superstore"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.8614200874589,
+   "lng": -79.0295249228928,
+   "leasing_site_name": "RioCan Harwood"
+  },
+  {
+   "name": "RioCan Kanata",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 284813,
+   "nla_site_sqft": 284813,
+   "major_tenants": [
+    "Walmart",
+    "Loblaws",
+    "Chapters"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.31057072,
+   "lng": -75.9145169,
+   "leasing_site_name": "RioCan Kanata"
+  },
+  {
+   "name": "RioCan Kingston",
+   "city": "Kingston",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 634069,
+   "nla_site_sqft": 634069,
+   "major_tenants": [
+    "Food Basics",
+    "Staples",
+    "Best Buy",
+    "The Brick",
+    "Old Navy",
+    "SVP Sports",
+    "Winners",
+    "HomeSense",
+    "Michaels",
+    "Crunch Fitness",
+    "Cineplex",
+    "Home Depot"
+   ],
+   "pct_leased": 99.6,
+   "lat": 44.2455846,
+   "lng": -76.5654249,
+   "leasing_site_name": "RioCan Centre Kingston"
+  },
+  {
+   "name": "RioCan Leaside Centre",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 133035,
+   "nla_site_sqft": 133035,
+   "major_tenants": [
+    "Canadian Tire"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.71292999,
+   "lng": -79.36311165,
+   "leasing_site_name": "RioCan Leaside Centre"
+  },
+  {
+   "name": "RioCan Marketplace Toronto",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 171654,
+   "nla_site_sqft": 171654,
+   "major_tenants": [
+    "Winners",
+    "Real Canadian Superstore",
+    "Home Depot"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.78498521,
+   "lng": -79.47500176,
+   "leasing_site_name": "RioCan Marketplace Toronto"
+  },
+  {
+   "name": "RioCan Markington",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 173181,
+   "nla_site_sqft": 173181,
+   "major_tenants": [
+    "Metro",
+    "City of Toronto",
+    "GoodLife Fitness"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.74301214,
+   "lng": -79.21565088,
+   "leasing_site_name": "RioCan Markington"
+  },
+  {
+   "name": "RioCan Meadowlands",
+   "city": "Ancaster",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 145605,
+   "nla_site_sqft": 145605,
+   "major_tenants": [
+    "Best Buy",
+    "Sport Chek",
+    "Michaels",
+    "Sobeys",
+    "Costco",
+    "Home Depot",
+    "Staples"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.22940531,
+   "lng": -79.94339345,
+   "leasing_site_name": "RioCan Meadowlands"
+  },
+  {
+   "name": "RioCan Merivale Place",
+   "city": "Nepean",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 200158,
+   "nla_site_sqft": 200158,
+   "major_tenants": [
+    "Your Independent Grocer",
+    "Value Village",
+    "Winners"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.35031015,
+   "lng": -75.73098034,
+   "leasing_site_name": "RioCan Merivale Place"
+  },
+  {
+   "name": "RioCan Newmarket",
+   "city": "Newmarket",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 92601,
+   "nla_site_sqft": 92601,
+   "major_tenants": [
+    "Metro"
+   ],
+   "pct_leased": 100.0,
+   "lat": 44.033461,
+   "lng": -79.47711417,
+   "leasing_site_name": "RioCan Newmarket"
+  },
+  {
+   "name": "RioCan Niagara Falls",
+   "city": "Niagara Falls",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 71582,
+   "nla_site_sqft": 71582,
+   "major_tenants": [
+    "Loblaws",
+    "Home Depot"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.10277458,
+   "lng": -79.1152861,
+   "leasing_site_name": "RioCan Niagara Falls"
+  },
+  {
+   "name": "RioCan Orleans",
+   "city": "Cumberland",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 182251,
+   "nla_site_sqft": 182251,
+   "major_tenants": [
+    "Metro",
+    "Staples",
+    "JYSK",
+    "Home Depot"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.45991348,
+   "lng": -75.48482774,
+   "leasing_site_name": "RioCan Orleans"
+  },
+  {
+   "name": "RioCan Scarborough Centre",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 335527,
+   "nla_site_sqft": 335527,
+   "major_tenants": [
+    "Al Premium Food Market",
+    "Costco",
+    "PetSmart",
+    "Staples",
+    "LA Fitness"
+   ],
+   "pct_leased": 97.1,
+   "lat": 43.7301921,
+   "lng": -79.28425645,
+   "leasing_site_name": "RioCan Scarborough Centre"
+  },
+  {
+   "name": "RioCan Southgate",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 72627,
+   "nla_site_sqft": 72627,
+   "major_tenants": [
+    "Metro",
+    "Shoppers Drug Mart"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.35460287,
+   "lng": -75.64475032,
+   "leasing_site_name": "RioCan Southgate"
+  },
+  {
+   "name": "RioCan Thickson Ridge",
+   "city": "Whitby",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 473062,
+   "nla_site_sqft": 473062,
+   "major_tenants": [
+    "PetSmart",
+    "Princess Auto",
+    "Best Buy",
+    "DSW",
+    "Winners",
+    "HomeSense",
+    "JYSK",
+    "Ashley Home Furniture",
+    "MEC",
+    "Golf Town",
+    "Team Town",
+    "Michaels",
+    "Home Depot"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.86774098,
+   "lng": -78.90074174,
+   "leasing_site_name": "RioCan Thickson Ridge"
+  },
+  {
+   "name": "RioCan Thornhill",
+   "city": "Thornhill",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 140370,
+   "nla_site_sqft": 140370,
+   "major_tenants": [
+    "No Frills",
+    "Winners",
+    "HomeSense"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.81007561,
+   "lng": -79.45958629,
+   "leasing_site_name": "RioCan Thornhill"
+  },
+  {
+   "name": "RioCan Upper James",
+   "city": "Hamilton",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 113707,
+   "nla_site_sqft": 113707,
+   "major_tenants": [
+    "Mark's Work Wearhouse",
+    "Winners"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.206085,
+   "lng": -79.89215,
+   "leasing_site_name": "Upper James Square"
+  },
+  {
+   "name": "RioCan Warden",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 230974,
+   "nla_site_sqft": 230974,
+   "major_tenants": [
+    "Rona +",
+    "Marshalls",
+    "Michaels"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.72483287,
+   "lng": -79.28848983,
+   "leasing_site_name": "RioCan Warden"
+  },
+  {
+   "name": "RioCan Windfields",
+   "city": "Oshawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 168075,
+   "nla_site_sqft": 168075,
+   "major_tenants": [
+    "FreshCo",
+    "Costco"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.963782610886874,
+   "lng": -78.9036292116394,
+   "leasing_site_name": "RioCan Windfields"
+  },
+  {
+   "name": "RioCan Woodview Place",
+   "city": "Burlington",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 145401,
+   "nla_site_sqft": 145401,
+   "major_tenants": [
+    "Food Basics",
+    "Party City"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.35478646,
+   "lng": -79.78615658,
+   "leasing_site_name": "RioCan Woodview Place"
+  },
+  {
+   "name": "Riocentre Brampton",
+   "city": "Brampton",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 103607,
+   "nla_site_sqft": 103607,
+   "major_tenants": [
+    "Food Basics"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.7241275,
+   "lng": -79.81346816,
+   "leasing_site_name": "RioCentre Brampton"
+  },
+  {
+   "name": "Riocentre Kanata",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 108562,
+   "nla_site_sqft": 108562,
+   "major_tenants": [
+    "Sobeys",
+    "Pharma Plus"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.35770366,
+   "lng": -75.93428569,
+   "leasing_site_name": "RioCentre Kanata"
+  },
+  {
+   "name": "Riocentre Oakville",
+   "city": "Oakville",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 53472,
+   "nla_site_sqft": 106944,
+   "major_tenants": [
+    "Food Basics",
+    "Shoppers Drug Mart"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.46461495,
+   "lng": -79.74286214,
+   "leasing_site_name": "RioCentre Oakville"
+  },
+  {
+   "name": "Shoppers City East",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 41507,
+   "nla_site_sqft": 41507,
+   "major_tenants": [
+    "Shoppers Drug Mart",
+    "Costco"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.436901202794694,
+   "lng": -75.60234142209016,
+   "leasing_site_name": "Shoppers City East"
+  },
+  {
+   "name": "Shoppers World Brampton",
+   "city": "Brampton",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 691189,
+   "nla_site_sqft": 691189,
+   "major_tenants": [
+    "Iqbal Foods",
+    "Giant Tiger",
+    "Canadian Tire",
+    "Staples",
+    "Healthy Planet",
+    "Value Village",
+    "Winners",
+    "JYSK",
+    "GoodLife Fitness"
+   ],
+   "pct_leased": 91.9,
+   "lat": 43.6665256,
+   "lng": -79.73786144,
+   "leasing_site_name": "Shoppers World Brampton"
+  },
+  {
+   "name": "Shoppers World Danforth",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 326323,
+   "nla_site_sqft": 326323,
+   "major_tenants": [
+    "Metro",
+    "Canadian Tire",
+    "Staples",
+    "LA Fitness"
+   ],
+   "pct_leased": 99.3,
+   "lat": 43.68972688,
+   "lng": -79.29049574,
+   "leasing_site_name": "Shoppers World Danforth"
+  },
+  {
+   "name": "Shoppes On Avenue",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 20884,
+   "nla_site_sqft": 20884,
+   "major_tenants": [
+    "Ambrosia"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.72851734,
+   "lng": -79.41766236,
+   "leasing_site_name": "Shoppes On Avenue"
+  },
+  {
+   "name": "Silver City Gloucester",
+   "city": "Gloucester",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 145468,
+   "nla_site_sqft": 145468,
+   "major_tenants": [
+    "GoodLife Fitness",
+    "Chapters",
+    "Cineplex"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.43170448,
+   "lng": -75.61402304,
+   "leasing_site_name": "Silver City Gloucester"
+  },
+  {
+   "name": "South Cambridge Shopping Centre",
+   "city": "Cambridge",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 190046,
+   "nla_site_sqft": 190046,
+   "major_tenants": [
+    "Zehr’s",
+    "Home Hardware",
+    "Goodlife Fitness"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.356531,
+   "lng": -80.28796665,
+   "leasing_site_name": "South Cambridge Shopping Centre"
+  },
+  {
+   "name": "South Hamilton Square",
+   "city": "Hamilton",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 293744,
+   "nla_site_sqft": 293744,
+   "major_tenants": [
+    "Fortino’s",
+    "JYSK",
+    "GoodLife Fitness"
+   ],
+   "pct_leased": 98.9,
+   "lat": 43.20449111,
+   "lng": -79.89465506,
+   "leasing_site_name": "South Hamilton Square"
+  },
+  {
+   "name": "Spring Farm Marketplace",
+   "city": "Vaughan",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 36448,
+   "nla_site_sqft": 72896,
+   "major_tenants": [
+    "Sobeys",
+    "Shoppers Drug Mart"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.80477266,
+   "lng": -79.43797324,
+   "leasing_site_name": "Spring Farm Marketplace"
+  },
+  {
+   "name": "Stock Yards Village",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 519222,
+   "nla_site_sqft": 519222,
+   "major_tenants": [
+    "Nations Fresh Foods",
+    "PetSmart",
+    "Sport Chek",
+    "Winners",
+    "Marshalls",
+    "HomeSense",
+    "Michaels"
+   ],
+   "pct_leased": 98.4,
+   "lat": 43.67373996,
+   "lng": -79.47066738,
+   "leasing_site_name": "Stock Yards Village"
+  },
+  {
+   "name": "Tanger Outlets Cookstown",
+   "city": "Cookstown",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 155231,
+   "nla_site_sqft": 310461,
+   "major_tenants": [
+    "Under Armour",
+    "Tommy Hilfiger",
+    "Polo",
+    "H&M",
+    "Coach"
+   ],
+   "pct_leased": 95.5,
+   "lat": 44.19891773,
+   "lng": -79.65069042,
+   "leasing_site_name": "Tanger Outlets Cookstown"
+  },
+  {
+   "name": "Tanger Outlets Ottawa",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 181086,
+   "nla_site_sqft": 362171,
+   "major_tenants": [
+    "Old Navy",
+    "Nike",
+    "Under Armour",
+    "Marshalls",
+    "Polo",
+    "Coach"
+   ],
+   "pct_leased": 99.6,
+   "lat": 45.29801328,
+   "lng": -75.93770502,
+   "leasing_site_name": "Tanger Outlets Ottawa"
+  },
+  {
+   "name": "The Well",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 746005,
+   "nla_site_sqft": 1492010,
+   "major_tenants": [
+    "Shoppers Drug Mart",
+    "Intuit",
+    "Financeit",
+    "Quadrangle",
+    "Index Exchange",
+    "Dyson",
+    "Indigo Books",
+    "Sweat and Tonic"
+   ],
+   "pct_leased": 96.8,
+   "lat": 43.6423515,
+   "lng": -79.39621729999999,
+   "leasing_site_name": "The Well"
+  },
+  {
+   "name": "Trafalgar Ridge Shopping Centre",
+   "city": "Oakville",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 131790,
+   "nla_site_sqft": 131790,
+   "major_tenants": [
+    "Winners",
+    "HomeSense",
+    "GoodLife Fitness"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.48589013,
+   "lng": -79.71497539,
+   "leasing_site_name": "Trafalgar Ridge Shopping Centre"
+  },
+  {
+   "name": "Trinity Common Brampton",
+   "city": "Brampton",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 615917,
+   "nla_site_sqft": 615917,
+   "major_tenants": [
+    "Metro",
+    "Staples",
+    "DSW",
+    "Sport Chek",
+    "Winners",
+    "Marshalls",
+    "HomeSense",
+    "Michaels",
+    "Cineplex",
+    "Canadian Tire",
+    "Home Depot"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.730683696316,
+   "lng": -79.765237929768,
+   "leasing_site_name": "Trinity Common Brampton"
+  },
+  {
+   "name": "Trinity Crossing",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 191332,
+   "nla_site_sqft": 191332,
+   "major_tenants": [
+    "Value Village",
+    "Winners",
+    "HomeSense",
+    "Michaels",
+    "Real Canadian Superstore"
+   ],
+   "pct_leased": 97.1,
+   "lat": 45.45687714,
+   "lng": -75.49601551,
+   "leasing_site_name": "Trinity Crossing"
+  },
+  {
+   "name": "University Plaza",
+   "city": "Dundas",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 189084,
+   "nla_site_sqft": 189084,
+   "major_tenants": [
+    "Shoppers Drug Mart",
+    "Canadian Tire"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.25795226,
+   "lng": -79.94223904,
+   "leasing_site_name": "University Plaza"
+  },
+  {
+   "name": "Victoria Crossing",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 76779,
+   "nla_site_sqft": 76779,
+   "major_tenants": [
+    "FreshCo"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.68777941,
+   "lng": -79.28551714,
+   "leasing_site_name": "Victoria Crossing"
+  },
+  {
+   "name": "Viewmount Centre",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 127270,
+   "nla_site_sqft": 127270,
+   "major_tenants": [
+    "Metro",
+    "Best Buy",
+    "HomeSense"
+   ],
+   "pct_leased": 97.2,
+   "lat": 45.34535841,
+   "lng": -75.72881901,
+   "leasing_site_name": "Viewmount Centre"
+  },
+  {
+   "name": "Walker Place",
+   "city": "Burlington",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 69844,
+   "nla_site_sqft": 69844,
+   "major_tenants": [
+    "FreshCo"
+   ],
+   "pct_leased": 100.0,
+   "lat": 43.37913535,
+   "lng": -79.80801014,
+   "leasing_site_name": "Walker Place"
+  },
+  {
+   "name": "Westgate Shopping Centre",
+   "city": "Ottawa",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 30147,
+   "nla_site_sqft": 30147,
+   "major_tenants": [
+    "Shoppers Drug Mart"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.38715103,
+   "lng": -75.73462826,
+   "leasing_site_name": "RioCan Westgate"
+  },
+  {
+   "name": "White Shield Plaza",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 151557,
+   "nla_site_sqft": 151557,
+   "major_tenants": [
+    "Lone Thai Supermarket"
+   ],
+   "pct_leased": 94.4,
+   "lat": 43.75045113,
+   "lng": -79.27678392,
+   "leasing_site_name": "White Shield Plaza"
+  },
+  {
+   "name": "Yonge Eglinton Centre",
+   "city": "Toronto",
+   "province": "ON",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 1052654,
+   "nla_site_sqft": 1052654,
+   "major_tenants": [
+    "Metro",
+    "RBC",
+    "Winners",
+    "GoodLife Fitness",
+    "Indigo",
+    "Cineplex"
+   ],
+   "pct_leased": 94.7,
+   "lat": 43.70733422,
+   "lng": -79.39956649,
+   "leasing_site_name": "Yonge Eglinton Centre"
+  },
+  {
+   "name": "279 Rue St Charles Ouest",
+   "city": "Longueuil",
+   "province": "PQ",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 5015,
+   "nla_site_sqft": 5015,
+   "major_tenants": [],
+   "pct_leased": 100.0,
+   "lat": 45.537787,
+   "lng": -73.510871,
+   "leasing_site_name": "279 Rue St. Charles"
+  },
+  {
+   "name": "Bellevue Phase One (Residential)",
+   "city": "Montreal",
+   "province": "PQ",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 65587,
+   "nla_site_sqft": 65587,
+   "major_tenants": [],
+   "pct_leased": 88.6,
+   "lat": 45.503182,
+   "lng": -73.569806,
+   "leasing_site_name": null,
+   "coord_source": "APPROXIMATE: city centre (property not found on OpenStreetMap)"
+  },
+  {
+   "name": "Bellevue Phase Two (Residential)",
+   "city": "Montreal",
+   "province": "PQ",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 49707,
+   "nla_site_sqft": 49707,
+   "major_tenants": [],
+   "pct_leased": 79.6,
+   "lat": 45.503182,
+   "lng": -73.569806,
+   "leasing_site_name": null,
+   "coord_source": "APPROXIMATE: city centre (property not found on OpenStreetMap)"
+  },
+  {
+   "name": "Centre Carnaval Pierrefonds",
+   "city": "Pierrefonds",
+   "province": "PQ",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 132122,
+   "nla_site_sqft": 132122,
+   "major_tenants": [
+    "Super C",
+    "Dollarama"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.50684695,
+   "lng": -73.82229103,
+   "leasing_site_name": "Centre Carnaval Pierrefonds"
+  },
+  {
+   "name": "Centre Concorde",
+   "city": "Laval",
+   "province": "PQ",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 31649,
+   "nla_site_sqft": 63298,
+   "major_tenants": [
+    "IGA"
+   ],
+   "pct_leased": 79.7,
+   "lat": 45.60491758,
+   "lng": -73.65064855,
+   "leasing_site_name": "Centre Concorde"
+  },
+  {
+   "name": "Robert",
+   "city": "Ste. Therese",
+   "province": "PQ",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 37513,
+   "nla_site_sqft": 75025,
+   "major_tenants": [
+    "IGA"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.645846,
+   "lng": -73.820481,
+   "leasing_site_name": null,
+   "coord_source": "OpenStreetMap Nominatim: 'Robert, Ste. Therese, QC, Canada'"
+  },
+  {
+   "name": "Centre RioCan Kirkland",
+   "city": "Kirkland",
+   "province": "PQ",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 152255,
+   "nla_site_sqft": 304509,
+   "major_tenants": [
+    "Cineplex"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.44129504,
+   "lng": -73.88941483,
+   "leasing_site_name": "Centre RioCan Kirkland"
+  },
+  {
+   "name": "Centre Sicard",
+   "city": "Ste. Therese",
+   "province": "PQ",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 106397,
+   "nla_site_sqft": 106397,
+   "major_tenants": [
+    "IGA"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.64508344,
+   "lng": -73.86079791,
+   "leasing_site_name": "Centre Sicard"
+  },
+  {
+   "name": "Centre St. Julie",
+   "city": "Ste. Julie",
+   "province": "PQ",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 30389,
+   "nla_site_sqft": 60778,
+   "major_tenants": [
+    "IGA"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.58861914,
+   "lng": -73.34789436,
+   "leasing_site_name": "Centre St. Julie"
+  },
+  {
+   "name": "Centre St. Martin",
+   "city": "Laval",
+   "province": "PQ",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 248963,
+   "nla_site_sqft": 248963,
+   "major_tenants": [
+    "Provigo",
+    "Shoppers Drug Mart",
+    "Giant Tiger",
+    "World Gym"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.54336637,
+   "lng": -73.74984148,
+   "leasing_site_name": "Centre St. Martin"
+  },
+  {
+   "name": "Galeries Mille- Iles",
+   "city": "Rosemere",
+   "province": "PQ",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 251046,
+   "nla_site_sqft": 251046,
+   "major_tenants": [
+    "Maxi",
+    "Staples",
+    "World Gym"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.62939095,
+   "lng": -73.81229738,
+   "leasing_site_name": "Galeries Mille-Iles"
+  },
+  {
+   "name": "Les Galeries Lachine",
+   "city": "Montreal",
+   "province": "PQ",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 62733,
+   "nla_site_sqft": 125465,
+   "major_tenants": [
+    "Maxi",
+    "Shoppers Drug Mart",
+    "Rossy"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.43880579,
+   "lng": -73.69014602,
+   "leasing_site_name": "Les Galeries Lachine"
+  },
+  {
+   "name": "Mega Centre Notre Dame & Desserte Ouest",
+   "city": "Sainte-Dorothée",
+   "province": "PQ",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 127710,
+   "nla_site_sqft": 255420,
+   "major_tenants": [
+    "Winners",
+    "HomeSense",
+    "Staples",
+    "JYSK",
+    "Gold’s Gym",
+    "Super C",
+    "Shoppers Drug Mart"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.529037,
+   "lng": -73.82016,
+   "leasing_site_name": null,
+   "coord_source": "APPROXIMATE: city centre (property not found on OpenStreetMap)"
+  },
+  {
+   "name": "Place Carnaval Laval",
+   "city": "Laval",
+   "province": "PQ",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 112404,
+   "nla_site_sqft": 112404,
+   "major_tenants": [
+    "Adonis"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.55865704,
+   "lng": -73.76704933,
+   "leasing_site_name": "Place Carnaval Laval"
+  },
+  {
+   "name": "Place La Prairie",
+   "city": "La Prairie",
+   "province": "PQ",
+   "ownership_pct": 50,
+   "nla_riocan_sqft": 35570,
+   "nla_site_sqft": 71140,
+   "major_tenants": [
+    "IGA"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.40612513,
+   "lng": -73.49657813,
+   "leasing_site_name": "Place La Prairie"
+  },
+  {
+   "name": "RioCan Gatineau",
+   "city": "Gatineau",
+   "province": "PQ",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 300007,
+   "nla_site_sqft": 300007,
+   "major_tenants": [
+    "Super C",
+    "Walmart",
+    "Canadian Tire"
+   ],
+   "pct_leased": 98.4,
+   "lat": 45.48103959,
+   "lng": -75.67723836,
+   "leasing_site_name": "RioCan Gatineau"
+  },
+  {
+   "name": "RioCan La Gappe",
+   "city": "Gatineau",
+   "province": "PQ",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 373071,
+   "nla_site_sqft": 373071,
+   "major_tenants": [
+    "Walmart",
+    "Winners",
+    "Michaels"
+   ],
+   "pct_leased": 97.0,
+   "lat": 45.46452,
+   "lng": -75.7194899,
+   "leasing_site_name": "RioCan La Gappe"
+  },
+  {
+   "name": "Vaudreuil Shopping Centre",
+   "city": "Vaudreuil-Dorian",
+   "province": "PQ",
+   "ownership_pct": 100,
+   "nla_riocan_sqft": 117761,
+   "nla_site_sqft": 117761,
+   "major_tenants": [
+    "Staples",
+    "Super C",
+    "Canadian Tire"
+   ],
+   "pct_leased": 100.0,
+   "lat": 45.40715759,
+   "lng": -74.03889119,
+   "leasing_site_name": "Vaudreuil Shopping Centre"
+  }
+ ]
+}

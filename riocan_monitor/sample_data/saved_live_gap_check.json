@@ -1,0 +1,264 @@
+{
+  "document": "RioCan 2026 ESG Report, 2026 ESG Supplement (2025 data), and 2025 Annual Report",
+  "note": "Governance, strategy, and risk-process topics were refreshed with Annual Report passages linked by the Supplement's TCFD index. Four metrics/industry results were carried forward from the prior live check because their source passages did not change. These are screening suggestions, not compliance conclusions. Presentation wording and selected citations were source-checked without additional model calls; original model statuses were retained.",
+  "results": [
+    {
+      "area": "Governance",
+      "requirement": "Board and management oversight of climate-related risks and opportunities",
+      "status": "Covered",
+      "evidence": "The passages describe both board and management oversight: the Board of Trustees has ultimate oversight of risk management and receives climate/ESG updates, with responsibility formally delegated to the NESGC (which received climate-related updates at three meetings in 2025), and three Board Committees oversee climate-related risks and opportunities. On the management side, the CEO holds overall senior executive accountability for sustainability, risk management and the climate change strategy, while the SVP, General Counsel, ESG & Corporate Secretary is responsible for reporting on ESG goals and climate objectives, and the Physical Climate Risk Framework specifies governance roles with escalation to executive leadership for high risks.",
+      "action": "For an operational assessment, check whether the Board committee activities and management reporting lines meet each applicable oversight disclosure element.",
+      "evidence_refs": [
+        {
+          "label": "2026 ESG Report p. 9",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=9"
+        },
+        {
+          "label": "2025 Annual Report (Q4 2025 Report to Unitholders) p. 70",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_financials/2025/q4/REI-Q4-2025-Report-to-Unitholders.pdf#page=70"
+        }
+      ],
+      "screened_at": "2026-11-29 01:06"
+    },
+    {
+      "area": "Strategy",
+      "requirement": "Climate-related risks and opportunities and their effect on the business",
+      "status": "Covered",
+      "evidence": "The passages identify both physical risks (flooding, drought, wildfire, heat, wind, precipitation, extreme weather) and transition risks (policy actions, technology, market shifts), and describe their effects on the business, including asset value, operations, insurance costs, development delays, capital expenditures, and financial results. They also reference climate-related opportunities and describe how risks/opportunities are integrated into strategy and financial planning via the Physical Climate Risk Framework, value-at-risk analysis, and TCFD-aligned disclosures.",
+      "action": "Map the Annual Report’s physical and transition risks, business effects, and planning discussion to the exact disclosure elements being screened.",
+      "evidence_refs": [
+        {
+          "label": "2026 ESG Report p. 9",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=9"
+        },
+        {
+          "label": "2025 Annual Report (Q4 2025 Report to Unitholders) p. 70",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_financials/2025/q4/REI-Q4-2025-Report-to-Unitholders.pdf#page=70"
+        },
+        {
+          "label": "2025 Annual Report (Q4 2025 Report to Unitholders) p. 111",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_financials/2025/q4/REI-Q4-2025-Report-to-Unitholders.pdf#page=111"
+        }
+      ],
+      "screened_at": "2026-11-29 01:06"
+    },
+    {
+      "area": "Strategy",
+      "requirement": "Climate resilience / scenario analysis",
+      "status": "Covered",
+      "evidence": "The Annual Report describes physical-risk assessment under SSP1-2.6, SSP2-4.5 and SSP5-8.5 through 2030, 2050 and 2070, and transition-risk assessment under three NGFS scenarios including Net-zero 2050. The ESG Report describes a high-emissions asset-risk screen and possible value-at-risk analysis. These are direct scenario-analysis passages; the selected excerpts do not by themselves establish every conclusion about the resilience of RioCan’s strategy.",
+      "action": "Check how the disclosed scenario outcomes affect strategic resilience, beyond the list of scenarios and risk-screening methods.",
+      "evidence_refs": [
+        {
+          "label": "2026 ESG Report p. 9",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=9"
+        },
+        {
+          "label": "2025 Annual Report (Q4 2025 Report to Unitholders) p. 71",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_financials/2025/q4/REI-Q4-2025-Report-to-Unitholders.pdf#page=71"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · TCFD Content Index!B13:C13",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        }
+      ],
+      "screened_at": "2026-11-29 01:06"
+    },
+    {
+      "area": "Strategy",
+      "requirement": "Climate transition plan",
+      "status": "Partial",
+      "evidence": "The passages describe elements of a climate transition plan, including net-zero commitments informed by 1.5°C-aligned modelling, SBTi-validated GHG reduction targets with a 2019 base year, and stated objectives to reduce emissions and decarbonize operations (E2, E3, E4, E6). However, they do not clearly present a consolidated transition plan with defined actions, timelines, and resource allocation across the value chain, and much of the content is framed as strategy, targets, or risk factors rather than a formal transition plan.",
+      "action": "Check whether the full public disclosures contain a consolidated transition plan with actions, milestones and resources; the cited passages show targets and initiatives.",
+      "evidence_refs": [
+        {
+          "label": "2026 ESG Report p. 9",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=9"
+        },
+        {
+          "label": "2026 ESG Report p. 7",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=7"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!A69",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!A8",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2025 Annual Report (Q4 2025 Report to Unitholders) p. 71",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_financials/2025/q4/REI-Q4-2025-Report-to-Unitholders.pdf#page=71"
+        }
+      ],
+      "screened_at": "2026-11-29 01:07"
+    },
+    {
+      "area": "Risk management",
+      "requirement": "Process to identify, assess and manage climate risks",
+      "status": "Covered",
+      "evidence": "E1 describes a physical climate risk framework that systematically identifies, assesses, and manages climate-related physical risks using a third-party tool, hazard scoring, and value-at-risk analysis, with governance escalation. E12 and E13 further explain that climate risks are integrated into the Enterprise Risk Management approach and a dedicated physical climate risk framework, covering both physical and transition risks. E5 and E6 cross-reference the Annual Report for how these processes are integrated into overall risk management.",
+      "action": "Map the Annual Report’s enterprise-risk integration and the ESG Report’s physical-risk framework to the complete process disclosure.",
+      "evidence_refs": [
+        {
+          "label": "2026 ESG Report p. 9",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=9"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · TCFD Content Index!B16:C16",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · TCFD Content Index!A14:C14",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2025 Annual Report (Q4 2025 Report to Unitholders) p. 71",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_financials/2025/q4/REI-Q4-2025-Report-to-Unitholders.pdf#page=71"
+        }
+      ],
+      "screened_at": "2026-11-29 01:07"
+    },
+    {
+      "area": "Metrics",
+      "requirement": "Scope 1 and Scope 2 GHG emissions",
+      "status": "Covered",
+      "evidence": "The Supplement reports 2025 Scope 1 emissions of 8,275 tCO2e, Scope 2 market-based emissions of 4,691 tCO2e, and Scope 2 location-based emissions of 5,099 tCO2e, alongside earlier-year figures. Climate!A22 describes its operational-control boundary and references the GHG Protocol. These are topic-level emissions disclosures; the screen does not determine complete CSDS 2 coverage.",
+      "action": "For operational use, verify the reported boundary, units and assurance scope against the exact disclosure requirement.",
+      "evidence_refs": [
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!A22",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!A37:G41",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        }
+      ],
+      "screened_at": "2026-11-28 13:27",
+      "carried_forward": true
+    },
+    {
+      "area": "Metrics",
+      "requirement": "Scope 3 GHG emissions",
+      "status": "Covered",
+      "evidence": "The passages provide Scope 3 GHG emissions data (E12 shows 2019, 2024, and 2025 Scope 3 values), Scope 3 reduction targets for downstream-leased assets and capital goods (E4, E5), and a methodology description for downstream-leased asset Scope 3 emissions (E6). E11 also references a combined Scope 1, 2 and 3 net-zero target.",
+      "action": "Check the Scope 3 category breakdown and whether all material categories are included; the cited methodology specifically describes downstream-leased assets.",
+      "evidence_refs": [
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!B17:C17",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!C18",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!A33",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!A19:C19",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!A42:G42",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        }
+      ],
+      "screened_at": "2026-11-28 13:27",
+      "carried_forward": true
+    },
+    {
+      "area": "Targets",
+      "requirement": "Climate-related targets and progress",
+      "status": "Covered",
+      "evidence": "The Supplement states 2030 Scope 1 and 2, downstream-leased asset, and capital-goods intensity targets and a 2050 value-chain net-zero target, all with a 2019 base year. It provides 2019, 2024 and 2025 Scope 1, 2 and 3 emissions figures. Those figures offer context for assessing progress, but these excerpts do not provide a complete target-by-target progress assessment, especially for the capital-goods intensity target.",
+      "action": "Check progress against each individual target using matching boundaries and units; do not infer target achievement from aggregate emissions rows alone.",
+      "evidence_refs": [
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!A8",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!A16:C16",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!B17:C17",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!C18",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!A19:C19",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!A39:G39",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!A40:G40",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Climate!A42:G42",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        }
+      ],
+      "screened_at": "2026-11-28 13:27",
+      "carried_forward": true
+    },
+    {
+      "area": "Industry metrics",
+      "requirement": "Real estate industry metrics (energy, water, tenant sustainability)",
+      "status": "Partial",
+      "evidence": "The Supplement reports 2025 interior energy consumption of 871,208 MWh with 65.2% data coverage (Environment!A45:G45) and water consumption of 2,681,190 m³ with 78.3% data coverage (Environment!A168:G168). It says renewable-energy percentage by property subsector and the percentage in high-water-stress regions are not disclosed here, and tenant separate-metering is not tracked. This supports a Partial topic-evidence label.",
+      "action": "For operational use, identify which missing renewable, water-stress and tenant-metering metrics are applicable to RioCan’s chosen reporting framework.",
+      "evidence_refs": [
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Environment!A45:G45",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Environment!A67",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Environment!A159",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement (reporting year 2025) · Environment!A168:G168",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        }
+      ],
+      "screened_at": "2026-11-28 13:27",
+      "carried_forward": true
+    }
+  ],
+  "checked": "2026-11-29 01:07",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prior_checked": "2026-11-28 13:27",
+  "sources": [
+    {
+      "name": "2026 ESG Report",
+      "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf",
+      "sha256": "9805727c33b95866a9a90604478ec4b37fae808d33acd9dd9f3e88beea99c88d"
+    },
+    {
+      "name": "2026 ESG Supplement (reporting year 2025)",
+      "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx",
+      "sha256": "3591ffcd3ed8600e4702829728138c3b45d16bb041cd211003693475d87a71f4"
+    },
+    {
+      "name": "2025 Annual Report (Q4 2025 Report to Unitholders)",
+      "url": "https://s29.q4cdn.com/937534249/files/doc_financials/2025/q4/REI-Q4-2025-Report-to-Unitholders.pdf",
+      "sha256": "0dca8c5d89ea7830804bb80d146810b47f8fcc43a034a9e92c1bf291994973bf"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+ "_note": "SIMULATED example used only in Sample mode to demonstrate revision detection. Not a real change.",
+ "source_id": "watch_cssb_projects",
+ "date": "2026-11-24",
+ "analysis": {
+  "headline": "[Simulated example] CSSB moves CSDS 2 GHG amendments from 'Active' to 'Completed'",
+  "summary": "Simulated revision for the demo: on the CSSB project list, 'Proposed Amendments to CSDS 2: Amendments to Greenhouse Gas Emissions Disclosures' disappeared from Active Projects and appeared under Completed Projects, i.e. the amendments would now be final.",
+  "topic": "Disclosure Standards",
+  "substantive": true,
+  "confirmed": true,
+  "status": "Final (simulated)",
+  "why_it_matters": "Touches: RioCan's annual climate (GHG) reporting. Final changes to the CSDS 2 GHG rules would change what and how RioCan reports, adding disclosure work and cost. Direction: bad.",
+  "possible_gap": "Check whether RioCan's GHG measurement approach matches the amended CSDS 2 requirements.",
+  "next_step": "Read the final amendments on the CSSB site and compare with RioCan's GHG disclosures.",
+  "evidence_pages": [],
+  "relevance_score": 2,
+  "rubric": "rel3",
+  "revision": {
+   "since": "2026-11-23 07:45",
+   "added": [
+    "Completed: Proposed Amendments to CSDS 2: Amendments to Greenhouse Gas Emissions Disclosures (simulated)"
+   ],
+   "removed": [
+    "Proposed Amendments to CSDS 2: Amendments to Greenhouse Gas Emissions Disclosures"
+   ],
+   "simulated": true
+  },
+  "what_happened": "Simulated revision: on the CSSB project list, 'Proposed Amendments to CSDS 2: Amendments to Greenhouse Gas Emissions Disclosures' moved from Active Projects to Completed Projects.",
+  "touches": "RioCan's annual climate (GHG) reporting",
+  "effect": "Final changes to the CSDS 2 GHG rules would change what and how RioCan reports, adding disclosure work and cost.",
+  "direction": "bad",
+  "way": "rules_costs",
+  "steps": {
+   "extracted": {
+    "event": "CSDS 2 GHG amendments project moved to Completed (simulated)",
+    "event_type": "new_rule",
+    "companies": [
+     "CSSB"
+    ],
+    "places": [],
+    "numbers": [],
+    "official_or_final": true
+   },
+   "facts": [
+    "No RioCan property, tenant, competing landlord or RioCan city is named in the record."
+   ],
+   "gate": {
+    "relevant": true,
+    "reason": "An ESG disclosure standard that applies to TSX-listed landlords such as RioCan.",
+    "not_relevant_reason": null
+   },
+   "checks": [
+    "Simulated example for the demo (Sample mode), not a real change."
+   ]
+  }
+ }
+}

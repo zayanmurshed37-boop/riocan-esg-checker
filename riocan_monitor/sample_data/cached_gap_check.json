@@ -1,0 +1,129 @@
+{
+  "document": "RioCan 2026 ESG Report and 2026 ESG Supplement (reporting year 2025)",
+  "note": "Prepared sample screening, updated with RioCan ESG Supplement evidence on Nov 28, 2026. These AI suggestions have not been independently validated.",
+  "results": [
+    {
+      "area": "Governance",
+      "requirement": "Board and management oversight of climate-related risks and opportunities",
+      "status": "Partial",
+      "pages": [
+        8,
+        9
+      ],
+      "evidence": "The report mentions 'proper oversight and accountability' for climate strategy (p. 9) and refers readers to the 2024 ESG Report for governance structure (p. 8). No board committee or management role is named in this report.",
+      "action": "State which board committee and executives oversee climate, and how often, directly in the report."
+    },
+    {
+      "area": "Strategy",
+      "requirement": "Climate-related risks and opportunities and their effect on the business",
+      "status": "Partial",
+      "pages": [
+        9
+      ],
+      "evidence": "Three climate objectives are listed (resilience, emissions, governance and disclosure). For climate risks and opportunities the report points to the 2023 ESG Report and the 2025 Annual Report (p. 9).",
+      "action": "Bring a current list of climate risks and opportunities, with time horizons, into the report."
+    },
+    {
+      "area": "Strategy",
+      "requirement": "Climate resilience / scenario analysis",
+      "status": "Partial",
+      "pages": [
+        4,
+        9
+      ],
+      "evidence": "A physical climate risk framework screens assets with a third-party tool under SSP5-8.5 through 2050; elevated-risk assets get value-at-risk analysis (p. 9). No transition-risk scenario analysis is described.",
+      "action": "Add a transition-risk scenario (e.g. carbon pricing, policy change) alongside the physical-risk work."
+    },
+    {
+      "area": "Strategy",
+      "requirement": "Climate transition plan",
+      "status": "Gap",
+      "pages": [
+        10
+      ],
+      "evidence": "The ESG Report lists operational measures on p. 10. This prepared sample has not established whether a formal transition plan is disclosed elsewhere in RioCan’s materials.",
+      "action": "Review the full Report, Supplement and linked documents for a transition plan before treating this as a gap."
+    },
+    {
+      "area": "Risk management",
+      "requirement": "Process to identify, assess and manage climate risks",
+      "status": "Partial",
+      "pages": [
+        9
+      ],
+      "evidence": "The physical risk screening process is described, but the report says the framework is 'drafted' and will become 'fully operational' (p. 9); integration with enterprise risk management is not explained.",
+      "action": "Explain how climate risk feeds into RioCan's overall risk management process."
+    },
+    {
+      "area": "Metrics",
+      "requirement": "Scope 1 and Scope 2 GHG emissions",
+      "status": "Partial",
+      "pages": [
+        2,
+        10
+      ],
+      "evidence": "The Climate sheet reports 2025 Scope 1 and Scope 2 emissions in rows 39–41. The ESG Report also discusses limited assurance. Check the reporting boundaries and required methodology details.",
+      "action": "Review the Report and Supplement together against each applicable CSDS 2 emissions disclosure element.",
+      "evidence_refs": [
+        {
+          "label": "2026 ESG Supplement · Climate!A39:G41",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        }
+      ]
+    },
+    {
+      "area": "Metrics",
+      "requirement": "Scope 3 GHG emissions",
+      "status": "Partial",
+      "pages": [],
+      "evidence": "The Climate sheet reports 2025 Scope 3 emissions in row 42 and sets a target for downstream-leased assets in row 17. The earlier report-only “Gap” label was incorrect; completeness still needs review.",
+      "action": "Check Scope 3 categories, methods, boundaries and any applicable relief against the current guidance.",
+      "evidence_refs": [
+        {
+          "label": "2026 ESG Supplement · Climate!B17:C17",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement · Climate!A37:G42",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        }
+      ]
+    },
+    {
+      "area": "Targets",
+      "requirement": "Climate-related targets and progress",
+      "status": "Partial",
+      "pages": [],
+      "evidence": "The Climate sheet states quantified 2030 emissions targets for Scopes 1, 2 and 3 and a 2050 net-zero commitment. The earlier report-only “Gap” label was incorrect; progress and disclosure detail still need review.",
+      "action": "Check base years, progress measures, methods and cross-references against the current guidance.",
+      "evidence_refs": [
+        {
+          "label": "2026 ESG Supplement · Climate!A15:C19",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        }
+      ]
+    },
+    {
+      "area": "Industry metrics",
+      "requirement": "Real estate industry metrics (energy, water, tenant sustainability)",
+      "status": "Partial",
+      "pages": [
+        2,
+        3,
+        18
+      ],
+      "evidence": "The ESG Report discusses certifications and leases. The Supplement also contains a SASB Content Index and energy and water data in its Environment sheet; completeness remains to be reviewed.",
+      "action": "Check the SASB index and the Supplement’s Environment sheet against each applicable real estate metric.",
+      "evidence_refs": [
+        {
+          "label": "2026 ESG Supplement · SASB Content Index!A8:C19",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        },
+        {
+          "label": "2026 ESG Supplement · Environment!A23:P212",
+          "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+        }
+      ]
+    }
+  ]
+}

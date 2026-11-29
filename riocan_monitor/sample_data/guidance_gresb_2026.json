@@ -1,0 +1,33 @@
+{
+  "id": "gresb-ghg-scope-2026-prepared",
+  "mode": "Prepared example",
+  "guidance": {
+    "title": "2026 GRESB Real Estate Standard: GHG scope reclassification",
+    "publisher": "GRESB",
+    "published": "2025-10-29",
+    "stage": "2026 Standard update",
+    "url": "https://cdn.svc.gresb.com/gresb-prd-public/2025/Foundation/Real_Estate_Standard_2026_Updates.pdf",
+    "source_location": "Technical Refinements · Reclassification of GHG Scope",
+    "change": "For the 2026 Real Estate Standard, GRESB reclassifies emissions from energy used in landlord-controlled tenant spaces from Scope 3 to Scopes 1–2, aligning its treatment with the GHG Protocol's operational-control approach. GRESB says affected participants should reclassify both current- and previous-year figures in their 2026 GRESB reporting."
+  },
+  "comparison": {
+    "finding": "Review needed",
+    "applicability": "RioCan reports participation in GRESB and describes an operational-control emissions boundary. The update matters if any of its GRESB-reported assets include landlord-controlled tenant spaces affected by this change; the public passages do not establish that condition.",
+    "explanation": "RioCan's ESG Report describes its GRESB participation. Its Supplement says it uses the operational-control approach for GHG boundaries and separately describes downstream-leased asset Scope 3 methodology. These passages are relevant to the GRESB change, but they do not show how each tenant space was classified in RioCan's GRESB submission or whether prior-year figures needed reclassification.",
+    "review_action": "RioCan's sustainability team could check its GRESB asset-level data for landlord-controlled tenant spaces and, if any are affected, confirm the Scope 1–2 classification for current and previous years.",
+    "evidence_refs": [
+      {
+        "label": "2026 ESG Report p. 3",
+        "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=3"
+      },
+      {
+        "label": "2026 ESG Supplement (reporting year 2025) · Climate!A22",
+        "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+      },
+      {
+        "label": "2026 ESG Supplement (reporting year 2025) · Climate!A33",
+        "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+      }
+    ]
+  }
+}

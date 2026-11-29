@@ -1,0 +1,24 @@
+# RioCan ESG checker class project
+
+The working prototype is in [`riocan_monitor/`](riocan_monitor/). The four course PDFs are preserved in [`project_requirements/`](project_requirements/). Treat those PDFs as the project specification; the code's own README describes the current implementation. The prototype also includes RioCan's public 2026 ESG Supplement so the checker can search it alongside the ESG Report.
+
+## Run the prototype
+
+From `riocan_monitor/`, create a Python 3.11+ virtual environment, install `requirements.txt`, and start Streamlit:
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m streamlit run app.py
+```
+
+On Windows, use `run.bat` as described in the prototype README. Without an OpenRouter key, choose **Sample (offline, pre-computed)** and click **Run checks now**. Live AI analysis needs an `OPENROUTER_API_KEY` in a local `.env` file; do not put that key in a submitted ZIP.
+
+## Course requirements
+
+- `MGOC50 RioCan Project Description.pdf`: overall goal, deliverables, presentation and grading.
+- `MGOC50 RioCan Data Sources.pdf`: RioCan documents and monitoring sources.
+- `MGOC50 RioCan Minimum Expectations-1.pdf`: required MVP features, including portable demo, source updates, RAG, OpenRouter, dashboard and 100+ labelled records.
+- `MGOC50 RioCan Technical Implementation-1.pdf`: implementation guidance for collection, change detection, relevance and testing. It describes approaches to consider, not a requirement to use its example code verbatim.
+
+The prototype was extracted from `riocan_monitor.zip`. Its sample mode was tested on November 28, 2026; the dashboard loaded, a check completed, and a repeat check added no duplicate items. Live fetching and OpenRouter calls were not exercised in that test.

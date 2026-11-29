@@ -1,0 +1,1180 @@
+{
+ "test_set": {
+  "records": 147,
+  "by_kind": {
+   "news": 86,
+   "development_application": 20,
+   "building_permit": 12,
+   "council_agenda": 14,
+   "by_law": 15
+  },
+  "labels": {
+   "2": 13,
+   "1": 33,
+   "0": 100,
+   "3": 1
+  }
+ },
+ "methods": {
+  "A": {
+   "description": "Ask the LLM (one call, no definition)",
+   "n": 147,
+   "exact_accuracy": 0.395,
+   "within_1": 0.905,
+   "mae": 0.707,
+   "relevant_vs_not_accuracy": 0.49,
+   "alert_precision": 0.3,
+   "alert_recall": 0.643,
+   "alert_f1": 0.409,
+   "confusion": {
+    "0->0": 29,
+    "0->1": 59,
+    "0->2": 12,
+    "1->0": 3,
+    "1->1": 21,
+    "1->2": 8,
+    "1->3": 1,
+    "2->1": 4,
+    "2->2": 8,
+    "2->3": 1,
+    "3->0": 1
+   }
+  },
+  "B": {
+   "description": "One informed call (definition + facts + RAG, no gate)",
+   "n": 147,
+   "exact_accuracy": 0.714,
+   "within_1": 1.0,
+   "mae": 0.286,
+   "relevant_vs_not_accuracy": 0.769,
+   "alert_precision": 0.875,
+   "alert_recall": 0.5,
+   "alert_f1": 0.636,
+   "confusion": {
+    "0->0": 82,
+    "0->1": 18,
+    "1->0": 16,
+    "1->1": 16,
+    "1->2": 1,
+    "2->1": 7,
+    "2->2": 6,
+    "3->3": 1
+   }
+  },
+  "C": {
+   "description": "Agentic workflow v1 (Nov 25) - hybrid search, k=4",
+   "n": 118,
+   "exact_accuracy": 0.593,
+   "within_1": 0.975,
+   "mae": 0.441,
+   "relevant_vs_not_accuracy": 0.669,
+   "alert_precision": 0.625,
+   "alert_recall": 0.357,
+   "alert_f1": 0.455,
+   "confusion": {
+    "0->0": 54,
+    "0->1": 23,
+    "0->2": 2,
+    "1->0": 13,
+    "1->1": 11,
+    "1->2": 1,
+    "2->1": 8,
+    "2->2": 5,
+    "3->0": 1
+   }
+  },
+  "C_keyword_k4": {
+   "description": "Agentic workflow v1 - keyword search only, k=4",
+   "n": 118,
+   "exact_accuracy": 0.653,
+   "within_1": 0.992,
+   "mae": 0.364,
+   "relevant_vs_not_accuracy": 0.72,
+   "alert_precision": 0.857,
+   "alert_recall": 0.429,
+   "alert_f1": 0.571,
+   "confusion": {
+    "0->0": 57,
+    "0->1": 22,
+    "1->0": 10,
+    "1->1": 14,
+    "1->2": 1,
+    "2->1": 7,
+    "2->2": 6,
+    "3->0": 1
+   }
+  },
+  "C_hybrid_k8": {
+   "description": "Agentic workflow v1 - hybrid search, k=8",
+   "n": 118,
+   "exact_accuracy": 0.619,
+   "within_1": 0.992,
+   "mae": 0.398,
+   "relevant_vs_not_accuracy": 0.686,
+   "alert_precision": 0.857,
+   "alert_recall": 0.429,
+   "alert_f1": 0.571,
+   "confusion": {
+    "0->0": 56,
+    "0->1": 23,
+    "1->0": 13,
+    "1->1": 11,
+    "1->2": 1,
+    "2->1": 7,
+    "2->2": 6,
+    "3->0": 1
+   }
+  },
+  "C2": {
+   "description": "Agentic workflow v2 (code-first gate, AIF property names, RioCan's examples) - hybrid search, k=4",
+   "n": 147,
+   "exact_accuracy": 0.68,
+   "within_1": 0.993,
+   "mae": 0.327,
+   "relevant_vs_not_accuracy": 0.735,
+   "alert_precision": 0.667,
+   "alert_recall": 0.714,
+   "alert_f1": 0.69,
+   "confusion": {
+    "0->0": 70,
+    "0->1": 30,
+    "1->0": 8,
+    "1->1": 20,
+    "1->2": 5,
+    "2->0": 1,
+    "2->1": 3,
+    "2->2": 9,
+    "3->3": 1
+   }
+  },
+  "C2_keyword_k4": {
+   "description": "Agentic workflow v2 - keyword search only, k=4",
+   "n": 147,
+   "exact_accuracy": 0.653,
+   "within_1": 0.993,
+   "mae": 0.354,
+   "relevant_vs_not_accuracy": 0.714,
+   "alert_precision": 0.667,
+   "alert_recall": 0.571,
+   "alert_f1": 0.615,
+   "confusion": {
+    "0->0": 68,
+    "0->1": 32,
+    "1->0": 9,
+    "1->1": 20,
+    "1->2": 4,
+    "2->0": 1,
+    "2->1": 5,
+    "2->2": 7,
+    "3->3": 1
+   }
+  }
+ },
+ "by_kind": {
+  "building_permit": {
+   "A": {
+    "n": 12,
+    "exact_accuracy": 0.333,
+    "within_1": 0.917,
+    "mae": 0.75,
+    "relevant_vs_not_accuracy": 0.667,
+    "alert_precision": 0.5,
+    "alert_recall": 0.333,
+    "alert_f1": 0.4,
+    "confusion": {
+     "0->0": 1,
+     "0->1": 4,
+     "1->1": 3,
+     "1->3": 1,
+     "2->1": 2,
+     "2->3": 1
+    }
+   },
+   "B": {
+    "n": 12,
+    "exact_accuracy": 0.667,
+    "within_1": 1.0,
+    "mae": 0.333,
+    "relevant_vs_not_accuracy": 0.917,
+    "alert_precision": 0.5,
+    "alert_recall": 0.333,
+    "alert_f1": 0.4,
+    "confusion": {
+     "0->0": 4,
+     "0->1": 1,
+     "1->1": 3,
+     "1->2": 1,
+     "2->1": 2,
+     "2->2": 1
+    }
+   },
+   "C": {
+    "n": 12,
+    "exact_accuracy": 0.5,
+    "within_1": 1.0,
+    "mae": 0.5,
+    "relevant_vs_not_accuracy": 0.75,
+    "alert_precision": 0.5,
+    "alert_recall": 0.333,
+    "alert_f1": 0.4,
+    "confusion": {
+     "0->0": 2,
+     "0->1": 3,
+     "1->1": 3,
+     "1->2": 1,
+     "2->1": 2,
+     "2->2": 1
+    }
+   },
+   "C_keyword_k4": {
+    "n": 12,
+    "exact_accuracy": 0.5,
+    "within_1": 1.0,
+    "mae": 0.5,
+    "relevant_vs_not_accuracy": 0.75,
+    "alert_precision": 0.5,
+    "alert_recall": 0.333,
+    "alert_f1": 0.4,
+    "confusion": {
+     "0->0": 2,
+     "0->1": 3,
+     "1->1": 3,
+     "1->2": 1,
+     "2->1": 2,
+     "2->2": 1
+    }
+   },
+   "C_hybrid_k8": {
+    "n": 12,
+    "exact_accuracy": 0.5,
+    "within_1": 1.0,
+    "mae": 0.5,
+    "relevant_vs_not_accuracy": 0.75,
+    "alert_precision": 0.5,
+    "alert_recall": 0.333,
+    "alert_f1": 0.4,
+    "confusion": {
+     "0->0": 2,
+     "0->1": 3,
+     "1->1": 3,
+     "1->2": 1,
+     "2->1": 2,
+     "2->2": 1
+    }
+   },
+   "C2": {
+    "n": 12,
+    "exact_accuracy": 0.417,
+    "within_1": 1.0,
+    "mae": 0.583,
+    "relevant_vs_not_accuracy": 0.583,
+    "alert_precision": 0.667,
+    "alert_recall": 0.667,
+    "alert_f1": 0.667,
+    "confusion": {
+     "0->1": 5,
+     "1->1": 3,
+     "1->2": 1,
+     "2->1": 1,
+     "2->2": 2
+    }
+   },
+   "C2_keyword_k4": {
+    "n": 12,
+    "exact_accuracy": 0.333,
+    "within_1": 1.0,
+    "mae": 0.667,
+    "relevant_vs_not_accuracy": 0.583,
+    "alert_precision": 0.5,
+    "alert_recall": 0.333,
+    "alert_f1": 0.4,
+    "confusion": {
+     "0->1": 5,
+     "1->1": 3,
+     "1->2": 1,
+     "2->1": 2,
+     "2->2": 1
+    }
+   }
+  },
+  "by_law": {
+   "A": {
+    "n": 15,
+    "exact_accuracy": 0.533,
+    "within_1": 1.0,
+    "mae": 0.467,
+    "relevant_vs_not_accuracy": 0.533,
+    "alert_precision": 0.0,
+    "alert_recall": 0.0,
+    "alert_f1": 0.0,
+    "confusion": {
+     "0->0": 4,
+     "0->1": 7,
+     "1->1": 4
+    }
+   },
+   "B": {
+    "n": 15,
+    "exact_accuracy": 0.933,
+    "within_1": 1.0,
+    "mae": 0.067,
+    "relevant_vs_not_accuracy": 0.933,
+    "alert_precision": 0.0,
+    "alert_recall": 0.0,
+    "alert_f1": 0.0,
+    "confusion": {
+     "0->0": 11,
+     "1->0": 1,
+     "1->1": 3
+    }
+   },
+   "C": {},
+   "C_keyword_k4": {},
+   "C_hybrid_k8": {},
+   "C2": {
+    "n": 15,
+    "exact_accuracy": 0.867,
+    "within_1": 1.0,
+    "mae": 0.133,
+    "relevant_vs_not_accuracy": 1.0,
+    "alert_precision": 0.0,
+    "alert_recall": 0.0,
+    "alert_f1": 0.0,
+    "confusion": {
+     "0->0": 11,
+     "1->1": 2,
+     "1->2": 2
+    }
+   },
+   "C2_keyword_k4": {
+    "n": 15,
+    "exact_accuracy": 0.933,
+    "within_1": 1.0,
+    "mae": 0.067,
+    "relevant_vs_not_accuracy": 1.0,
+    "alert_precision": 0.0,
+    "alert_recall": 0.0,
+    "alert_f1": 0.0,
+    "confusion": {
+     "0->0": 11,
+     "1->1": 3,
+     "1->2": 1
+    }
+   }
+  },
+  "council_agenda": {
+   "A": {
+    "n": 14,
+    "exact_accuracy": 0.5,
+    "within_1": 1.0,
+    "mae": 0.5,
+    "relevant_vs_not_accuracy": 0.5,
+    "alert_precision": 0.0,
+    "alert_recall": 0.0,
+    "alert_f1": 0.0,
+    "confusion": {
+     "0->0": 4,
+     "0->1": 6,
+     "1->0": 1,
+     "1->1": 3
+    }
+   },
+   "B": {
+    "n": 14,
+    "exact_accuracy": 0.929,
+    "within_1": 1.0,
+    "mae": 0.071,
+    "relevant_vs_not_accuracy": 0.929,
+    "alert_precision": 0.0,
+    "alert_recall": 0.0,
+    "alert_f1": 0.0,
+    "confusion": {
+     "0->0": 10,
+     "1->0": 1,
+     "1->1": 3
+    }
+   },
+   "C": {},
+   "C_keyword_k4": {},
+   "C_hybrid_k8": {},
+   "C2": {
+    "n": 14,
+    "exact_accuracy": 0.929,
+    "within_1": 1.0,
+    "mae": 0.071,
+    "relevant_vs_not_accuracy": 1.0,
+    "alert_precision": 0.0,
+    "alert_recall": 0.0,
+    "alert_f1": 0.0,
+    "confusion": {
+     "0->0": 10,
+     "1->1": 3,
+     "1->2": 1
+    }
+   },
+   "C2_keyword_k4": {
+    "n": 14,
+    "exact_accuracy": 0.857,
+    "within_1": 1.0,
+    "mae": 0.143,
+    "relevant_vs_not_accuracy": 0.929,
+    "alert_precision": 0.0,
+    "alert_recall": 0.0,
+    "alert_f1": 0.0,
+    "confusion": {
+     "0->0": 9,
+     "0->1": 1,
+     "1->1": 3,
+     "1->2": 1
+    }
+   }
+  },
+  "development_application": {
+   "A": {
+    "n": 20,
+    "exact_accuracy": 0.5,
+    "within_1": 0.95,
+    "mae": 0.6,
+    "relevant_vs_not_accuracy": 0.55,
+    "alert_precision": 0.0,
+    "alert_recall": 0.0,
+    "alert_f1": 0.0,
+    "confusion": {
+     "0->0": 4,
+     "0->1": 6,
+     "1->0": 2,
+     "1->1": 6,
+     "2->1": 1,
+     "3->0": 1
+    }
+   },
+   "B": {
+    "n": 20,
+    "exact_accuracy": 0.55,
+    "within_1": 1.0,
+    "mae": 0.45,
+    "relevant_vs_not_accuracy": 0.6,
+    "alert_precision": 1.0,
+    "alert_recall": 0.5,
+    "alert_f1": 0.667,
+    "confusion": {
+     "0->0": 9,
+     "0->1": 1,
+     "1->0": 7,
+     "1->1": 1,
+     "2->1": 1,
+     "3->3": 1
+    }
+   },
+   "C": {
+    "n": 20,
+    "exact_accuracy": 0.5,
+    "within_1": 0.95,
+    "mae": 0.6,
+    "relevant_vs_not_accuracy": 0.55,
+    "alert_precision": 0.0,
+    "alert_recall": 0.0,
+    "alert_f1": 0.0,
+    "confusion": {
+     "0->0": 9,
+     "0->1": 1,
+     "1->0": 7,
+     "1->1": 1,
+     "2->1": 1,
+     "3->0": 1
+    }
+   },
+   "C_keyword_k4": {
+    "n": 20,
+    "exact_accuracy": 0.65,
+    "within_1": 0.95,
+    "mae": 0.45,
+    "relevant_vs_not_accuracy": 0.7,
+    "alert_precision": 0.0,
+    "alert_recall": 0.0,
+    "alert_f1": 0.0,
+    "confusion": {
+     "0->0": 9,
+     "0->1": 1,
+     "1->0": 4,
+     "1->1": 4,
+     "2->1": 1,
+     "3->0": 1
+    }
+   },
+   "C_hybrid_k8": {
+    "n": 20,
+    "exact_accuracy": 0.45,
+    "within_1": 0.95,
+    "mae": 0.65,
+    "relevant_vs_not_accuracy": 0.5,
+    "alert_precision": 0.0,
+    "alert_recall": 0.0,
+    "alert_f1": 0.0,
+    "confusion": {
+     "0->0": 9,
+     "0->1": 1,
+     "1->0": 8,
+     "2->1": 1,
+     "3->0": 1
+    }
+   },
+   "C2": {
+    "n": 20,
+    "exact_accuracy": 0.7,
+    "within_1": 0.95,
+    "mae": 0.35,
+    "relevant_vs_not_accuracy": 0.7,
+    "alert_precision": 1.0,
+    "alert_recall": 0.5,
+    "alert_f1": 0.667,
+    "confusion": {
+     "0->0": 8,
+     "0->1": 2,
+     "1->0": 3,
+     "1->1": 5,
+     "2->0": 1,
+     "3->3": 1
+    }
+   },
+   "C2_keyword_k4": {
+    "n": 20,
+    "exact_accuracy": 0.6,
+    "within_1": 0.95,
+    "mae": 0.45,
+    "relevant_vs_not_accuracy": 0.6,
+    "alert_precision": 1.0,
+    "alert_recall": 0.5,
+    "alert_f1": 0.667,
+    "confusion": {
+     "0->0": 7,
+     "0->1": 3,
+     "1->0": 4,
+     "1->1": 4,
+     "2->0": 1,
+     "3->3": 1
+    }
+   }
+  },
+  "news": {
+   "A": {
+    "n": 86,
+    "exact_accuracy": 0.337,
+    "within_1": 0.86,
+    "mae": 0.802,
+    "relevant_vs_not_accuracy": 0.442,
+    "alert_precision": 0.286,
+    "alert_recall": 0.889,
+    "alert_f1": 0.432,
+    "confusion": {
+     "0->0": 16,
+     "0->1": 36,
+     "0->2": 12,
+     "1->1": 5,
+     "1->2": 8,
+     "2->1": 1,
+     "2->2": 8
+    }
+   },
+   "B": {
+    "n": 86,
+    "exact_accuracy": 0.686,
+    "within_1": 1.0,
+    "mae": 0.314,
+    "relevant_vs_not_accuracy": 0.733,
+    "alert_precision": 1.0,
+    "alert_recall": 0.556,
+    "alert_f1": 0.714,
+    "confusion": {
+     "0->0": 48,
+     "0->1": 16,
+     "1->0": 7,
+     "1->1": 6,
+     "2->1": 4,
+     "2->2": 5
+    }
+   },
+   "C": {
+    "n": 86,
+    "exact_accuracy": 0.628,
+    "within_1": 0.977,
+    "mae": 0.395,
+    "relevant_vs_not_accuracy": 0.686,
+    "alert_precision": 0.667,
+    "alert_recall": 0.444,
+    "alert_f1": 0.533,
+    "confusion": {
+     "0->0": 43,
+     "0->1": 19,
+     "0->2": 2,
+     "1->0": 6,
+     "1->1": 7,
+     "2->1": 5,
+     "2->2": 4
+    }
+   },
+   "C_keyword_k4": {
+    "n": 86,
+    "exact_accuracy": 0.674,
+    "within_1": 1.0,
+    "mae": 0.326,
+    "relevant_vs_not_accuracy": 0.721,
+    "alert_precision": 1.0,
+    "alert_recall": 0.556,
+    "alert_f1": 0.714,
+    "confusion": {
+     "0->0": 46,
+     "0->1": 18,
+     "1->0": 6,
+     "1->1": 7,
+     "2->1": 4,
+     "2->2": 5
+    }
+   },
+   "C_hybrid_k8": {
+    "n": 86,
+    "exact_accuracy": 0.674,
+    "within_1": 1.0,
+    "mae": 0.326,
+    "relevant_vs_not_accuracy": 0.721,
+    "alert_precision": 1.0,
+    "alert_recall": 0.556,
+    "alert_f1": 0.714,
+    "confusion": {
+     "0->0": 45,
+     "0->1": 19,
+     "1->0": 5,
+     "1->1": 8,
+     "2->1": 4,
+     "2->2": 5
+    }
+   },
+   "C2": {
+    "n": 86,
+    "exact_accuracy": 0.64,
+    "within_1": 1.0,
+    "mae": 0.36,
+    "relevant_vs_not_accuracy": 0.674,
+    "alert_precision": 0.875,
+    "alert_recall": 0.778,
+    "alert_f1": 0.824,
+    "confusion": {
+     "0->0": 41,
+     "0->1": 23,
+     "1->0": 5,
+     "1->1": 7,
+     "1->2": 1,
+     "2->1": 2,
+     "2->2": 7
+    }
+   },
+   "C2_keyword_k4": {
+    "n": 86,
+    "exact_accuracy": 0.628,
+    "within_1": 1.0,
+    "mae": 0.372,
+    "relevant_vs_not_accuracy": 0.674,
+    "alert_precision": 0.857,
+    "alert_recall": 0.667,
+    "alert_f1": 0.75,
+    "confusion": {
+     "0->0": 41,
+     "0->1": 23,
+     "1->0": 5,
+     "1->1": 7,
+     "1->2": 1,
+     "2->1": 3,
+     "2->2": 6
+    }
+   }
+  }
+ },
+ "system": {
+  "description": "Dashboard as built: workflow C2 for news and planning records, code rules for permits, code filter before agenda items",
+  "n": 147,
+  "exact_accuracy": 0.687,
+  "within_1": 0.993,
+  "mae": 0.32,
+  "relevant_vs_not_accuracy": 0.748,
+  "alert_precision": 0.647,
+  "alert_recall": 0.786,
+  "alert_f1": 0.71,
+  "confusion": {
+   "0->0": 73,
+   "0->1": 27,
+   "1->0": 9,
+   "1->1": 18,
+   "1->2": 6,
+   "2->0": 1,
+   "2->1": 2,
+   "2->2": 9,
+   "2->3": 1,
+   "3->3": 1
+  }
+ },
+ "disagreements_C": [
+  {
+   "id": "T003",
+   "kind": "news",
+   "title": "CSSB’s Reflections from Montréal",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Event recap by the CSSB; no rule or deadline changes.",
+   "model_explanation": "Touches: none. No direct change to rent, occupancy or costs; it is background commentary on the voluntary CSDS framework that RioCan already monitors and references in its own disclosure. Direction: unclear."
+  },
+  {
+   "id": "T005",
+   "kind": "news",
+   "title": "Loblaw Q3 Food Sales Slow as Online Growth Hits 16.9%",
+   "label": 2,
+   "predicted": 1,
+   "label_explanation": "Q3 results of Loblaw (#3 tenant) with sales trends: tenant health.",
+   "model_explanation": "Touches: Loblaws/Shoppers Drug Mart, RioCan's #3 tenant (4.2% of annualized rent, 55 locations, 8.2 years of lease term left), including properties such as 5th & 3rd - East Village, Market At Citadel Village, RioCan Meadows, RioCan Signal Hill Centre and Sage Hill Crossing.. Slower food sales at a m"
+  },
+  {
+   "id": "T008",
+   "kind": "news",
+   "title": "Canadian Tire Corporation Reports Strong Third Quarter 2026 Results and Annual Dividend Increase",
+   "label": 2,
+   "predicted": 1,
+   "label_explanation": "Q3 results of Canadian Tire (#1 tenant): tenant health.",
+   "model_explanation": "Touches: Canadian Tire Corporation, RioCan's #1 tenant (4.9% of annualized rent, 54 locations, 7.4 years of lease term left), including brands at 26 RioCan properties such as East Hills (Calgary), RioCan Beacon Hill (Calgary), RioCan Shawnessy (Calgary), South Edmonton Common (Edmonton) and South Tr"
+  },
+  {
+   "id": "T011",
+   "kind": "news",
+   "title": "ISSB urged to make its nature-related disclosure a standard",
+   "label": 1,
+   "predicted": 0,
+   "label_explanation": "Advocacy for a mandatory ISSB nature standard: possible future disclosure rule; background.",
+   "model_explanation": "Touches: none. No effect on RioCan found. Direction: unclear."
+  },
+  {
+   "id": "T012",
+   "kind": "news",
+   "title": "What is keeping the C$0.15417 monthly distribution intact at SmartCentres Real Estate Investment Trust (TSX:SRU.UN), an ",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Opinion piece on a peer's distribution; no new event.",
+   "model_explanation": "Touches: none. No direct effect on RioCan's rent, occupancy, costs or rights; it is background commentary on a competing Canadian retail REIT's distribution. Direction: unclear."
+  },
+  {
+   "id": "T013",
+   "kind": "news",
+   "title": "BLUETTI Strengthens Canadian Tire Partnership with In-Store Product Availability Across Canada",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Supplier product deal at Canadian Tire: leaves its stores untouched.",
+   "model_explanation": "Touches: Canadian Tire Corporation, RioCan's #1 tenant (4.9% of annualized rent, 54 locations, 7.4 years of lease term left), including stores at RioCan properties such as East Hills, RioCan Beacon Hill, RioCan Shawnessy, South Edmonton Common and South Trail Crossing.. A deeper product partnership "
+  },
+  {
+   "id": "T014",
+   "kind": "news",
+   "title": "Why George Weston Limited (TSX:WN) Climbed on the S&P/TSX Composite on Third-Quarter Earnings Growth From Loblaw and Cho",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Stock move of Loblaw's parent company: no new information about Loblaw's stores (rule 4).",
+   "model_explanation": "Touches: Loblaw (Loblaws/Shoppers Drug Mart), RioCan's #3 tenant with 4.2% of annualized rent across 55 locations, and competing landlord Choice Properties.. Loblaw earnings growth is a mild positive for tenant health, but the record gives no store counts or same-store sales, so no clear effect on R"
+  },
+  {
+   "id": "T015",
+   "kind": "news",
+   "title": "No Frills is coming to more Ontario small towns — here's why",
+   "label": 1,
+   "predicted": 2,
+   "label_explanation": "No Frills (Loblaw) expanding into small towns, mostly outside RioCan markets: background.",
+   "model_explanation": "Touches: No Frills, a Loblaws/Shoppers Drug Mart brand; Loblaws/Shoppers Drug Mart is RioCan's #3 tenant with 4.2% of annualized rent, 55 locations and 8.2 years of lease term left, and is listed at 43 RioCan properties including RioCan Langley South and Corbett Centre.. A stronger, expanding grocer"
+  },
+  {
+   "id": "T016",
+   "kind": "news",
+   "title": "New way to get cheaper food at Loblaw stores across Canada",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Loblaw price/loyalty program: no change to stores or leases.",
+   "model_explanation": "Touches: Loblaws/Shoppers Drug Mart, RioCan's #3 tenant (4.2% of annualized rent, 55 locations, 8.2 years of lease term left), including properties such as 5th & 3rd - East Village, Market At Citadel Village, RioCan Meadows, RioCan Signal Hill Centre and Sage Hill Crossing.. No clear effect on rent,"
+  },
+  {
+   "id": "T017",
+   "kind": "news",
+   "title": "Why Is SmartCentres REIT's Monthly Distribution in Focus?",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Opinion piece on a peer's distribution.",
+   "model_explanation": "Touches: none. No direct effect on RioCan's rent, occupancy, costs or rights; at most background on a competing landlord's distribution. Direction: unclear."
+  },
+  {
+   "id": "T018",
+   "kind": "news",
+   "title": "Choice Properties Pays Monthly: Does the Yield Compensate for Higher Rates?",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Opinion piece on a peer's yield.",
+   "model_explanation": "Touches: none. No direct effect on RioCan's rent, occupancy, costs or rights; it is background commentary on a competing landlord's yield in a higher-rate environment. Direction: unclear."
+  },
+  {
+   "id": "T019",
+   "kind": "news",
+   "title": "Can Loblaw (TSX:L) Sustain Its Retail Momentum Across Canada?",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Opinion piece on Loblaw's momentum; no new event.",
+   "model_explanation": "Touches: Loblaw (Loblaws/Shoppers Drug Mart), RioCan's #3 tenant at 4.2% of annualized rent across 55 locations, including properties such as RioCan Signal Hill Centre and Sage Hill Crossing (Calgary) and RioCan Meadows (Edmonton).. No measurable effect: it is commentary with no results, store count"
+  },
+  {
+   "id": "T021",
+   "kind": "news",
+   "title": "Canadian Tire Corporation, Limited (TSX:CTC.A) Expands Hudson's Bay Stripes to SportChek With KitchenAid, Owala Tie-Ups",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Brand licensing at SportChek: stores untouched.",
+   "model_explanation": "Touches: Canadian Tire Corporation, RioCan's #1 tenant (4.6% of annualized contractual gross rent, 5.2 years weighted average remaining lease term), including SportChek, at 26 RioCan properties such as East Hills, RioCan Beacon Hill, RioCan Shawnessy, South Edmonton Common and South Trail Crossing.."
+  },
+  {
+   "id": "T022",
+   "kind": "news",
+   "title": "Calgary forges ahead with research, land-use amendments for large-scale data centres",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Calgary zoning for data centres: no effect on retail properties.",
+   "model_explanation": "Touches: RioCan's Calgary region (11 properties, 12.1% of fair value); no specific property named. Could change what can be built or leased on RioCan's Calgary land, but no specific RioCan site is identified and the amendments are not final, so the effect on rent, occupancy or costs is unclear. Dire"
+  },
+  {
+   "id": "T023",
+   "kind": "news",
+   "title": "FreshCo to open first Vancouver store",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "FreshCo (Sobeys) opens one store in Vancouver, not at or near a RioCan property: no link (rule 1).",
+   "model_explanation": "Touches: FreshCo (Sobeys/Safeway), RioCan's #7 tenant with 1.9% of annualized rent and 23 locations; Vancouver region, where RioCan has 3 properties (4.9% of fair value).. A new FreshCo in Vancouver could signal the banner's expansion into a RioCan market, but the record does not identify a RioCan p"
+  },
+  {
+   "id": "T026",
+   "kind": "news",
+   "title": "Canadian Tire Expands AI-Powered Pricing and Merchandising Across Retail Operations",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Pricing technology at Canadian Tire: stores untouched.",
+   "model_explanation": "Touches: Canadian Tire Corporation, RioCan's #1 tenant (4.9% of annualized rent, 54 locations, 7.4 years of lease term left), including stores at East Hills, RioCan Beacon Hill, RioCan Shawnessy, South Edmonton Common and South Trail Crossing.. No direct change to rent, occupancy or costs; an operat"
+  },
+  {
+   "id": "T027",
+   "kind": "news",
+   "title": "Canadian Retail Brands Diverge as Aritzia, Dollarama Gain and lululemon Falls in Kantar Ranking",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Brand-perception ranking; no effect on stores.",
+   "model_explanation": "Touches: Dollarama, a RioCan top-10 tenant (2.0% of annualized rent, 70 locations, 6.7 years of lease term left), including stores at 2950 Carling Avenue (Ottawa), Ajax Marketplace (Ajax) and Centre Carnaval Pierrefonds (Pierrefonds).. A brand-strength ranking is only indirect evidence; Dollarama ga"
+  },
+  {
+   "id": "T029",
+   "kind": "news",
+   "title": "New stores: Walmart, No Frills, Shoppers Drug Mart, FreshCo",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Local round-up of single store openings, not at or near a RioCan property: no link (rule 1).",
+   "model_explanation": "Touches: Shoppers Drug Mart and No Frills (both Loblaws/Shoppers Drug Mart, RioCan's #3 tenant, 4.2% of annualized rent, 55 locations) and FreshCo (Sobeys/Safeway); Walmart is also a RioCan tenant, e.g. at Grandview Corners, Surrey, BC.. No specific RioCan property is identified, so the effect on re"
+  },
+  {
+   "id": "T030",
+   "kind": "news",
+   "title": "CSSB announces inaugural members of new Sustainability Standards Advisory Committee",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Advisory committee members named: staffing news.",
+   "model_explanation": "Touches: none directly; the committee's work relates to the CSDS disclosure framework RioCan already monitors (Q3 2026 Report to Unitholders p. 51). No immediate change to rent, occupancy or costs; it is governance groundwork for the CSDS standards RioCan expects to affect its sustainability reporti"
+  },
+  {
+   "id": "T032",
+   "kind": "news",
+   "title": "Vancouver's first budget-friendly FreshCo grocery store opens in former Toys 'R' Us, beneath landmark BowMac sign",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "One FreshCo store opens in Vancouver, not at or near a RioCan property: no link (rule 1).",
+   "model_explanation": "Touches: FreshCo (Sobeys/Safeway, RioCan's #7 tenant at 1.9% of annualized rent, 23 locations); no specific RioCan property is named in the record, though Sobeys/Safeway brands appear at 17 RioCan properties including Jasper Gates Shopping Centre (Edmonton), Northgate Village Shopping Centre (Calgar"
+  },
+  {
+   "id": "T033",
+   "kind": "news",
+   "title": "CSSB Finalizes Membership of Sustainability Technical and Implementation Advisory Committee",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Advisory committee membership finalized: staffing news.",
+   "model_explanation": "Touches: none directly; the committee's work relates to the CSDS disclosure framework that RioCan monitors for its own reporting. No direct change to rent, occupancy or property costs; it is background on the evolution of the CSDS sustainability disclosure standards that RioCan already tracks, which"
+  },
+  {
+   "id": "T034",
+   "kind": "news",
+   "title": "No Frills opens new store in southern Ontario",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "One No Frills store opens in southern Ontario, location not tied to a RioCan property: no link (rule 1).",
+   "model_explanation": "Touches: No Frills (Loblaws/Shoppers Drug Mart, RioCan's #3 tenant, 4.2% of annualized rent, 55 locations); no specific RioCan property named.. A new No Frills store could draw grocery traffic and support occupancy in its trade area, but it is not identified as a RioCan site, so any rent or occupanc"
+  },
+  {
+   "id": "T035",
+   "kind": "news",
+   "title": "Edmonton mulls higher property taxes on short-term rentals",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Short-term-rental property tax in Edmonton: does not apply to RioCan's retail.",
+   "model_explanation": "Touches: RioCan's Edmonton region (8 properties, 5.0% of fair value), though no specific property is named.. A short-term rental tax in Edmonton would not directly change rent, occupancy or costs at RioCan's grocery-anchored centres; any effect on RioCan is indirect and unclear. Direction: unclear."
+  },
+  {
+   "id": "T041",
+   "kind": "news",
+   "title": "Edmonton City Centre mall revamp starting next year under new owners",
+   "label": 1,
+   "predicted": 0,
+   "label_explanation": "Competing downtown Edmonton mall to be revamped: market background in a RioCan city.",
+   "model_explanation": "Touches: none. No effect on RioCan found. Direction: unclear."
+  },
+  {
+   "id": "T055",
+   "kind": "news",
+   "title": "TNFD Calls for Mandatory ISSB Nature Reporting Standard by 2030",
+   "label": 1,
+   "predicted": 0,
+   "label_explanation": "TNFD call for a mandatory ISSB nature standard by 2030: possible future rule; background.",
+   "model_explanation": "Touches: none. No effect on RioCan found. Direction: unclear."
+  },
+  {
+   "id": "T062",
+   "kind": "news",
+   "title": "November 2026 ISSB Update and podcast now available",
+   "label": 1,
+   "predicted": 0,
+   "label_explanation": "ISSB monthly update on standard-setting decisions: background on future rules.",
+   "model_explanation": "Touches: none. No effect on RioCan found. Direction: unclear."
+  },
+  {
+   "id": "T066",
+   "kind": "news",
+   "title": "Metro, Sobeys, RCSS and Walmart among Canada’s Most Trusted grocers",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Brand-trust ranking; no effect.",
+   "model_explanation": "Touches: Metro/Jean Coutu (RioCan's #4 tenant, 2.5% of annualized rent, 33 locations) and Sobeys/Safeway (1.9%, 23 locations), plus Walmart (1.9%, 11 locations); e.g. Metro at Riocan Newmarket, Riocan Southgate, Riocan Orleans, Shoppers World Danforth.. No change to rent, occupancy or costs; a brand"
+  },
+  {
+   "id": "T067",
+   "kind": "news",
+   "title": "North York man faces 95 charges after 32 thefts from Hamilton LCBO, Shoppers Drug Mart stores",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Theft charges; no effect.",
+   "model_explanation": "Touches: Shoppers Drug Mart (Loblaws/Shoppers Drug Mart, RioCan's #3 tenant, 4.2% of annualized rent, 55 locations); Hamilton is not listed among RioCan's Hamilton properties (Hamilton Walmart Centre, RioCan Upper James, South Hamilton Square), and no specific RioCan property is named.. No direct ch"
+  },
+  {
+   "id": "T081",
+   "kind": "news",
+   "title": "Choice Properties Real Estate Investment Trust (S&P/TSX Composite Index: CHP.UN) Mid Value Stock: Dividend Sustainabilit",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Stock commentary on a peer; no event.",
+   "model_explanation": "Touches: none. No direct effect on RioCan's rent, occupancy, costs or rights; it is background commentary on a competing landlord's dividend sustainability. Direction: unclear."
+  },
+  {
+   "id": "T082",
+   "kind": "news",
+   "title": "How Is CT REIT (TSX:CRT-UN) Continuing Its Monthly Distribution Programme?",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Stock commentary on CT REIT; no event.",
+   "model_explanation": "Touches: none. No effect on RioCan's rent, occupancy, costs or rights; it is only commentary about a competing landlord's distribution programme. Direction: unclear."
+  },
+  {
+   "id": "T083",
+   "kind": "news",
+   "title": "Real estate investors’ buying intentions hit 15-year high: PwC",
+   "label": 1,
+   "predicted": 0,
+   "label_explanation": "Real estate investors' buying intentions at a 15-year high: capital-market background.",
+   "model_explanation": "Touches: none. No effect on RioCan found. Direction: unclear."
+  },
+  {
+   "id": "T087",
+   "kind": "development_application",
+   "title": "Rezoning / Official Plan amendment 26 264636 NNY 06 OZ — 500 Sheppard Ave W",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Residential tower with no RioCan property nearby.",
+   "model_explanation": "Touches: none — the record does not identify 500 Sheppard Ave W as a RioCan property. No identified effect on RioCan rent, occupancy, costs or rights; it is a nearby GTA development application that could add residential density in a market where RioCan operates. Direction: unclear."
+  },
+  {
+   "id": "T093",
+   "kind": "development_application",
+   "title": "Rezoning / Official Plan amendment 26 148240 STE 11 OZ — 2 Bloor St E",
+   "label": 1,
+   "predicted": 0,
+   "label_explanation": "Former Bay retail floors at Yonge/Bloor turned into self-storage, near 11 Yorkville Ave: background.",
+   "model_explanation": "Touches: none. No effect on RioCan found. Direction: unclear."
+  },
+  {
+   "id": "T094",
+   "kind": "development_application",
+   "title": "Rezoning / Official Plan amendment 26 122654 STE 12 OZ — 1960 Yonge St",
+   "label": 1,
+   "predicted": 0,
+   "label_explanation": "379-unit tower about 1 km from RioCan's Yonge Eglinton properties: trade-area background.",
+   "model_explanation": "Touches: 1960 Yonge St, Toronto — not identified in the facts as a RioCan property. If the site is a RioCan property, the application would change what RioCan can build or lease there; the facts do not confirm RioCan ownership, so no direct effect on RioCan rent, occupancy or costs can be establishe"
+  },
+  {
+   "id": "T095",
+   "kind": "development_application",
+   "title": "Rezoning / Official Plan amendment 26 121487 NNY 18 OZ — 5220 Yonge St",
+   "label": 1,
+   "predicted": 0,
+   "label_explanation": "Seniors housing conversion about 300 m from RioCan Empress: small trade-area change.",
+   "model_explanation": "Touches: none. No effect on RioCan found. Direction: unclear."
+  },
+  {
+   "id": "T096",
+   "kind": "development_application",
+   "title": "Rezoning / Official Plan amendment 25 269654 STE 09 OZ — 1439 Bloor St W",
+   "label": 2,
+   "predicted": 0,
+   "label_explanation": "377-unit tower with retail about 500 m from 1293 Bloor St W (RioCan): a large housing project near a property.",
+   "model_explanation": "Touches: none — 1439 Bloor St W is not identified as a RioCan property; RioCan's Bloor Street West joint venture with Fieldgate is in The Kingsway, a different location. No identified effect on RioCan's rent, occupancy, costs or rights; at most background on residential and retail development activi"
+  },
+  {
+   "id": "T103",
+   "kind": "development_application",
+   "title": "Site plan application 26 209858 WET 02 SA — 4530 Eglinton Ave W",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Transit station with no RioCan property nearby.",
+   "model_explanation": "Touches: none — the record does not name a RioCan property; 4530 Eglinton Ave W is not identified as a RioCan site in the record or facts.. A new transit station near a RioCan property could improve trade area access and long-term value, but no RioCan property is identified, so no direct effect on r"
+  },
+  {
+   "id": "T119",
+   "kind": "council_agenda",
+   "title": "Development Charge Reduction Program - Update on Negotiations",
+   "label": 1,
+   "predicted": 2,
+   "label_explanation": "Ottawa (22 RioCan properties) negotiating development-charge reductions: rules and costs for development, but only an update, nothing decided yet.",
+   "model_explanation": "Touches: RioCan's 22 properties in Ottawa (28 in its Ottawa region, 12.0% of fair value), though no specific property is named.. A development charge reduction program could lower RioCan's development costs for retail infill, asset enhancement or mixed-use projects in Ottawa, but the item is only an"
+  },
+  {
+   "id": "T144",
+   "kind": "by_law",
+   "title": "Repeal of Blanket Rezoning Exemptions Q4 2026, LOC2026-0010, C2026-0776",
+   "label": 1,
+   "predicted": 2,
+   "label_explanation": "City-wide change to Calgary's zoning rules (17 RioCan properties): rules and costs, mostly residential, background.",
+   "model_explanation": "Touches: RioCan's Calgary region, where it owns 11 properties (12.1% of fair value); no specific property named.. Repealing blanket rezoning exemptions could change how RioCan's Calgary sites can be rezoned or redeveloped, adding process, cost or delay, but the item is only proposed and its scope is"
+  },
+  {
+   "id": "T145",
+   "kind": "by_law",
+   "title": "Off-site Levies and Growth Infrastructure Funding, EC2026-0949",
+   "label": 1,
+   "predicted": 2,
+   "label_explanation": "Calgary off-site levies (development charges) and growth funding: could change development costs for RioCan's Calgary projects; report stage: background.",
+   "model_explanation": "Touches: RioCan's Calgary region (11 properties, 12.1% of fair value); no specific property named.. Off-site levy and growth infrastructure funding rules could change development charges and costs for RioCan's Calgary properties and future development, but the item is only a proposed/agenda-stage ru"
+  },
+  {
+   "id": "T107",
+   "kind": "building_permit",
+   "title": "Building permit TOR-26 235520 BLD-00 — Shoring — 1802 BAYVIEW AVE",
+   "label": 2,
+   "predicted": 3,
+   "label_explanation": "$5.5M shoring and excavation about 230 m from RioCan's 1860 Bayview: major work near a property.",
+   "model_explanation": "Scored by the permit code rules (municipal.py)."
+  },
+  {
+   "id": "T108",
+   "kind": "building_permit",
+   "title": "Building permit TOR-24 135504 BLD-01 — New Building — 1141 BLOOR ST W",
+   "label": 1,
+   "predicted": 2,
+   "label_explanation": "8-storey housing building about 500 m from 1293 Bloor St W: trade-area background.",
+   "model_explanation": "Scored by the permit code rules (municipal.py)."
+  },
+  {
+   "id": "T109",
+   "kind": "building_permit",
+   "title": "Building permit TOR-21 185341 BLD-01 — New Building — 181 SHEPPARD AVE E",
+   "label": 1,
+   "predicted": 2,
+   "label_explanation": "9-storey, 185-unit building about 700 m away: trade-area background.",
+   "model_explanation": "Scored by the permit code rules (municipal.py)."
+  },
+  {
+   "id": "T112",
+   "kind": "building_permit",
+   "title": "Building permit TOR-19 106142 BLD-05 — New Building — 1 BLOOR ST W",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Permit revisions on upper floors of a tower: no effect.",
+   "model_explanation": "Scored by the permit code rules (municipal.py)."
+  },
+  {
+   "id": "T113",
+   "kind": "building_permit",
+   "title": "Building permit CAL-BP2026-19912 — Improvement — #800 505 2 ST SW",
+   "label": 0,
+   "predicted": 1,
+   "label_explanation": "Interior office demolition about 1 km away: no effect.",
+   "model_explanation": "Scored by the permit code rules (municipal.py)."
+  },
+  {
+   "id": "T115",
+   "kind": "building_permit",
+   "title": "Building permit TOR-26 266808 PLB-00 — Building Permit Related(PS) — 5095 YONGE ST",
+   "label": 1,
+   "predicted": 0,
+   "label_explanation": "Plumbing sub-permit for a new beauty salon at RioCan Empress: minor tenant change.",
+   "model_explanation": "Scored by the permit code rules (municipal.py)."
+  }
+ ],
+ "innovation": {
+  "permits_code_vs_llm": {
+   "code_rules": {
+    "n": 12,
+    "exact_accuracy": 0.5,
+    "within_1": 1.0,
+    "mae": 0.5,
+    "relevant_vs_not_accuracy": 0.75,
+    "alert_precision": 0.6,
+    "alert_recall": 1.0,
+    "alert_f1": 0.75,
+    "confusion": {
+     "0->0": 3,
+     "0->1": 2,
+     "1->0": 1,
+     "1->1": 1,
+     "1->2": 2,
+     "2->2": 2,
+     "2->3": 1
+    }
+   },
+   "llm_workflow": {
+    "n": 12,
+    "exact_accuracy": 0.417,
+    "within_1": 1.0,
+    "mae": 0.583,
+    "relevant_vs_not_accuracy": 0.583,
+    "alert_precision": 0.667,
+    "alert_recall": 0.667,
+    "alert_f1": 0.667,
+    "confusion": {
+     "0->1": 5,
+     "1->1": 3,
+     "1->2": 1,
+     "2->1": 1,
+     "2->2": 2
+    }
+   }
+  },
+  "agenda_code_filter": {
+   "records": 29,
+   "sent_to_model": 8,
+   "model_calls_saved_pct": 0.724,
+   "relevant_labelled": 8,
+   "relevant_kept": 8,
+   "alerts_dropped": [],
+   "relevant_dropped": []
+  }
+ }
+}

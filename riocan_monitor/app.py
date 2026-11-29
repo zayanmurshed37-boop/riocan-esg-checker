@@ -1,0 +1,546 @@
+"""Dashboard.  Start with:  streamlit run app.py   (or double-click run.bat)"""
+from collections import Counter
+
+import streamlit as st
+
+import storage
+from config import DEFAULT_LAST_CHECK, HAS_API_KEY, RIOCAN_DOCS
+from digest import MIN_SCORE, build_digest, send_digest
+from analyzer import sample_gap_check
+from evidence_audit import audit_references, baseline_references
+from gap_checker import last_gap_check, run_gap_check, saved_live_snapshot, search_public_evidence
+from guidance_checker import (REVIEW_STATUSES, compare_monitored_update, demo_comparison,
+                              get_review, monitored_guidance, save_review)
+from municipal import PERMIT_RULES
+from pipeline import run_checks
+from regions import REGION_WEIGHT, properties, region_label
+from relevance import ALERT, MAX_SCORE, NOT_RELEVANT, SCALE, WAYS
+from sources import CHECKERS, load_sources
+from tenant_watch import load_tenants
+
+st.set_page_config(page_title="RioCan Intelligence Monitor", layout="wide")
+
+# ---------- Sidebar ----------
+st.sidebar.header("Settings")
+mode = st.sidebar.radio("Mode", ["Live (fetch sources + AI)", "Sample (offline, pre-computed)"],
+                        index=0 if HAS_API_KEY else 1,
+                        help="Sample mode only covers the CSSB demo and the gap check. Live mode fetches every source.")
+offline = mode.startswith("Sample")
+if not offline and not HAS_API_KEY:
+    st.sidebar.warning("No OpenRouter key in .env: news analysis will fail. Municipal permits still work.")
+with st.sidebar.expander("Advanced"):
+    chosen_checkers = st.multiselect("Checkers to run", list(CHECKERS), default=list(CHECKERS),
+                                     format_func=lambda k: CHECKERS[k])
+    last_check = st.date_input("First run: treat CSSB news before this date as already seen", DEFAULT_LAST_CHECK)
+if st.sidebar.button("Run checks now", type="primary"):
+    with st.sidebar.status("Checking sources...", expanded=True) as status:
+        run_checks(chosen_checkers, offline=offline, last_check=last_check, log=st.write)
+        status.update(label="Check complete", state="complete")
+if st.sidebar.button("Reset memory"):
+    storage.reset()
+    st.session_state.pop("gap", None)
+    st.sidebar.success("Memory cleared.")
+_status = (storage.last_run() or {}).get("status", {})
+with st.sidebar.expander(f"Sources monitored ({len(load_sources())})"):
+    st.caption("Status from the last check: ✅ ok · ⚪ nothing new · ❌ failed")
+    for s in load_sources(enabled_only=False):
+        st_ = _status.get(s["id"], "")
+        icon = "❌" if st_.startswith("FAILED") else "✅" if "new or changed" in st_ else "⚪" if st_ else ""
+        flag = "" if s.get("enabled") else f" — {s.get('disabled_label', 'planned')}"
+        st.markdown(f"- {icon} **{CHECKERS[s['checker']]}**: {s['name']}{flag}"
+                    + (f"  \n  <small>{st_}</small>" if st_ else ""), unsafe_allow_html=True)
+
+st.title("RioCan Intelligence Monitor")
+st.caption(f"UTSC MGOC50 student project — not an official RioCan tool · Mode: {'Sample (offline)' if offline else 'Live'} · "
+           "Regions weighted by RioCan's Q3 2026 fair value · Relevance 0–3 using RioCan's definition (2–3 = alert)")
+
+storage.rescore()  # current scoring rules apply to older items too (no AI calls)
+items = storage.analysed_items()
+old_news = sum(1 for i in items if i["checker"] != "municipal" and i["analysis"].get("rubric") == "news")
+dups = [i for i in items if i["analysis"].get("rubric") == "duplicate"]
+news = [i for i in items if i["checker"] != "municipal" and i["analysis"].get("rubric") != "duplicate"]
+permits = [i for i in items if i["checker"] == "municipal"]
+
+
+def score_of(i):
+    a = i["analysis"]
+    if a.get("rubric") == "news":  # analysed with the old 0-5 method: shown as 0 until reanalyse.bat is run
+        return 0
+    return int(a.get("relevance_score", 0))
+
+
+def region_weight(i):
+    return REGION_WEIGHT.get(i["region"]) or 0
+
+
+def iso_date(d):
+    """'August 20, 2026' -> '2026-08-20' so all dates look the same and sort correctly."""
+    from datetime import datetime
+    try:
+        return datetime.strptime(d, "%B %d, %Y").strftime("%Y-%m-%d")
+    except (TypeError, ValueError):
+        return (d or "")[:10]
+
+
+def rank_key(i):
+    # 1) higher score first, 2) newer first, 3) region with a bigger share of RioCan's fair value first
+    return (score_of(i), iso_date(i["date"]), region_weight(i))
+
+
+def badge(score):
+    return {3: "🔴", 2: "🟠", 1: "🟡"}.get(score, "⚪")
+
+
+def workflow_steps(a):
+    """How the item was judged: the agentic workflow, step by step (Streamlit allows no expander in an expander)."""
+    st_ = a.get("steps") or {}
+    ex = st_.get("extracted") or {}
+    lines = [f"**Why {score_of({'analysis': a})}/{MAX_SCORE}** — {SCALE.get(int(a.get('relevance_score', 0)), '')}"]
+    if a.get("way") and a["way"] != "none":
+        lines.append(f"Way it reaches RioCan: *{WAYS.get(a['way'], a['way']).split(':')[0]}*")
+    if ex:
+        lines.append(f"① **Extracted:** {ex.get('event_type', '').replace('_', ' ')} · "
+                     f"companies: {', '.join(ex.get('companies', [])) or '—'} · places: {', '.join(ex.get('places', [])) or '—'}")
+    if st_.get("facts"):
+        lines.append("② **Facts looked up by code:** " + " ".join(f"• {f}" for f in st_["facts"]))
+    if st_.get("gate"):
+        g = st_["gate"]
+        why_not = NOT_RELEVANT.get(g.get("not_relevant_reason") or "", "").split(":")[0]
+        lines.append(f"③ **Gate:** {'✅ relevant' if g.get('relevant') else '❌ not relevant'}"
+                     f"{f' ({why_not})' if why_not else ''} — *{g.get('reason', '')}*")
+        lines.append("④ **Scored with explanation** (RioCan definition, worked examples, facts, document passages)"
+                     if g.get("relevant") else "④ Not scored further (gate said no).")
+    checks = st_.get("checks") or []
+    lines.append("⑤ **Code checks:** " + ("; ".join(checks) if checks else "✅ numbers and property names match the record and facts"))
+    st.markdown("  \n".join(lines))
+
+
+def permit_breakdown(a):
+    c = a.get("criteria", {})
+    lines = [f"{'✅' if v.get('met') else '❌'} {k.replace('_', ' ').capitalize()} — *{v.get('reason', '')}*" for k, v in c.items()]
+    st.markdown(f"**Why {a.get('relevance_score', 0)}/{MAX_SCORE}:**  \n" + "  \n".join(lines))
+
+
+tab_news, tab_permits, tab_gap, tab_ref, tab_digest, tab_test = st.tabs(
+    ["📰 Updates", "🏗️ Municipal permits", "🔍 ESG Gap Checker", "🏬 Tenants & properties", "📬 Digest", "🧪 Testing"])
+
+# ---------- Tab 1: news updates from all news checkers ----------
+with tab_news:
+    # ----- B. Search + quick filters -----
+    c_search, c_more = st.columns([6, 1], vertical_alignment="bottom")
+    query = c_search.text_input("Search", placeholder='Search headlines, tenants or places… e.g. "Loblaw", "CSDS 2", "Calgary"',
+                                label_visibility="collapsed")
+    n_active = sum(bool(st.session_state.get(k)) for k in ("f_ck", "f_rg", "f_min", "f_src", "f_tp"))
+    with c_more.popover(f"Filters ({n_active})" if n_active else "Filters", icon=":material/filter_list:",
+                        type="primary"):
+        ck = st.multiselect("Checker", sorted({i["checker"] for i in news}), format_func=lambda k: CHECKERS.get(k, k),
+                            key="f_ck")
+        rg = st.multiselect("Region", sorted({i["region"] for i in news}), key="f_rg")
+        src = st.multiselect("Source", sorted({i["outlet"] or "" for i in news} - {""}), key="f_src")
+        tp = st.multiselect("Topic", sorted({i["analysis"].get("topic") or "" for i in news} - {""}), key="f_tp")
+        sort_by = st.radio("Sort by", ["Relevance", "Newest first"], horizontal=True, key="f_sort")
+        min_score = st.slider(f"Min score (0–{MAX_SCORE})", 0, MAX_SCORE, 0, key="f_min")
+    QUICK = ["Alerts (2–3)", "Primary sources only", "Tenants", "📝 Revised", "Last 7 days", "Show routine"]
+    quick = st.pills("Quick filters", QUICK, selection_mode="multi", label_visibility="collapsed") or []
+
+    filtering = bool(query or quick or ck or rg or min_score or src or tp)
+    if not filtering:  # the overview is shown only while no search or filter is active
+        # ----- A. Overview: what happened in the last check, and what to read first -----
+        run = storage.last_run()
+        if run:
+            when = (f"🕒 Last check: **{run['time']}** ({run['mode']}) · {run['sources']} sources checked · "
+                    f"{run['errors']} error(s)")
+        elif items:  # checks ran before this was recorded: use the newest saved items instead
+            when = f"🕒 Latest items saved: **{max(i['first_seen'] for i in items)}**"
+        else:
+            when = "🕒 No check recorded yet. Click 'Run checks now' in the sidebar."
+        high = [i for i in news if score_of(i) >= ALERT]
+        revised = [i for i in news if i["analysis"].get("revision")]
+        near = sum(1 for i in permits if score_of(i) >= ALERT)
+        st.markdown(f":red-badge[{len(high)} alerts (2–3)] "
+                    + (f":blue-badge[{run['new']} new in last check] " if run else "")
+                    + f":orange-badge[📝 {len(revised)} revised official pages] "
+                      f":violet-badge[🏗️ {near} permit alerts (2–3) near RioCan]")
+        st.caption(when)
+
+
+    from datetime import date, timedelta
+    week_ago = (date.today() - timedelta(days=7)).isoformat()
+
+    def keep(i):
+        a = i["analysis"]
+        text = " ".join([i["title"], a.get("headline", ""), a.get("summary", ""), a.get("tenant", ""), i["region"],
+                         i["outlet"] or ""]).lower()
+        return ((not query or query.lower() in text)
+                and ("Alerts (2–3)" not in quick or score_of(i) >= ALERT)
+                and ("Primary sources only" not in quick or i["is_primary"])
+                and ("Tenants" not in quick or i["checker"] == "tenants")
+                and ("📝 Revised" not in quick or a.get("revision"))
+                and ("Last 7 days" not in quick or (iso_date(i["date"]) or "") >= week_ago)
+                and ("Show routine" in quick or query or a.get("substantive") or a.get("revision"))
+                and (not ck or i["checker"] in ck) and (not rg or i["region"] in rg) and score_of(i) >= min_score
+                and (not src or i["outlet"] in src) and (not tp or a.get("topic") in tp))
+
+    by_date = lambda i: (iso_date(i["date"]) or "", score_of(i))  # noqa: E731
+    shown = sorted([i for i in news if keep(i)], key=by_date if sort_by == "Newest first" else rank_key, reverse=True)
+    st.subheader(f"Updates to review ({len(shown)})")
+    if not news:
+        st.info("No updates yet. Click 'Run checks now' in the sidebar.")
+    elif not shown:
+        st.info("Nothing matches. Remove a filter, or tick 'Show routine' to include routine items.")
+    if dups:
+        st.caption(f"{len(dups)} duplicate report(s) grouped under the original story (headline embedding similarity ≥ 0.80, different outlets).")
+    if old_news:
+        st.warning(f"{old_news} item(s) were analysed with the old 0–5 method and show as 0. "
+                   "Double-click reanalyse.bat to re-analyse them with the current workflow.")
+    with st.expander("How relevance is judged (RioCan's definition, 0–3)"):
+        st.markdown("A record is **relevant** if it is about RioCan, one of its properties or tenants, or could change "
+                    "RioCan's rent, occupancy, costs or rights.  \n"
+                    + "  \n".join(f"**{k}** — {v}" for k, v in SCALE.items()))
+        st.markdown("**Six ways news reaches RioCan:** " + " · ".join(v.split(":")[0] for v in WAYS.values())
+                    + "  \n**Not relevant when:** " + " · ".join(v.split(":")[0] for v in NOT_RELEVANT.values()))
+        st.markdown("**Workflow for every new item:** ① the AI extracts the facts in a fixed format → ② code looks up "
+                    "RioCan properties, tenants, competitors and places it touches, and hybrid search finds passages in "
+                    "RioCan's documents → ③ a gate asks the AI *is this relevant? yes/no* → ④ only a *yes* is scored "
+                    "0–3, with the explanation written before the score → ⑤ code checks the answer (score range, place rule, "
+                    "every number and property name must appear in the record or the facts). Duplicates are removed first.")
+        st.caption("Equal scores: newest first, then the region with the bigger share of RioCan's fair value.")
+
+    for i in shown:
+        a = i["analysis"]
+        sc = score_of(i)
+        label = (f"{badge(sc)} **{sc}/{MAX_SCORE}** · "
+                 f"{'📝 REVISED · ' if a.get('revision') else ''}"
+                 f"{a.get('headline', i['title'])} · {CHECKERS.get(i['checker'], i['checker'])} · "
+                 f"{i['region']} · {iso_date(i['date']) or 'n/a'}")
+        with st.expander(label):
+            confirmed = a.get("confirmed", i["is_primary"])
+            tags = [f":blue-badge[{CHECKERS.get(i['checker'], i['checker'])}]", f":gray-badge[{i['region']}]",
+                    (f":green-badge[Primary · {i['reliability'] or 'n/a'}]" if i["is_primary"]
+                     else f":gray-badge[Secondary · {i['reliability'] or 'n/a'}]"),
+                    ":green-badge[Confirmed]" if confirmed else ":orange-badge[Not yet confirmed — check original]",
+                    f":gray-badge[{a.get('status', 'n/a')}]"]
+            if a.get("tenant"):
+                tags.append(f":violet-badge[{a['tenant']}]")
+            if not a.get("substantive"):
+                tags.append(":gray-badge[Routine]")
+            st.markdown(" ".join(tags))
+            left, right = st.columns([3, 2])
+            with left:
+                if a.get("revision"):
+                    r = a["revision"]
+                    st.markdown(f"**Revision of an existing official page** — compared with the copy saved on {r['since']}"
+                                + (" *(simulated example for the demo)*" if r.get("simulated") else "") + ":")
+                    st.markdown("\n".join([f"- ➕ {l}" for l in r["added"]] + [f"- ➖ ~~{l}~~" for l in r["removed"]]))
+                if a.get("what_happened"):
+                    st.markdown(f"**What happened:** {a.get('what_happened')}  \n"
+                                f"**RioCan property or tenant it touches:** {a.get('touches', 'none')}  \n"
+                                f"**Effect on rent, occupancy, costs or risk:** {a.get('effect', '')}  \n"
+                                f"**Good or bad for RioCan:** {a.get('direction', 'unclear')}  \n"
+                                f"**Suggested next step:** {a.get('next_step')}")
+                else:
+                    st.markdown(f"**What changed:** {a.get('summary')}  \n"
+                                f"**Why it matters to RioCan:** {a.get('why_it_matters')}  \n"
+                                f"**Suggested next step:** {a.get('next_step')}")
+                if i.get("also"):
+                    st.markdown("**Also reported by:** " + ", ".join(
+                        f"[{d['outlet']}]({d['url']}) ("
+                        + (f"similarity {x}" if isinstance(x := d['analysis'].get('similarity'), float) else str(x)) + ")"
+                        for d in i["also"]))
+                st.markdown(f"[Open source ↗]({i.get('link', i['url']).split('#revised-')[0]}) · {i['outlet'] or 'source'} · "
+                            f"region: {region_label(i['region'])}")
+            with right:
+                workflow_steps(a)
+                if a.get("evidence_pages"):
+                    st.caption(f"Evidence: {', '.join(map(str, a['evidence_pages']))} · found by "
+                               f"{'hybrid search (keywords + embeddings)' if a.get('retrieval') == 'hybrid' else 'keyword search'}")
+
+# ---------- Tab 2: municipal permits near RioCan properties ----------
+with tab_permits:
+    st.markdown("Building permits from city open data (official, primary sources) **within about 1 km of a RioCan property**. "
+                "Toronto data has no coordinates, so distance there (marked *est.*) is estimated from street numbers on the same street "
+                "(metres per number measured on RioCan's own properties, e.g. about 3.4 m on Bloor St W).")
+    c1, c2 = st.columns(2)
+    prg = c1.multiselect("Region ", sorted({i["region"] for i in permits}))
+    pmin = c2.slider(f"Min score (0–{MAX_SCORE}) ", 0, MAX_SCORE, 1)
+    pshown = sorted([i for i in permits if (not prg or i["region"] in prg) and score_of(i) >= pmin],
+                    key=rank_key, reverse=True)
+    by_prop = Counter(i["analysis"].get("property") for i in pshown)
+    if pshown:
+        st.caption(f"{len(pshown)} permit(s) shown. Most activity near: "
+                   + ", ".join(f"{k} ({v})" for k, v in by_prop.most_common(5)))
+    else:
+        st.info("No permits yet — run checks in Live mode (no API key needed for permits).")
+    with st.expander("How the permit score is calculated (by code, RioCan's 0–3 scale)"):
+        st.markdown("\n".join(f"- {r}" for r in PERMIT_RULES))
+    st.caption("Click a row to see the details.")
+    for i in pshown[:100]:
+        a = i["analysis"]
+        sc = score_of(i)
+        est = " est." if "street numbers" in a.get("why_it_matters", "") else ""
+        dist = f"~{a['distance_m']} m{est}" if a.get("distance_m") is not None else ""
+        upd = (f" · 📝 status {a['revision']['removed'][0].split(': ', 1)[-1]} → "
+               f"{a['revision']['added'][0].split(': ', 1)[-1]}") if a.get("revision") else ""
+        label = (f"{badge(sc)} {sc}/{MAX_SCORE} · {i['region']} · {iso_date(i['date']) or 'n/a'} — "
+                 f"{a['headline']} ({dist}){upd}")
+        with st.expander(label):
+            st.markdown(f"**What:** {a['summary']}  \n"
+                        f"**Why it matters to RioCan:** {a['why_it_matters']}  \n"
+                        f"**Source:** {i['outlet']} (Primary, High reliability) · **Permit:** {i['url']} · "
+                        f"**Region:** {region_label(i['region'])}")
+            permit_breakdown(a)
+    if len(pshown) > 100:
+        st.caption(f"Showing the top 100 of {len(pshown)}. Raise the minimum score to narrow the list.")
+
+# ---------- Tab 3: ESG gap checker ----------
+with tab_gap:
+    st.subheader("Compare a guidance update with RioCan's disclosures")
+    st.caption("Select a prepared, dated example or a monitored official update. Prepared examples make no API calls.")
+    guidance_items = monitored_guidance()
+    prepared_choices = {
+        "Prepared GRESB 2026 scope update": ("gresb", "gresb-ghg-scope-2026-prepared"),
+        "Prepared CSSB proposal example": ("cssb", "cssb-ghg-proposal-2026-05-20"),
+    }
+    choices = list(prepared_choices) + [
+        f"{item['date']} · {item['title']}" for item in guidance_items
+    ]
+    selected_guidance = st.selectbox("Guidance update", choices)
+    prepared = prepared_choices.get(selected_guidance)
+    chosen_item = (guidance_items[choices.index(selected_guidance) - len(prepared_choices)]
+                   if prepared is None else None)
+    if st.button("Compare selected guidance", type="primary"):
+        try:
+            if chosen_item and offline:
+                raise RuntimeError("Select Live mode to fetch a monitored source; prepared examples work offline.")
+            st.session_state["guidance_comparison"] = (
+                compare_monitored_update(chosen_item) if chosen_item else demo_comparison(prepared[0])
+            )
+        except Exception as e:
+            st.error(f"Comparison could not complete: {e}")
+    comparison_result = st.session_state.get("guidance_comparison")
+    if comparison_result and ((prepared and comparison_result["id"] == prepared[1]) or
+                              (chosen_item and comparison_result["mode"] == "Live" and
+                               comparison_result["guidance"]["url"] == chosen_item["url"].split("#revised-")[0])):
+        guidance = comparison_result["guidance"]
+        comparison = comparison_result["comparison"]
+        st.info(f"{comparison_result['mode']} · {guidance['stage']} · Published {guidance['published']}")
+        st.markdown(f"**What changed:** {guidance['change']}")
+        st.markdown(f"[Open official guidance]({guidance['url']}) · {guidance['publisher']}")
+        if guidance.get("source_location"):
+            st.caption(f"Guidance location: {guidance['source_location']}")
+        if guidance.get("source_excerpt"):
+            with st.expander("Guidance text captured for this comparison"):
+                st.caption(f"Retrieved {guidance.get('retrieved_at', 'earlier')} · "
+                           f"SHA-256 {guidance.get('source_sha256', '')[:12]}")
+                st.write(guidance["source_excerpt"])
+        st.markdown(f"**Screening suggestion: {comparison['finding']}**")
+        st.markdown(f"**Applicability to RioCan:** {comparison['applicability']}")
+        st.markdown(f"**Closest disclosure:** {comparison['explanation']}")
+        for ref in comparison.get("evidence_refs", []):
+            st.markdown(f"- [{ref['label']}]({ref['url']})")
+        source_audit = audit_references(comparison.get("evidence_refs", []))
+        st.caption(f"Automated source-location check: {source_audit['resolved']}/{source_audit['checked']} cited RioCan locations resolve in the bundled documents. This does not verify the interpretation or whether the guidance applies.")
+        if source_audit["problems"]:
+            st.warning("Some cited locations need repair: " + "; ".join(
+                f"{item['label']} ({item['reason']})" for item in source_audit["problems"]))
+        st.markdown(f"**Suggested follow-up:** {comparison['review_action']}")
+        review = get_review(comparison_result["id"])
+        st.caption("Reviewer status is for future use by RioCan staff; it can stay Not reviewed in the class demo.")
+        review_status = st.selectbox("Reviewer status", REVIEW_STATUSES,
+                                     index=REVIEW_STATUSES.index(review["status"]),
+                                     key=f"review_status_{comparison_result['id']}")
+        review_note = st.text_area("Reviewer note", value=review.get("note", ""),
+                                   key=f"review_note_{comparison_result['id']}")
+        if st.button("Save review", key=f"save_review_{comparison_result['id']}"):
+            save_review(comparison_result["id"], review_status, review_note)
+            st.success("Review saved.")
+    st.divider()
+    st.subheader("Baseline climate disclosure screen")
+    if offline:
+        baseline_view = st.selectbox("Baseline view", [
+            "Saved live screen · November 29, 2026 (three documents)",
+            "Earlier prepared example (two documents)",
+        ])
+        if baseline_view.startswith("Saved live"):
+            gap = saved_live_snapshot()
+            gap_label = "Dated replay of a real Live AI screen. This display makes no API call."
+        else:
+            gap = sample_gap_check()
+            gap_label = "Prepared example, not a live AI run. This display makes no API call."
+        st.markdown("The selected result screens the main **CSDS 2** climate disclosure topics against the "
+                    "RioCan documents named below. These are screening suggestions, not verified coverage "
+                    "or regulatory compliance findings.")
+    else:
+        st.markdown("Screens the main **CSDS 2** climate disclosure topics against RioCan's **2026 ESG Report**, "
+                    "**2026 ESG Supplement**, and Annual Report passages linked by the Supplement. "
+                    "These are AI screening suggestions, not verified coverage or regulatory compliance findings.")
+        if st.button("Run gap check", type="primary"):
+            with st.status("Checking requirements...", expanded=True) as status:
+                try:
+                    st.session_state["gap"] = run_gap_check(offline=False, log=st.write)
+                    st.session_state["gap_mode"] = "Live"
+                    status.update(label="Gap check complete", state="complete")
+                except Exception as e:
+                    status.update(label="Error", state="error")
+                    st.error(f"{e}\n\nLive mode needs the ESG Report, ESG Supplement, Annual Report, and an OpenRouter key. "
+                             "Sample mode shows a dated replay or prepared example.")
+        if st.session_state.get("gap_mode") == "Live" and st.session_state.get("gap"):
+            gap = st.session_state["gap"]
+            gap_label = "Result of the live check you just ran."
+        else:
+            gap, gap_label = last_gap_check()
+    if gap:
+        st.caption(gap_label)
+        counts = Counter(r["status"] for r in gap["results"])
+        m1, m2, m3 = st.columns(3)
+        m1.metric("🟢 Topic evidence found", counts.get("Covered", 0))
+        m2.metric("🟡 Partial topic evidence", counts.get("Partial", 0))
+        m3.metric("🔴 Possible gap", counts.get("Gap", 0))
+        st.caption(f"Document: {gap['document']}. {gap['note']}")
+        if gap.get("sources"):
+            with st.expander("Public document versions used for this screen"):
+                for source in gap["sources"]:
+                    st.markdown(f"- [{source['name']}]({source['url']}) · SHA-256 `{source['sha256'][:12]}`")
+        source_audit = audit_references(baseline_references(gap))
+        st.caption(f"Automated source-location check: {source_audit['resolved']}/{source_audit['checked']} cited locations resolve in the bundled RioCan documents. This checks locations, not the meaning of the passages.")
+        if source_audit["problems"]:
+            st.warning("Some cited locations need repair: " + "; ".join(
+                f"{item['label']} ({item['reason']})" for item in source_audit["problems"]))
+        icon = {"Covered": "🟢", "Partial": "🟡", "Gap": "🔴", "Review needed": "⚪"}
+        order = {"Review needed": 0, "Gap": 1, "Partial": 2, "Covered": 3}
+        for r in sorted(gap["results"], key=lambda r: order.get(r["status"], 3)):
+            status_label = {"Covered": "Topic evidence found", "Partial": "Partial topic evidence",
+                            "Gap": "Possible gap", "Review needed": "Review needed"}.get(r["status"], r["status"])
+            with st.expander(f"{icon.get(r['status'], '⚪')} {status_label} — {r['area']}: {r['requirement']}"):
+                st.markdown(f"**Disclosure evidence:** {r.get('evidence', 'n/a')}")
+                st.markdown(f"**Review action:** {r.get('action', 'n/a')}")
+                if r.get("evidence_refs"):
+                    st.markdown("**Source locations:**")
+                    for ref in r["evidence_refs"]:
+                        st.markdown(f"- [{ref['label']}]({ref['url']})")
+                elif r.get("pages"):
+                    report_url = next(d["url"] for d in RIOCAN_DOCS if d["id"] == "esg")
+                    links = ", ".join(f"[p. {page}]({report_url}#page={page})" for page in r["pages"])
+                    st.markdown(f"**ESG Report pages consulted:** {links}")
+        st.caption("AI-only screening. A RioCan specialist would need to validate interpretation and applicability before operational use.")
+    else:
+        st.info("Click 'Run gap check'.")
+    st.divider()
+    st.subheader("Search RioCan's public disclosures")
+    st.caption("Paste a sentence from new guidance or enter a topic. This keyword search uses no AI or OpenRouter credits. "
+               "It finds passages to inspect; it does not judge applicability or identify a reporting gap.")
+    public_query = st.text_area("Guidance sentence or topic", max_chars=1000,
+                                placeholder="For example: landlord-controlled tenant spaces GHG operational control")
+    if st.button("Find public passages"):
+        try:
+            st.session_state["public_evidence_search"] = {
+                "query": " ".join(public_query.split()),
+                "results": search_public_evidence(public_query),
+            }
+        except ValueError as error:
+            st.warning(str(error))
+    public_search = st.session_state.get("public_evidence_search")
+    if public_search and public_search["query"] == " ".join(public_query.split()):
+        if not public_search["results"]:
+            st.info("No matching passages found in the three bundled RioCan documents.")
+        for hit in public_search["results"]:
+            with st.expander(hit["label"]):
+                st.markdown(f"[Open source location]({hit['url']})")
+                st.write(hit["excerpt"])
+
+# ---------- Tab 4: reference data (official RioCan data the checkers use) ----------
+with tab_ref:
+    st.subheader("RioCan regions")
+    props = properties()
+    st.dataframe([{"Region": r, "% of fair value (Q3 2026)": w,
+                   "Properties": sum(1 for p in props if p["region"] == r)}
+                  for r, w in REGION_WEIGHT.items() if w is not None], hide_index=True)
+    st.caption("Source: RioCan Supplemental Information Q3 2026, p. 2. Property counts: RioCan leasing website (159 properties).")
+    st.map([{"lat": p["lat"], "lon": p["lng"]} for p in props if p.get("lat")],
+           latitude=47.5, longitude=-96.0, zoom=3, size=12000, color="#D6001C")
+    st.caption("Each dot is a RioCan property. Zoom in on Toronto to see the GTA cluster.")
+    t = load_tenants()
+    from riocan_docs import available_docs
+    st.subheader("RioCan documents used for RAG")
+    docs = available_docs()
+    st.markdown("\n".join(f"- {d['name']}" for d in docs) or "No documents yet — double-click build_index.bat.")
+    st.caption("Each page is split into ~1,000-character passages and embedded (openai/text-embedding-3-small); "
+               "the AI cites them as document + page.")
+    st.subheader(f"Top {len(t['tenants'])} tenants ({sum(x['rent_pct'] for x in t['tenants']):.1f}% of rent)")
+    st.dataframe([{"Rank": x["rank"], "Tenant": x["name"], "% of rent": x["rent_pct"],
+                   "Locations": x.get("locations"), "NLA (000 sq ft)": x.get("nla_k_sqft"),
+                   "Lease term left (yrs)": x.get("lease_term_yrs"),
+                   "Brands (RioCan footnotes)": ", ".join(x["brands"]),
+                   "Team-added aliases": ", ".join(x["team_aliases"]) or "—"} for x in t["tenants"]], hide_index=True)
+    st.caption(f"Source: {t['source']}. {t['note']}")
+    from regions import aif_properties
+    aif = aif_properties()
+    with st.expander(f"All {len(aif) or len(props)} RioCan properties with major tenants"):
+        if aif:
+            st.dataframe([{"Property": p["name"], "City": p["city"], "Prov.": p["province"], "Ownership %": p["ownership_pct"],
+                           "NLA at RioCan's interest (sq ft)": p["nla_riocan_sqft"], "Major tenants": ", ".join(p["major_tenants"]),
+                           "% leased": p["pct_leased"], "Has coordinates": "yes" if p["lat"] else "—"} for p in aif],
+                         hide_index=True)
+            st.caption("Source: RioCan 2026 Annual Information Form, property schedule (as at Dec 31, 2025). "
+                       "Coordinates from RioCan's leasing website where names match.")
+        else:
+            st.dataframe([{k: p[k] for k in ("name", "address", "city", "region", "type", "gla_sqft")} for p in props],
+                         hide_index=True)
+
+# ---------- Tab 5: daily digest ----------
+with tab_digest:
+    st.markdown(f"An email-style summary of new items scoring **{MIN_SCORE}/5 or higher** in the last 24 hours, grouped by "
+                "checker, plus revised official pages and the top permits. On a quiet day it lists the top items of the week. "
+                "The daily schedule (schedule_daily.bat) can create it automatically every morning.")
+    if st.button("Create today's digest"):
+        path, html, n = build_digest()
+        st.session_state["digest"] = (path, html)
+        st.success(f"Saved {path} ({n} items).")
+    if "digest" in st.session_state:
+        path, html = st.session_state["digest"]
+        st.download_button("Download digest (HTML)", html, file_name=path.replace("\\", "/").split("/")[-1],
+                           mime="text/html")
+        if st.button("Email to approved recipients"):
+            try:
+                st.info(send_digest(html))
+            except Exception as e:
+                st.error(f"Email failed: {e}")
+        import streamlit.components.v1 as components
+        components.html(html, height=900, scrolling=True)
+
+
+# ---------- Tab 6: testing on labelled real records ----------
+with tab_test:
+    import json as _json
+    import os as _os
+    path = _os.path.join("testing", "summary.json")
+    if not _os.path.exists(path):
+        st.info("No test results yet. Double-click evaluate.bat to run the methods on the labelled test set.")
+    else:
+        with open(path, encoding="utf-8") as f:
+            summ = _json.load(f)
+        ts = summ["test_set"]
+        st.markdown(f"**{ts['records']} labelled real records** — "
+                    + ", ".join(f"{v} {k.replace('_', ' ')}" for k, v in ts["by_kind"].items())
+                    + f". Labels (0–3, RioCan's definition): " + ", ".join(f"{k}: {v}" for k, v in sorted(ts["labels"].items()))
+                    + ". An **alert** is a score of 2 or 3.")
+        rows = list(summ["methods"].items()) + ([("System", summ["system"])] if summ.get("system") else [])
+        st.dataframe([{"Method": f"{m} — {s_['description']}", "Exact": f"{s_['exact_accuracy']:.0%}",
+                       "Within 1": f"{s_['within_1']:.0%}", "Mean abs. error": s_["mae"],
+                       "Relevant vs not": f"{s_['relevant_vs_not_accuracy']:.0%}",
+                       "Alert precision": f"{s_['alert_precision']:.0%}", "Alert recall": f"{s_['alert_recall']:.0%}",
+                       "Alert F1": s_["alert_f1"]} for m, s_ in rows], hide_index=True)
+        st.caption("A = just ask the LLM; B = one call with RioCan's definition, facts and passages; C = our agentic workflow "
+                   "(v1 = first version; v2 = after error analysis: code-first gate, AIF property names, RioCan's own examples). "
+                   "C variants change the retrieval (keyword vs hybrid search, k = passages given). "
+                   "System = C for news and planning records, code rules for building permits (as on the dashboard).")
+        best = "C2" if "C2" in summ["methods"] else "C"
+        st.markdown(f"**By record type (workflow {best})**")
+        st.dataframe([{"Type": k.replace("_", " "), "Records": v.get(best, {}).get("n"),
+                       "Exact": f"{v.get(best, {}).get('exact_accuracy', 0):.0%}", "Within 1": f"{v.get(best, {}).get('within_1', 0):.0%}",
+                       "Alert recall": f"{v.get(best, {}).get('alert_recall', 0):.0%}"} for k, v in summ["by_kind"].items()],
+                     hide_index=True)
+        dis = summ.get("disagreements_C", [])
+        with st.expander(f"Where the dashboard's workflow disagrees with the label ({len(dis)} records)"):
+            st.dataframe([{"ID": d["id"], "Type": d["kind"].replace("_", " "), "Record": d["title"], "Label": d["label"],
+                           "C": d["predicted"], "Label reason": d["label_explanation"]} for d in dis], hide_index=True)

@@ -1,0 +1,532 @@
+{
+ "_help": "Each source = one line of monitoring. To add a source, copy an entry and change it. kind: html_list | ifrs_json | google_news | page_watch (official page checked for revisions) | toronto_permits | socrata_permits. 'region' is fixed for regional sources; news sources detect the region from the text.",
+ "sources": [
+  {
+   "id": "cssb",
+   "checker": "esg",
+   "name": "CSSB news (Canadian Sustainability Standards Board)",
+   "kind": "html_list",
+   "url": "https://www.frascanada.ca/en/cssb/news-listings",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true
+  },
+  {
+   "id": "csa",
+   "checker": "esg",
+   "name": "CSA news (Canadian Securities Administrators)",
+   "kind": "html_list",
+   "url": "https://www.securities-administrators.ca/news/",
+   "link_contains": "/news/",
+   "keywords": [
+    "climate",
+    "sustainab",
+    "esg",
+    "greenhouse",
+    "emission",
+    "diversity"
+   ],
+   "primary": true,
+   "reliability": "High",
+   "enabled": false,
+   "note": "Disabled: the CSA website refuses automated downloads (HTTP 403). CSA news is still found through the 'Disclosure & ratings news' search.",
+   "disabled_label": "blocked by the site (HTTP 403)"
+  },
+  {
+   "id": "issb",
+   "checker": "esg",
+   "name": "ISSB / IFRS Foundation news (sustainability)",
+   "kind": "ifrs_json",
+   "url": "https://www.ifrs.org/content/ifrs/home/news-and-events/news/jcr:content/root/responsivegrid/mynewstile.model.json?filterYear=All&filterType=All&filterByFollowTag=false&style=listStyle",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true
+  },
+  {
+   "id": "osc",
+   "checker": "esg",
+   "name": "OSC news releases (Ontario Securities Commission)",
+   "kind": "html_list",
+   "url": "https://www.osc.ca/en/news-events/news",
+   "link_contains": "/en/news-events/news/",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true,
+   "note": "Official OSC/CSA releases, read from the OSC news RSS feed (falls back to the news page if the feed is down). RioCan is a reporting issuer in Ontario, so OSC rules apply to it.",
+   "rss": "https://feeds.feedburner.com/rss_osc_headlines_en"
+  },
+  {
+   "id": "gresb",
+   "checker": "esg",
+   "name": "GRESB news and updates (real estate ESG benchmark)",
+   "kind": "wp_json",
+   "url": "https://www.gresb.com",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true,
+   "note": "GRESB's news page is built by JavaScript, so its WordPress JSON list (/wp-json/wp/v2/...) is read instead. GRESB scores real estate companies' ESG performance; RioCan reports to GRESB."
+  },
+  {
+   "id": "watch_cssb_projects",
+   "checker": "esg",
+   "name": "CSSB project list (CSDS standards)",
+   "kind": "page_watch",
+   "url": "https://www.frascanada.ca/en/sustainability/projects",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true
+  },
+  {
+   "id": "watch_cssb_effective",
+   "checker": "esg",
+   "name": "CSSB effective dates (CSDS 1 & 2)",
+   "kind": "page_watch",
+   "url": "https://www.frascanada.ca/en/sustainability/effective-dates",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true
+  },
+  {
+   "id": "watch_cssb_documents",
+   "checker": "esg",
+   "name": "CSSB documents for comment",
+   "kind": "page_watch",
+   "url": "https://www.frascanada.ca/en/sustainability/documents",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true
+  },
+  {
+   "id": "watch_cssb_overview",
+   "checker": "esg",
+   "name": "CSSB sustainability standards overview",
+   "kind": "page_watch",
+   "url": "https://www.frascanada.ca/en/sustainability",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true
+  },
+  {
+   "id": "watch_bylaw_toronto_dc",
+   "checker": "planning",
+   "region": "GTA",
+   "city": "Toronto",
+   "name": "Toronto development charges by-law page",
+   "kind": "page_watch",
+   "url": "https://www.toronto.ca/city-government/budget-finances/city-finance/development-charges/",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true,
+   "note": "By-law page re-read every run and compared line by line (revision detection)."
+  },
+  {
+   "id": "watch_bylaw_toronto_zoning",
+   "checker": "planning",
+   "region": "GTA",
+   "city": "Toronto",
+   "name": "Toronto Zoning By-law 569-2013 page",
+   "kind": "page_watch",
+   "url": "https://www.toronto.ca/city-government/planning-development/zoning-by-law-preliminary-zoning-reviews/zoning-by-law-569-2013-2/",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true,
+   "note": "By-law page re-read every run and compared line by line (revision detection)."
+  },
+  {
+   "id": "watch_bylaw_toronto_tax",
+   "checker": "planning",
+   "region": "GTA",
+   "city": "Toronto",
+   "name": "Toronto property tax rates and fees page",
+   "kind": "page_watch",
+   "url": "https://www.toronto.ca/services-payments/property-taxes-utilities/property-tax/property-tax-rates-and-fees/",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true,
+   "note": "By-law page re-read every run and compared line by line (revision detection)."
+  },
+  {
+   "id": "watch_bylaw_toronto_building",
+   "checker": "planning",
+   "region": "GTA",
+   "city": "Toronto",
+   "name": "Toronto building by-law page (Municipal Code Ch. 363, building permit regulations)",
+   "kind": "page_watch",
+   "url": "https://www.toronto.ca/services-payments/building-construction/building-permit/forms-documents-additional-resources/building-permit-regulations/",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true,
+   "note": "By-law page re-read every run and compared line by line (revision detection)."
+  },
+  {
+   "id": "watch_bylaw_mississauga_dc",
+   "checker": "planning",
+   "region": "GTA",
+   "city": "Mississauga",
+   "name": "Mississauga development charges by-laws and rates",
+   "kind": "page_watch",
+   "url": "https://www.mississauga.ca/services-and-programs/planning-and-development/growth-charges/development-charges/development-charges-by-laws-and-rates/",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true,
+   "note": "By-law page re-read every run and compared line by line (revision detection)."
+  },
+  {
+   "id": "watch_bylaw_ottawa_dc",
+   "checker": "planning",
+   "region": "Ottawa",
+   "city": "Ottawa",
+   "name": "Ottawa development charges overview (by-law 2024-218)",
+   "kind": "page_watch",
+   "url": "https://ottawa.ca/en/planning-development-and-construction/residential-property-regulations/development-application-review-process/development-application-submission/fees-and-funding-programs/development-charges/overview",
+   "primary": true,
+   "reliability": "High",
+   "enabled": false,
+   "note": "ottawa.ca refuses automated downloads (403), so this page is not watched; Ottawa development-charge changes still reach the dashboard through Ottawa council agendas (eSCRIBE).",
+   "disabled_label": "blocked by the site (HTTP 403)"
+  },
+  {
+   "id": "watch_bylaw_calgary_levy",
+   "checker": "planning",
+   "region": "Calgary",
+   "city": "Calgary",
+   "name": "Calgary off-site levy bylaw page",
+   "kind": "page_watch",
+   "url": "https://www.calgary.ca/pda/pd/commercial-development/off-site-levy.html",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true,
+   "note": "By-law page re-read every run and compared line by line (revision detection)."
+  },
+  {
+   "id": "esg_news",
+   "checker": "esg",
+   "name": "Disclosure & ratings news (CSA, OSC, ISSB, GRESB, SBTi, CDP)",
+   "kind": "google_news",
+   "query": "(\"Canadian Securities Administrators\" OR \"Ontario Securities Commission\" OR ISSB OR GRESB OR \"Science Based Targets\" OR CDP) (climate OR sustainability OR disclosure)",
+   "enabled": true
+  },
+  {
+   "id": "gc_news",
+   "checker": "policy",
+   "name": "Government of Canada news (ECCC, NRCan, Finance, Housing, Competition Bureau)",
+   "kind": "gc_news",
+   "url": "https://api.io.canada.ca/io-server/gc/news/en/v2",
+   "departments": [
+    "Environment and Climate Change Canada",
+    "Natural Resources Canada",
+    "Department of Finance Canada",
+    "Housing, Infrastructure and Communities Canada",
+    "Competition Bureau Canada"
+   ],
+   "keywords": [
+    "climate",
+    "emission",
+    "energy",
+    "building",
+    "retrofit",
+    "carbon",
+    "sustainab",
+    "disclosure",
+    "tax",
+    "gst",
+    "housing",
+    "infrastructure",
+    "transit",
+    "interest",
+    "retail",
+    "grocery",
+    "competition",
+    "real estate",
+    "property",
+    "development",
+    "zoning"
+   ],
+   "primary": true,
+   "reliability": "High",
+   "enabled": true
+  },
+  {
+   "id": "industry",
+   "checker": "industry",
+   "name": "Industry bodies (REALPAC, BOMA, ULI, NAIOP)",
+   "kind": "google_news",
+   "query": "(REALPAC OR \"BOMA Canada\" OR \"BOMA BEST\" OR \"Urban Land Institute\" OR NAIOP) Canada",
+   "enabled": true
+  },
+  {
+   "id": "policy",
+   "checker": "policy",
+   "name": "Federal & provincial policy and incentives (NRCan, ECCC, Save on Energy)",
+   "kind": "google_news",
+   "query": "(\"Natural Resources Canada\" OR \"Environment and Climate Change Canada\" OR \"Save on Energy\" OR \"Canada Gazette\") (building OR retrofit OR emissions OR incentive OR carbon)",
+   "enabled": true
+  },
+  {
+   "id": "peers",
+   "checker": "peers",
+   "name": "Peer REITs (Choice, SmartCentres, CT REIT, Crombie, Allied, Kimco, Federal Realty)",
+   "kind": "google_news",
+   "query": "(\"Choice Properties\" OR SmartCentres OR \"CT REIT\" OR \"Crombie REIT\" OR \"Allied Properties REIT\" OR \"Kimco Realty\" OR \"Federal Realty\") -\"stock price\" -\"price target\"",
+   "enabled": true
+  },
+  {
+   "id": "tenants_grocery",
+   "checker": "tenants",
+   "name": "Top-10 tenant news: grocery & pharmacy",
+   "kind": "google_news",
+   "days": 30,
+   "query": "(Loblaw OR \"Shoppers Drug Mart\" OR \"No Frills\" OR Sobeys OR FreshCo OR \"Food Basics\" OR \"Walmart Canada\") (store OR stores)",
+   "enabled": true
+  },
+  {
+   "id": "tenants_retail",
+   "checker": "tenants",
+   "name": "Top-10 tenant news: retail, cinema & fitness",
+   "kind": "google_news",
+   "days": 30,
+   "query": "(\"Canadian Tire\" OR Winners OR HomeSense OR Dollarama OR Cineplex OR GoodLife) (store OR stores OR location)",
+   "enabled": true
+  },
+  {
+   "id": "tenants_other",
+   "checker": "tenants",
+   "name": "Top-30 tenant news: ranks 11-30 (restaurants, banks, specialty retail)",
+   "kind": "google_news",
+   "query": "(Michaels OR \"Swiss Chalet\" OR \"Staples Canada\" OR PetSmart OR \"Value Village\" OR RONA OR Indigo OR \"Tim Hortons\" OR LCBO OR \"Leon's\" OR \"Best Buy Canada\" OR \"Old Navy\") (store OR stores OR location)",
+   "days": 30,
+   "enabled": true
+  },
+  {
+   "id": "tenant_newsrooms",
+   "checker": "tenants",
+   "name": "Tenant press releases (newswire.ca company pages)",
+   "kind": "newswire",
+   "url": "https://www.newswire.ca",
+   "pages": [
+    {
+     "company": "Canadian Tire",
+     "url": "https://www.newswire.ca/news/canadian-tire-corporation-limited/"
+    },
+    {
+     "company": "Loblaw",
+     "url": "https://www.newswire.ca/news/loblaw-companies-limited/"
+    },
+    {
+     "company": "Metro",
+     "url": "https://www.newswire.ca/news/metro-inc/"
+    },
+    {
+     "company": "Dollarama",
+     "url": "https://www.newswire.ca/news/dollarama-inc/"
+    },
+    {
+     "company": "Sobeys (Empire)",
+     "url": "https://www.newswire.ca/news/empire-company-limited/"
+    },
+    {
+     "company": "Walmart Canada",
+     "url": "https://www.newswire.ca/news/walmart-canada/"
+    }
+   ],
+   "primary": true,
+   "reliability": "High",
+   "enabled": true,
+   "note": "Tenants' official releases from their newswire.ca company pages (an official copy, Technical Implementation 1.5); used instead of separate RSS feeds so one parser covers all top tenants."
+  },
+  {
+   "id": "regional_gta",
+   "checker": "regional",
+   "region": "GTA",
+   "name": "GTA retail & planning news",
+   "kind": "google_news",
+   "query": "(Toronto OR Mississauga OR Brampton OR Vaughan OR Oakville OR Ajax) (\"shopping centre\" OR plaza OR rezoning OR \"development application\" OR \"official plan\")",
+   "enabled": true
+  },
+  {
+   "id": "regional_ottawa",
+   "checker": "regional",
+   "region": "Ottawa",
+   "name": "Ottawa retail & planning news",
+   "kind": "google_news",
+   "query": "(Ottawa OR Gatineau OR Kanata) (\"shopping centre\" OR plaza OR rezoning OR \"development application\" OR \"official plan\")",
+   "enabled": true
+  },
+  {
+   "id": "regional_calgary",
+   "checker": "regional",
+   "region": "Calgary",
+   "name": "Calgary retail & planning news",
+   "kind": "google_news",
+   "query": "Calgary (\"shopping centre\" OR plaza OR rezoning OR \"development permit\" OR \"land use\")",
+   "enabled": true
+  },
+  {
+   "id": "regional_edmonton",
+   "checker": "regional",
+   "region": "Edmonton",
+   "name": "Edmonton retail & planning news",
+   "kind": "google_news",
+   "query": "Edmonton (\"shopping centre\" OR plaza OR rezoning OR \"development permit\" OR \"zoning bylaw\")",
+   "enabled": true
+  },
+  {
+   "id": "regional_vancouver",
+   "checker": "regional",
+   "region": "Vancouver",
+   "name": "Metro Vancouver retail & planning news",
+   "kind": "google_news",
+   "query": "(Surrey OR Langley OR Abbotsford OR Vancouver) (\"shopping centre\" OR plaza OR rezoning OR \"development permit\")",
+   "enabled": true
+  },
+  {
+   "id": "regional_montreal",
+   "checker": "regional",
+   "region": "Montreal",
+   "name": "Greater Montreal retail & planning news",
+   "kind": "google_news",
+   "query": "(Montreal OR Laval OR Kirkland) (\"shopping centre\" OR \"centre commercial\" OR rezoning OR zonage)",
+   "enabled": true
+  },
+  {
+   "id": "permits_toronto",
+   "checker": "municipal",
+   "region": "GTA",
+   "name": "City of Toronto building permits (Open Data)",
+   "kind": "toronto_permits",
+   "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca",
+   "resource_id": "6d0229af-bc54-46de-9c2b-26759b01dd05",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true
+  },
+  {
+   "id": "permits_calgary",
+   "checker": "municipal",
+   "region": "Calgary",
+   "name": "City of Calgary building permits (Open Data)",
+   "kind": "socrata_permits",
+   "url": "https://data.calgary.ca/resource/c2es-76ed.json",
+   "city": "calgary",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true
+  },
+  {
+   "id": "permits_edmonton",
+   "checker": "municipal",
+   "region": "Edmonton",
+   "name": "City of Edmonton building permits (Open Data)",
+   "kind": "socrata_permits",
+   "url": "https://data.edmonton.ca/resource/24uj-dj8v.json",
+   "city": "edmonton",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true
+  },
+  {
+   "id": "devapps_toronto",
+   "checker": "planning",
+   "region": "GTA",
+   "city": "Toronto",
+   "name": "City of Toronto development applications (Open Data: rezoning, site plan, subdivision)",
+   "kind": "toronto_devapps",
+   "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca",
+   "resource_id": "8907d8ed-c515-4ce9-b674-9f8c6eefcf0d",
+   "days": 30,
+   "primary": true,
+   "reliability": "High",
+   "enabled": true
+  },
+  {
+   "id": "council_calgary",
+   "checker": "planning",
+   "region": "Calgary",
+   "city": "Calgary",
+   "name": "Calgary council & planning committee agendas (eSCRIBE)",
+   "kind": "escribe",
+   "url": "https://pub-calgary.escribemeetings.com",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true
+  },
+  {
+   "id": "council_ottawa",
+   "checker": "planning",
+   "region": "Ottawa",
+   "city": "Ottawa",
+   "name": "Ottawa council & planning committee agendas (eSCRIBE)",
+   "kind": "escribe",
+   "url": "https://pub-ottawa.escribemeetings.com",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true
+  },
+  {
+   "id": "council_mississauga",
+   "checker": "planning",
+   "region": "GTA",
+   "city": "Mississauga",
+   "name": "Mississauga council & planning committee agendas (eSCRIBE)",
+   "kind": "escribe",
+   "url": "https://pub-mississauga.escribemeetings.com",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true
+  },
+  {
+   "id": "council_edmonton",
+   "checker": "planning",
+   "region": "Edmonton",
+   "city": "Edmonton",
+   "name": "Edmonton council & planning committee agendas (eSCRIBE)",
+   "kind": "escribe",
+   "url": "https://pub-edmonton.escribemeetings.com",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true
+  },
+  {
+   "id": "council_burlington",
+   "checker": "planning",
+   "region": "GTA",
+   "city": "Burlington",
+   "name": "Burlington council & planning committee agendas (eSCRIBE)",
+   "kind": "escribe",
+   "url": "https://events.burlington.ca",
+   "primary": true,
+   "reliability": "High",
+   "enabled": false,
+   "note": "Burlington's meeting site (events.burlington.ca) refuses automated requests (403); not bypassed. Listed as a limitation.",
+   "disabled_label": "blocked by the site (HTTP 403)"
+  },
+  {
+   "id": "council_whitby",
+   "checker": "planning",
+   "region": "GTA",
+   "city": "Whitby",
+   "name": "Whitby council & planning committee agendas (eSCRIBE)",
+   "kind": "escribe",
+   "url": "https://pub-whitby.escribemeetings.com",
+   "primary": true,
+   "reliability": "High",
+   "enabled": true
+  },
+  {
+   "id": "permits_ottawa",
+   "checker": "municipal",
+   "region": "Ottawa",
+   "name": "City of Ottawa building permits (planned: portal has no simple API yet)",
+   "kind": "planned",
+   "enabled": false
+  },
+  {
+   "id": "permits_vancouver",
+   "checker": "municipal",
+   "region": "Vancouver",
+   "name": "City of Vancouver building permits (planned)",
+   "kind": "planned",
+   "enabled": false
+  }
+ ]
+}

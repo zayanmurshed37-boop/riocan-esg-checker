@@ -1,0 +1,591 @@
+{
+ "https://www.frascanada.ca/en/sustainability/resources/cssb-survey-assessing-the-path-forward-public-sector-sustainability-related-disclosures-canada": {
+  "headline": "CSSB Survey: Assessing the Path Forward for Public Sector Sustainability-related Disclosures in Canada",
+  "summary": "On October 30, 2026, the Canadian Sustainability Standards Board (CSSB) launched a survey seeking input from Canadian public sector organizations and users of public sector sustainability-related information, with responses due by December 18, 2026, to help assess the path forward for public sector sustainability-related disclosures in Canada.",
+  "what_happened": "On October 30, 2026, the Canadian Sustainability Standards Board (CSSB) launched a survey seeking input from Canadian public sector organizations and users of public sector sustainability-related information, with responses due by December 18, 2026, to help assess the path forward for public sector sustainability-related disclosures in Canada.",
+  "touches": "none",
+  "effect": "No effect on RioCan found.",
+  "direction": "unclear",
+  "way": "none",
+  "topic": "Consultation",
+  "status": "Announcement",
+  "confirmed": false,
+  "next_step": "No action needed.",
+  "relevance_score": 0,
+  "rubric": "rel3",
+  "substantive": false,
+  "steps": {
+   "extracted": {
+    "event": "On October 30, 2026, the Canadian Sustainability Standards Board (CSSB) launched a survey seeking input from Canadian public sector organizations and users of public sector sustainability-related information, with responses due by December 18, 2026, to help assess the path forward for public sector sustainability-related disclosures in Canada.",
+    "event_type": "consultation",
+    "companies": [
+     "Canadian Sustainability Standards Board",
+     "International Public Sector Accounting Standards Board",
+     "Public Sector Accounting Standards Board"
+    ],
+    "places": [
+     "Canada"
+    ],
+    "numbers": [
+     "October 30, 2026",
+     "January 2026",
+     "2025",
+     "December 18, 2026",
+     "+1 647 264 8163"
+    ],
+    "official_or_final": false
+   },
+   "facts": [
+    "No RioCan property, tenant, competing landlord or RioCan city is named in the record."
+   ],
+   "gate": {
+    "relevant": false,
+    "reason": "The record is a CSSB survey on public sector sustainability disclosures and names no RioCan property, tenant, competitor, or city, nor does it set an ESG standard applying to TSX-listed landlords.",
+    "not_relevant_reason": "no_link"
+   },
+   "checks": []
+  },
+  "why_it_matters": "Touches: none. No effect on RioCan found. Direction: unclear.",
+  "evidence_pages": [
+   "ESG report p. 2",
+   "ESG report p. 20",
+   "ESG report p. 8"
+  ],
+  "retrieval": "hybrid",
+  "source_text": "Home Overview Resources CSSB Survey: Assessing the Path Forward for Public Sector Sustainability-related Disclosures in Canada CSSB Overview Project Listing Documents for Comment Effective Dates Resources CSSB Survey: Assessing the Path Forward for Public Sector Sustainability-related Disclosures in Canada October 30, 2026 Resource, News, Article Have Your Say Help shape the future of public sector sustainability-related disclosures in Canada. Take the survey In January 2026, the International Public Sector Accounting Standards Board (IPSASB) published its inaugural sustainability reporting standard, IPSASB Sustainability Reporting Standards (SRS) 1, Climate-related Disclosures (SRS 1). This standard is designed to help governments and public sector entities report climate-related risks and opportunities clearly and consistently, addressing a gap in sustainability-related disclosure. In 2025, the Canadian Sustainability Standards Board (CSSB) assumed lead responsibility for determining the next steps for sustainability-related disclosure standards for Canada’s public sector. The CSSB has begun planning this work and assessing its implications for Canada. This work will continue in close collaboration with the Public Sector Accounting Standards Board (PSAB). To help inform next steps, the CSSB is seeking input from Canadian public sector organizations and users of public sector sustainability-related information through the “CSSB Survey: Assessing the Path Forward for Public Sector Sustainability-related Disclosures in Canada.” All responses will be kept confidential. For this survey, “sustainability-related disclosure standards” refers to sustainability-related disclosure standards issued by the CSSB or another recognized standard setter. These standards guide organizations on reporting information about sustainability-related risks and opportunities, including climate-related information. This information helps users of general-purpose financial reports make decisions and assess organizations’ accountability. Please complete the survey by December 18, 2026. Staff Contact(s) Nora Wood, MBA, CPA, CGA Principal, Sustainability Standards +1 647 264 8163 [email protected]"
+ },
+ "https://www.frascanada.ca/en/cssb/committees/sac": {
+  "what_happened": "On October 16, 2026, the CSSB announced the inaugural members of its new Sustainability Standards Advisory Committee, including Chair Adelaide Chiu and 12 external members from firms such as La Caisse, EY, Mackenzie Investments, BMO Global Asset Management, ATCO, Sun Life and the Canadian Coalition for Good Governance.",
+  "touches": "none",
+  "effect": "No direct change to RioCan's rent, occupancy or costs; it is background on the governance of Canadian sustainability disclosure standard-setting, which RioCan is monitoring as it considers potential future adoption of the CSDS.",
+  "direction": "unclear",
+  "way": "rules_costs",
+  "headline": "CSSB names inaugural Sustainability Standards Advisory Committee members",
+  "summary": "The Canadian Sustainability Standards Board announced the inaugural members of its Sustainability Standards Advisory Committee, chaired by Adelaide Chiu with 12 external members. The committee will advise on sustainability disclosure standard-setting, including Canadian Sustainability Disclosure Standards that RioCan is reviewing for potential future adoption.",
+  "topic": "Disclosure Standards",
+  "status": "Announcement",
+  "confirmed": true,
+  "next_step": "RioCan's ESG and finance teams should note the committee's membership and monitor its outputs for any signals on the timing or content of Canadian Sustainability Disclosure Standards.",
+  "relevance_score": 1,
+  "rubric": "rel3",
+  "substantive": false,
+  "steps": {
+   "extracted": {
+    "event": "On October 16, 2026, the CSSB announced the inaugural members of its new Sustainability Standards Advisory Committee, including Chair Adelaide Chiu and 12 external members.",
+    "event_type": "other",
+    "companies": [
+     "Canadian Sustainability Standards Board",
+     "La Caisse",
+     "EY",
+     "Mackenzie Investments",
+     "BMO Global Asset Management",
+     "Roedding Associates Management Consultants",
+     "ATCO",
+     "Green Economy Canada",
+     "de Cordova Consulting Inc.",
+     "Sun Life",
+     "Canadian Coalition for Good Governance"
+    ],
+    "places": [
+     "Toronto, ON",
+     "Montréal, QC",
+     "London, ON",
+     "Calgary, AB",
+     "Ottawa, ON",
+     "Vancouver, BC"
+    ],
+    "numbers": [
+     "October 16, 2026",
+     "+1 647 956 7334"
+    ],
+    "official_or_final": true
+   },
+   "facts": [
+    "Place: Vancouver is in RioCan's Vancouver region (3 properties, 4.9% of fair value).",
+    "Place: Montréal is in RioCan's Montreal region (15 properties, 2.7% of fair value).",
+    "Place: Toronto is in RioCan's GTA region (83 properties, 57.6% of fair value).",
+    "Place: Calgary is in RioCan's Calgary region (11 properties, 12.1% of fair value).",
+    "Place: Ottawa is in RioCan's Ottawa region (28 properties, 12.0% of fair value)."
+   ],
+   "gate": {
+    "relevant": true,
+    "reason": "The CSSB is a Canadian sustainability disclosure standard-setter whose ESG standards would apply to RioCan as a TSX-listed real estate investment trust.",
+    "not_relevant_reason": null
+   },
+   "checks": []
+  },
+  "why_it_matters": "Touches: none. No direct change to RioCan's rent, occupancy or costs; it is background on the governance of Canadian sustainability disclosure standard-setting, which RioCan is monitoring as it considers potential future adoption of the CSDS. Direction: unclear.",
+  "evidence_pages": [
+   "ESG report p. 11",
+   "ESG report p. 2",
+   "ESG report p. 8"
+  ],
+  "retrieval": "hybrid",
+  "source_text": "Home Committees Sustainability Standards Advisory Committee CSSB About Meetings Committees News Listings Volunteer Opportunities Sustainability Standards Advisory Committee About the Advisory Committee The CSSB established the Sustainability Standards Advisory Committeeto provide strategic advice and expert input on the development of sustainability disclosure standards, research, and international engagement. Staff Contact(s) John Cameron, MBA Principal, Sustainability Standards +1 647 956 7334 [email protected] Purpose The mandate and responsibilities of the Committee are to: provide expert input and advice on sustainability disclosure standard setting activities, including the identification of priority sustainability disclosure matters for Canadian entities; provide a forum to discuss issues relating to Canadian Sustainability Disclosure Standards (CSDSs) and international sustainability disclosure standards; monitor and advise the CSSB on international developments, Canadian corporate best practices for sustainability disclosures, and emerging sustainability disclosure topics; assist the CSSB in influencing the development of international sustainability disclosure standards, including supporting responses to international sustainability standard-setting projects such as discussion papers or exposure drafts; and support post-implementation review of CSDSs. Committee members are required to review and reflect on the Guiding Principles and Values as documented in the CSSB Strategic Plan and the CSSB Commitment to Indigenous Peoples . This includes the continued work of truth and reconciliation. Meetings The frequency of meetings will be determined by the Committee Chair as often as necessary to support the Committee’s mandate. The Committee meetings are not open to the public. Membership The Committee consists of: a Chair or Co-chairs (CSSB Board member or senior staff member); and external members who reflect the broad diversity of backgrounds and experiences in sustainability. Adelaide Chiu FCPA, FCA, CFA Canadian Sustainability Standards Board Toronto, ON Chair Daniel Charron PhD, Adm.A Canadian Sustainability Standards Board Chair Bertrand Millot La Caisse Montréal, QC Member(s) Claire Patra CPA, CA EY Toronto, ON Member(s) Fate Saghir Mackenzie Investments Toronto, ON Member(s) Graham Takata CEM, FSA BMO Global Asset Management Toronto, ON Member(s) Jennifer Roedding CPA, CA, ICD.D Roedding Associates Management Consultants London, ON Member(s) Karen Walters ATCO Calgary, AB Member(s) Matthew Lynch Green Economy Canada Ottawa, ON Member(s) Michelle de Cordova de Cordova Consulting Inc. Vancouver, BC Member(s) Ramsay Alwani CPA, CA Sun Life Toronto, ON Member(s) Sarah Neville Canadian Coalition for Good Governance Toronto, ON Member(s) Committees Sustainability Standards Advisory Committee Sustainability Technical and Implementation Advisory Committee"
+ },
+ "https://www.frascanada.ca/en/sustainability/resources/cssb-reflections-from-montreal": {
+  "what_happened": "On October 1, 2026, the Canadian Sustainability Standards Board (CSSB) published reflections from two weeks of engagement in Montréal in the spring of 2026 on sustainability and climate-related disclosure in Canada, noting that more than 40 global jurisdictions have made progress with ISSB-aligned disclosure frameworks.",
+  "touches": "RioCan's annual reporting and disclosure practices; Montréal is in RioCan's Montreal region (15 properties, 2.7% of fair value), but no specific property is named.",
+  "effect": "No immediate change to rent, occupancy or property costs; it signals continued movement toward ISSB-aligned disclosure expectations that RioCan is already reviewing, as its ESG report notes it is considering the implications of potential future adoption of the Canadian Sustainability Disclosure Standards.",
+  "direction": "bad",
+  "way": "rules_costs",
+  "headline": "CSSB reflections point to continued ISSB-aligned disclosure momentum",
+  "summary": "The CSSB published reflections from spring 2026 Montréal engagements on sustainability and climate disclosure in Canada. It reports continued demand for decision-useful disclosure and progress toward ISSB-aligned frameworks in more than 40 jurisdictions.",
+  "topic": "Disclosure Standards",
+  "status": "Commentary",
+  "confirmed": true,
+  "next_step": "RioCan staff should continue monitoring CSSB and CSDS developments and keep the existing review of potential CSDS adoption on the disclosure workplan.",
+  "relevance_score": 2,
+  "rubric": "rel3",
+  "substantive": true,
+  "steps": {
+   "extracted": {
+    "event": "Over two weeks in Montréal in the spring of 2026, the Canadian Sustainability Standards Board (CSSB) engaged with interested and affected parties on sustainability and climate-related disclosure in Canada, publishing its reflections on October 1, 2026.",
+    "event_type": "commentary",
+    "companies": [
+     "Canadian Sustainability Standards Board",
+     "CSSB",
+     "La Caisse",
+     "International Sustainability Standards Board",
+     "ISSB",
+     "Finance Montréal"
+    ],
+    "places": [
+     "Montréal",
+     "Canada",
+     "Asia",
+     "Europe"
+    ],
+    "numbers": [
+     "two weeks",
+     "October 1, 2026",
+     "spring of 2026",
+     "more than 40 global jurisdictions"
+    ],
+    "official_or_final": false
+   },
+   "facts": [
+    "Place: Montréal is in RioCan's Montreal region (15 properties, 2.7% of fair value)."
+   ],
+   "gate": {
+    "relevant": true,
+    "reason": "The CSSB's sustainability and climate disclosure standards apply to RioCan as a TSX-listed landlord, and the engagement occurred in Montréal where RioCan owns 15 properties.",
+    "not_relevant_reason": null
+   },
+   "checks": []
+  },
+  "why_it_matters": "Touches: RioCan's annual reporting and disclosure practices; Montréal is in RioCan's Montreal region (15 properties, 2.7% of fair value), but no specific property is named.. No immediate change to rent, occupancy or property costs; it signals continued movement toward ISSB-aligned disclosure expectations that RioCan is already reviewing, as its ESG report notes it is considering the implications of potential future adoption of the Canadian Sustainability Disclosure Standards. Direction: bad.",
+  "evidence_pages": [
+   "ESG report p. 2",
+   "ESG report p. 4",
+   "ESG report p. 8"
+  ],
+  "retrieval": "hybrid",
+  "source_text": "Home Overview Resources CSSB’s Reflections from Montréal Canadian Sustainability Disclosure Standards About Meetings Committees News Listings Volunteer Opportunities CSSB’s Reflections from Montréal October 1, 2026 Resource, Article Introduction Over two weeks in Montréal, the Canadian Sustainability Standards Board (CSSB) engaged with numerous interested and affected parties on sustainability and climate-related disclosure in Canada. The reflections below draw on discussions from a variety of events and meetings organized by the CSSB and others in the spring of 2026, including: A Chatham House Rule roundtable with CEOs and senior business leaders, organized by the CSSB and La Caisse. A joint CSSB and International Sustainability Standards Board (ISSB) workshop held during the Sustainable Finance Summit by Finance Montréal. Numerous events and meetings held during Montréal’s Sustainable Finance Week. Across these engagements, several key themes emerged: sustainability disclosure can create value for businesses by informing strategic decision-making; demand for decision-useful and comparable sustainability disclosure remains; and the global drive toward ISSB-aligned disclosure expectations continues to progress. At the same time, participants drew attention to the ongoing practical challenges companies face in the current reporting environment. What we heard Sustainability disclosure is a strategic discipline, not simply a reporting exercise Participants spoke about the strategic value of sustainability disclosure. The disclosure process can help businesses identify risks and opportunities that are material to their bottom line. For example, one company shared how the climate disclosure process helped inform its operational investment decision-making by identifying regions with high water-scarcity risks. The company also noted that sustainability issues with material operational impacts, such as water usage, were common topics of discussion with investors. Demand for decision-useful sustainability disclosure remains We heard that investors and the market continue to expect high-quality, comparable, and decision-useful sustainability disclosure from companies. Participants noted that international investors, particularly in Asia and Europe, regularly engage companies on topics such as energy consumption and supply stability, infrastructure resilience to climate risks, and supply chain human rights risks. Sustainability disclosures, or the lack thereof, were cited as factors guiding investor conversations with companies. ISSB-aligned disclosure expectations continue to progress We heard that, despite the volatile market environment, expectations for disclosure aligned with the ISSB’s international baseline have continued to progress. More than 40 global jurisdictions have made progress with ISSB-aligned disclosure frameworks , and steady growth in that number is anticipated over the coming years. 1 One participant cited Europe as an example, noting "
+ },
+ "https://www.frascanada.ca/en/cssb/committees/tac": {
+  "what_happened": "The Canadian Sustainability Standards Board finalized the membership of its Sustainability Technical and Implementation Advisory Committee on September 18, 2026, chaired by Jo-Anne Matear, with members from companies including Cadillac Fairview, Intact Financial Corp, KPMG, Air Canada, and others.",
+  "touches": "none",
+  "effect": "No direct change to rent, occupancy, costs or risk; background on the development of Canadian sustainability disclosure standards that RioCan is monitoring.",
+  "direction": "unclear",
+  "way": "rules_costs",
+  "headline": "CSSB finalizes sustainability advisory committee membership",
+  "summary": "The Canadian Sustainability Standards Board announced the finalized membership of its Sustainability Technical and Implementation Advisory Committee on September 18, 2026. The committee will provide technical advice on sustainability disclosure standards, including the Canadian Sustainability Disclosure Standards that RioCan is reviewing.",
+  "topic": "Disclosure Standards",
+  "status": "Final",
+  "confirmed": true,
+  "next_step": "Monitor the committee's work for any developments on the Canadian Sustainability Disclosure Standards that could affect RioCan's reporting.",
+  "relevance_score": 1,
+  "rubric": "rel3",
+  "substantive": false,
+  "steps": {
+   "extracted": {
+    "event": "The Canadian Sustainability Standards Board finalized the membership of its Sustainability Technical and Implementation Advisory Committee, chaired by Jo-Anne Matear, as announced on September 18, 2026.",
+    "event_type": "other",
+    "companies": [
+     "Canadian Sustainability Standards Board",
+     "GoldX2",
+     "Cadillac Fairview",
+     "Intact Financial Corp",
+     "Desjardins Capital",
+     "KPMG",
+     "Air Canada",
+     "Saint Mary's University's Sobey School of Business",
+     "ESG Global Advisors",
+     "Minogi"
+    ],
+    "places": [
+     "Toronto, ON",
+     "Vancouver, BC",
+     "Montreal, QC",
+     "Calgary, AB",
+     "Halifax, NS"
+    ],
+    "numbers": [
+     "September 18, 2026",
+     "+1 647 956 7334"
+    ],
+    "official_or_final": true
+   },
+   "facts": [
+    "Competing landlord(s) named: Cadillac Fairview.",
+    "Place: Vancouver is in RioCan's Vancouver region (3 properties, 4.9% of fair value).",
+    "Place: Montreal is in RioCan's Montreal region (15 properties, 2.7% of fair value).",
+    "Place: Toronto is in RioCan's GTA region (83 properties, 57.6% of fair value).",
+    "Place: Calgary is in RioCan's Calgary region (11 properties, 12.1% of fair value).",
+    "Place: Halifax - RioCan has no property there."
+   ],
+   "gate": {
+    "relevant": true,
+    "reason": "The CSSB is a Canadian sustainability disclosure standard-setter whose committee membership (including a competing landlord, Cadillac Fairview) affects ESG reporting standards applicable to RioCan as a TSX-listed landlord.",
+    "not_relevant_reason": null
+   },
+   "checks": []
+  },
+  "why_it_matters": "Touches: none. No direct change to rent, occupancy, costs or risk; background on the development of Canadian sustainability disclosure standards that RioCan is monitoring. Direction: unclear.",
+  "evidence_pages": [
+   "ESG report p. 11",
+   "ESG report p. 2"
+  ],
+  "retrieval": "hybrid",
+  "source_text": "Home Committees Sustainability Technical and Implementation Advisory Committee CSSB About Meetings Committees News Listings Volunteer Opportunities Sustainability Technical and Implementation Advisory Committee About the Advisory Committee The CSSB’s Sustainability Technical and Implementation Advisory Committee provides the Board with expert technical advice and input on the development and practical implementation of sustainability disclosure standards, research, and engagement. Staff Contact(s) John Cameron, MBA Principal, Sustainability Standards +1 647 956 7334 [email protected] Committees Sustainability Standards Advisory Committee Sustainability Technical and Implementation Advisory Committee Purpose The mandate and responsibilities of the Committee are to: provide expert technical input and advice on sustainability disclosure standard setting projects and research; provide expert technical input and advice on specific metrics and methodology development, and issues relating to sustainability disclosures; assist the CSSB in advancing the adoption of the CSDSs; and assist the CSSB in undertaking technical assessment of proposed Canadian and global sustainability disclosure standards. Committee members are required to review and reflect on the Guiding Principles and Values as documented in the CSSB Strategic Plan and the CSSB Commitment to Indigenous Peoples . This includes the continued work of truth and reconciliation. Meetings The frequency of meetings will be determined by the Committee Chair as often as necessary to support the Committee’s mandate. The Committee Meetings are not open to the public. Membership The Committee consists of: a Chair (CSSB member or senior staff member); and external members who reflect the broad diversity of backgrounds and experiences in sustainability. Jo-Anne Matear B.Comm (Hons.), LL.B Canadian Sustainability Standards Board Toronto, ON Chair Amiel Blajchman P.Ag GoldX2 Vancouver, BC Member(s) Anoosha Lalani CPA Cadillac Fairview Toronto, ON Member(s) Gokul Ullas FSA Toronto, ON Member(s) Martine Beaulieu CPA auditrice Intact Financial Corp Montreal, QC Member(s) Martine Locas Eng Desjardins Capital Montréal, QC Member(s) Maxim Atkins CPA KPMG Calgary, AB Member(s) Meryem Baskoun Air Canada Toronto, ON Member(s) Mohamed Drira PhD, CPA, CITP, CAP-X Saint Mary's University's Sobey School of Business Halifax, NS Member(s) Rebecca Zentner-Barrett ESG Global Advisors Toronto, ON Member(s) Robert Lukacs Minogi Toronto, ON Member(s) Stephanie Chow-Ashton CPA, CA, MFin Climate Finance Leader Toronto, ON Member(s)"
+ },
+ "https://www.frascanada.ca/en/sustainability/resources/cssb-response-issb-sasb-and-ifrs-s2-ed": {
+  "what_happened": "On August 20, 2026, the Canadian Sustainability Standards Board (CSSB) submitted its response letter to the ISSB on its March 2026 Exposure Draft, 'Proposed Amendments to the SASB Standards and IFRS S2 Industry-based Guidance,' reflecting feedback from more than 130 interested and affected parties in Canada.",
+  "touches": "none",
+  "effect": "No direct change to rent, occupancy or property costs; it is background on the evolving Canadian sustainability disclosure landscape that RioCan is already monitoring, as its 2026 ESG Report states it is reviewing the implications of potential future adoption of the Canadian Sustainability Disclosure Standards (p. 2).",
+  "direction": "unclear",
+  "way": "rules_costs",
+  "headline": "CSSB sends response letter to ISSB on sustainability disclosure amendments",
+  "summary": "The CSSB filed its response to the ISSB's Exposure Draft on amendments to three SASB Standards and IFRS S2 industry guidance, based on a national consultation with over 130 Canadian parties. The proposals are not final and no RioCan property, tenant or city is named.",
+  "topic": "Disclosure Standards",
+  "status": "Consultation",
+  "confirmed": true,
+  "next_step": "Continue monitoring CSSB and ISSB developments through RioCan's existing ESG reporting review process; no immediate action is required.",
+  "relevance_score": 1,
+  "rubric": "rel3",
+  "substantive": false,
+  "steps": {
+   "extracted": {
+    "event": "On August 20, 2026, the Canadian Sustainability Standards Board submitted its response letter to the ISSB on its Exposure Draft, reflecting feedback from more than 130 interested and affected parties in Canada.",
+    "event_type": "consultation",
+    "companies": [
+     "Canadian Sustainability Standards Board",
+     "International Sustainability Standards Board"
+    ],
+    "places": [
+     "Canada"
+    ],
+    "numbers": [
+     "August 20, 2026",
+     "130",
+     "March 2026",
+     "three"
+    ],
+    "official_or_final": false
+   },
+   "facts": [
+    "No RioCan property, tenant, competing landlord or RioCan city is named in the record."
+   ],
+   "gate": {
+    "relevant": true,
+    "reason": "The record concerns CSSB/ISSB sustainability disclosure standards, an ESG standard that applies to a landlord listed on the Toronto Stock Exchange like RioCan.",
+    "not_relevant_reason": null
+   },
+   "checks": []
+  },
+  "why_it_matters": "Touches: none. No direct change to rent, occupancy or property costs; it is background on the evolving Canadian sustainability disclosure landscape that RioCan is already monitoring, as its 2026 ESG Report states it is reviewing the implications of potential future adoption of the Canadian Sustainability Disclosure Standards (p. 2). Direction: unclear.",
+  "evidence_pages": [
+   "ESG report p. 2",
+   "ESG report p. 8"
+  ],
+  "retrieval": "hybrid",
+  "source_text": "Home Overview Resources CSSB Response Letter – ISSB Exposure Draft on Proposed Amendments to SASB Standards and IFRS S2 Guidance Canadian Sustainability Disclosure Standards Overview Project Listing Documents for Comment Effective Dates Resources CSSB Response Letter – ISSB Exposure Draft on Proposed Amendments to SASB Standards and IFRS S2 Guidance August 20, 2026 Resource, Article The Canadian Sustainability Standards Board (CSSB) has submitted its response letter to the International Sustainability Standards Board (ISSB) on its Exposure Draft, “Proposed Amendments to the SASB Standards and IFRS S2 Industry-based Guidance.” The response reflects feedback gathered through the CSSB’s national consultation process. More than 130 interested and affected parties in Canada, including preparers, investors and industry associations, shared perspectives on the ISSB’s proposals and their potential implications for Canadian reporting entities. Staff Contact(s) Omolola Fashesin, MBA, CPA, FCCA, FSA Principal, Sustainability Standards +1 647 956 7339 [email protected] Read our Response Letter to the ISSB Exposure Draft, “Proposed Amendments to the SASB Standards and IFRS S2 Industry-based Guidance.” Read Now The CSSB’s response summarizes key feedback from its consultation activities and provides recommendations to support decision-useful, globally relevant sustainability disclosures that consider the Canadian context. Thank you to everyone who contributed to the consultation process. Your feedback helped shape the CSSB’s response, supporting high-quality sustainability disclosure standards in Canada. About the ISSB Exposure Draft Released in March 2026, the ISSB’s Exposure Draft proposes amendments to three SASB Standards: Electric Utilities & Power Generators, Agricultural Products, and Meat, Poultry and Dairy. The proposals introduce new disclosure topics and update existing requirements to improve international applicability, interoperability and alignment with IFRS Sustainability Disclosure Standards."
+ },
+ "https://www.frascanada.ca/en/sustainability/resources/sasb-resource-page": {
+  "what_happened": "On August 20, 2026, the Canadian Sustainability Standards Board (CSSB) published its response letter to the ISSB's March 2026 Exposure Draft proposing amendments to three SASB Standards, after consulting over 130 parties across Canada ahead of the July 24, 2026 deadline.",
+  "touches": "none",
+  "effect": "No direct effect on rent, occupancy or property costs; it is background on the evolution of sustainability disclosure standards that RioCan already monitors, as it reviews the implications of potential future adoption of the Canadian Sustainability Disclosure Standards (ESG report p. 2).",
+  "direction": "unclear",
+  "way": "rules_costs",
+  "headline": "CSSB files response to ISSB on SASB standard amendments",
+  "summary": "The CSSB submitted its response letter to the ISSB on proposed amendments to three SASB Standards, following consultation with over 130 Canadian parties. The amendments concern Electric Utilities and Power Generators, Agricultural Products, and Meat, Poultry and Dairy standards, none of which name RioCan, its properties or tenants.",
+  "topic": "Disclosure Standards",
+  "status": "Final",
+  "confirmed": true,
+  "next_step": "Note the CSSB response in the disclosure-standards file and continue monitoring CSDS adoption developments; no property-level action is needed.",
+  "relevance_score": 1,
+  "rubric": "rel3",
+  "substantive": false,
+  "steps": {
+   "extracted": {
+    "event": "The Canadian Sustainability Standards Board (CSSB) submitted its response letter to the ISSB ahead of the July 24, 2026 deadline, following consultation with over 130 interested and affected parties across Canada on the ISSB's March 2026 Exposure Draft proposing amendments to three SASB Standards.",
+    "event_type": "consultation",
+    "companies": [
+     "Canadian Sustainability Standards Board",
+     "CSSB",
+     "International Sustainability Standards Board",
+     "ISSB"
+    ],
+    "places": [
+     "Canada"
+    ],
+    "numbers": [
+     "130",
+     "July 24, 2026",
+     "March 2026",
+     "three",
+     "77"
+    ],
+    "official_or_final": true
+   },
+   "facts": [
+    "No RioCan property, tenant, competing landlord or RioCan city is named in the record."
+   ],
+   "gate": {
+    "relevant": true,
+    "reason": "The record concerns CSSB/ISSB sustainability disclosure standards, which are ESG reporting rules that would apply to a TSX-listed landlord like RioCan.",
+    "not_relevant_reason": null
+   },
+   "checks": []
+  },
+  "why_it_matters": "Touches: none. No direct effect on rent, occupancy or property costs; it is background on the evolution of sustainability disclosure standards that RioCan already monitors, as it reviews the implications of potential future adoption of the Canadian Sustainability Disclosure Standards (ESG report p. 2). Direction: unclear.",
+  "evidence_pages": [
+   "ESG report p. 2",
+   "ESG report p. 20",
+   "ESG report p. 8"
+  ],
+  "retrieval": "hybrid",
+  "source_text": "Home Overview Resources Read Our Response Letter: ISSB’s Proposed Amendments to the SASB Standards and IFRS S2 Industry-based Guidance Canadian Sustainability Disclosure Standards Overview Project Listing Documents for Comment Effective Dates Resources Read Our Response Letter: ISSB’s Proposed Amendments to the SASB Standards and IFRS S2 Industry-based Guidance August 20, 2026 Article, Resource CSSB’s Response Letter to the ISSB Read our response to the ISSB’s Exposure Draft, “Proposed Amendments to the SASB Standards and IFRS S2 Industry-based Guidance,” which reflects key insights and conclusions drawn from public feedback received during our consultation process. Read the response letter The Canadian Sustainability Standards Board (CSSB) has completed its consultation on the International Sustainability Standards Board’s (ISSB) Exposure Draft, “Proposed amendments to the SASB Standards and IFRS S2 Industry-related Guidance.” We engaged over 130 interested and affected parties across Canada to gather feedback. Based on this input, the CSSB has submitted its response letter to the ISSB ahead of the July 24, 2026, deadline. We thank all respondents for their contributions to advancing sustainability standards in Canada. At a glance In March 2026, the ISSB released an Exposure Draft proposing amendments to the following three SASB Standards: Electric Utilities and Power Generators Agricultural Products Meat, Poultry and Dairy Some of the proposed amendments include Electric Utilities & Power Generators Updating the industry scope to explicitly include electricity retail and trading activities to reflect global market liberalization. Renaming Coal Ash Management disclosure topic to Hazardous Waste Management to incorporate emerging waste streams like nuclear waste and spent batteries. Introducing new disclosure topics for Ecological Impacts and Community Relations and Rights of Indigenous Peoples. Requiring disaggregated workforce safety and turnover data for both direct employees and non-employee workers (contractors). Refining system reliability indices Agricultural Products Expanding the industry boundary to include direct crop production (farming) for vertically integrated entities and those in emerging markets. Adding a Land Use and Ecological Impacts disclosure topic to track spatial footprints and deforestation-free production. Introducing a Food Loss and Food Waste disclosure topic to measure operational loss and diversion strategies at the primary production level. Establishing a dedicated Labour Conditions disclosure topic for direct farming operations. Restructuring supply chain management into separate environmental and social disclosure topics. Meat, Poultry and Dairy Requiring entities to disclose the specific percentage of gross Scope 1 emissions derived specifically from methane. Broadening the Animal Care disclosure topic to Animal Health and Welfare Introducing a Product Innovation disclosure topic to capture diversification into "
+ },
+ "https://www.frascanada.ca/en/sustainability/resources/indigenous-engagement-on-sasb": {
+  "headline": "Read Our Response Letter: Indigenous Engagement on Proposed Amendments to the SASB Standards and Consequential Amendments to IFRS S2 Industry-based Guidance",
+  "summary": "The Canadian Sustainability Standards Board completed its consultation, engaging over 130 interested and affected parties across Canada, and submitted its response letter to the ISSB ahead of the July 24, 2026 deadline regarding the Exposure Draft on proposed amendments to the SASB Standards and IFRS S2 Industry-based Guidance, announced August 20, 2026.",
+  "what_happened": "The Canadian Sustainability Standards Board completed its consultation, engaging over 130 interested and affected parties across Canada, and submitted its response letter to the ISSB ahead of the July 24, 2026 deadline regarding the Exposure Draft on proposed amendments to the SASB Standards and IFRS S2 Industry-based Guidance, announced August 20, 2026.",
+  "touches": "none",
+  "effect": "No effect on RioCan found.",
+  "direction": "unclear",
+  "way": "none",
+  "topic": "Consultation",
+  "status": "Final",
+  "confirmed": true,
+  "next_step": "No action needed.",
+  "relevance_score": 0,
+  "rubric": "rel3",
+  "substantive": false,
+  "steps": {
+   "extracted": {
+    "event": "The Canadian Sustainability Standards Board completed its consultation, engaging over 130 interested and affected parties across Canada, and submitted its response letter to the ISSB ahead of the July 24, 2026 deadline regarding the Exposure Draft on proposed amendments to the SASB Standards and IFRS S2 Industry-based Guidance, announced August 20, 2026.",
+    "event_type": "consultation",
+    "companies": [
+     "Canadian Sustainability Standards Board",
+     "International Sustainability Standards Board"
+    ],
+    "places": [
+     "Canada"
+    ],
+    "numbers": [
+     "130",
+     "July 24, 2026",
+     "August 20, 2026",
+     "March 2026",
+     "three",
+     "nine",
+     "five",
+     "41",
+     "77"
+    ],
+    "official_or_final": true
+   },
+   "facts": [
+    "No RioCan property, tenant, competing landlord or RioCan city is named in the record."
+   ],
+   "gate": {
+    "relevant": false,
+    "reason": "The record concerns CSSB's consultation response to ISSB on SASB standards and IFRS S2 guidance, with no mention of RioCan, its properties, tenants, cities, or any TSX-listed landlord-specific rule.",
+    "not_relevant_reason": "no_link"
+   },
+   "checks": []
+  },
+  "why_it_matters": "Touches: none. No effect on RioCan found. Direction: unclear.",
+  "evidence_pages": [
+   "ESG report p. 11",
+   "ESG report p. 2"
+  ],
+  "retrieval": "hybrid",
+  "source_text": "Home Overview Resources Read Our Response Letter: Indigenous Engagement on Proposed Amendments to the SASB Standards and Consequential Amendments to IFRS S2 Industry-based Guidance Canadian Sustainability Disclosure Standards Overview Project Listing Documents for Comment Effective Dates Resources Read Our Response Letter: Indigenous Engagement on Proposed Amendments to the SASB Standards and Consequential Amendments to IFRS S2 Industry-based Guidance August 20, 2026 Article, Resource CSSB’s Response Letter to the ISSB Read our response to the ISSB’s Exposure Draft, “Proposed Amendments to the SASB Standards and IFRS S2 Industry-based Guidance,” which reflects key insights and conclusions drawn from public feedback received during our consultation process. Read the response letter The Canadian Sustainability Standards Board (CSSB) has completed its consultation on the International Sustainability Standards Board’s (ISSB) Exposure Draft, “Proposed amendments to the SASB Standards and IFRS S2 Industry-related Guidance.” We engaged over 130 interested and affected parties across Canada to gather feedback. Based on this input, the CSSB has submitted its response letter to the ISSB ahead of the July 24, 2026,deadline. We thank all respondents for their contributions to advancing sustainability standards in Canada. Industries in focus In March 2026, the ISSB released an Exposure Draft proposing amendments to the following three SASB Standards: Electric Utilities and Power Generators Agricultural Products Meat, Poultry and Dairy These proposals build on the first phase of the ISSB’s SASB Standards enhancement project, which proposed amendments to nine industry standards and aligned specific metrics for five disclosure topics across 41 other industries. Why this matters to Indigenous People The CSSB is committed to upholding Indigenous Peoples’ rights in Canada and advocating for their rights, voices, and interests at the international level. Indigenous Peoples in Canada relate to and are impacted by sustainability disclosure standards in various ways, such as: Indigenous Peoples are rightsholders with direct interests and roles in major development projects in Canada; Indigenous rightsholders are business leaders and investors in capital markets, and may use sustainability disclosure information to inform partnership and investment decisions; and Indigenous rightsholders are land stewards, academics, legal professionals, and knowledge keepers, providing a wide range of subject-matter expertise on Indigenous rights and sustainability and may have an interest in sustainability disclosure data for research. Indigenous matters in SASB Standards: The ISSB proposes the following amendments to disclosure topics and metrics that directly relate to Indigenous Peoples: The ISSB proposes to introduce the disclosure topic “Community Relations & Rights of Indigenous Peoples” to the Electric Utilities and Power Generators industry standard. Many First Nations are sha"
+ },
+ "https://www.frascanada.ca/en/rasoc/about/annual-report": {
+  "headline": "Explore the 2025-2026 Annual Reports from the Reporting and Assurance Standards Oversight Council and the Standard-setting Boards",
+  "summary": "The Reporting and Assurance Standards Oversight Council published its 2025-2026 Annual Report, detailing oversight of the AASB, AcSB, CSSB and PSAB, leadership transitions, and a new PTB seat increasing membership to 17, dated June 22, 2026.",
+  "what_happened": "The Reporting and Assurance Standards Oversight Council published its 2025-2026 Annual Report, detailing oversight of the AASB, AcSB, CSSB and PSAB, leadership transitions, and a new PTB seat increasing membership to 17, dated June 22, 2026.",
+  "touches": "none",
+  "effect": "No effect on RioCan found.",
+  "direction": "unclear",
+  "way": "none",
+  "topic": "Other",
+  "status": "Final",
+  "confirmed": true,
+  "next_step": "No action needed.",
+  "relevance_score": 0,
+  "rubric": "rel3",
+  "substantive": false,
+  "steps": {
+   "extracted": {
+    "event": "The Reporting and Assurance Standards Oversight Council published its 2025-2026 Annual Report, detailing oversight of the AASB, AcSB, CSSB and PSAB, leadership transitions, and a new PTB seat increasing membership to 17, dated June 22, 2026.",
+    "event_type": "other",
+    "companies": [
+     "Reporting and Assurance Standards Oversight Council",
+     "Auditing and Assurance Standards Board",
+     "Accounting Standards Board",
+     "Canadian Sustainability Standards Board",
+     "Public Sector Accounting Board"
+    ],
+    "places": [
+     "Canada"
+    ],
+    "numbers": [
+     "2025-2026",
+     "January 13, 2026",
+     "March 3, 2026",
+     "March 31, 2026",
+     "April 1, 2026",
+     "December",
+     "17",
+     "June 22, 2026"
+    ],
+    "official_or_final": true
+   },
+   "facts": [
+    "No RioCan property, tenant, competing landlord or RioCan city is named in the record."
+   ],
+   "gate": {
+    "relevant": false,
+    "reason": "The record is about the oversight council's annual report and standard-setting board governance, not an ESG standard, securities rule or rating that applies to RioCan as a TSX-listed landlord.",
+    "not_relevant_reason": "no_effect"
+   },
+   "checks": []
+  },
+  "why_it_matters": "Touches: none. No effect on RioCan found. Direction: unclear.",
+  "evidence_pages": [
+   "ESG report p. 2",
+   "ESG report p. 8"
+  ],
+  "retrieval": "hybrid",
+  "source_text": "Home The Oversight Council About the Reporting & Assurance Standards Oversight Council Reporting and Assurance Standards Oversight Council Annual Report 2025-2026 Reporting & Assurance Standards Oversight Council About Meetings Committees News Listings Volunteer Opportunities Recruitment Guidelines Reporting and Assurance Standards Oversight Council Annual Report 2025-2026 A message from our Chair I am pleased to present the Reporting and Assurance Standards Oversight Council’s (Oversight Council) Annual Report for 2025-2026. This past year marked another step forward for the Oversight Council as we continued to strengthen our oversight role and support Canada’s standard-setting system during a period of ongoing change. Our work remained focused on the public interest, transparency, and the effectiveness of oversight across all standard-setting Boards. Throughout the year, the Oversight Council continued to oversee the due process and activities of the Auditing and Assurance Standards Board (AASB), the Accounting Standards Board (AcSB), the Canadian Sustainability Standards Board (CSSB) and the Public Sector Accounting Board (PSAB). The Oversight Council not only assessed each Board’s annual plan and performance but also evaluated and offered feedback on their multi-year strategic plans. These discussions were informative of the Boards’ longer-term priorities and risks, as well as how they are responding to changes in the Canadian and international environment and aligning with their public interest mandates. The Oversight Council would like to recognize the strong work of the AASB, AcSB, CSSB, and PSAB. Each Board demonstrated a continued commitment to due process, engagement with interested and affected parties, and responsiveness to the public interest. Over the year, the Boards advanced important projects, addressed emerging issues, and contributed to international standard-setting discussions, while keeping Canadian perspectives in focus. We wish to acknowledge the substantial accomplishments of the Boards we oversee. AASB Chair Bob Bosshard, AcSB Chair Armand Capisciolto, CSSB Chair Wendy Berman, and retiring PSAB Chair Clyde MacLellan lead skilled and dedicated Boards that focus on serving the public interest in Canadian reporting and assurance standards. We invite you to review the annual reports, which detail each Board’s key accomplishments for 2025-2026. This year included several important leadership transitions. I would like to thank Sylvie Monette, who retired from the Oversight Council on January 13, 2026, for her service as Vice-Chair. Sylvie brought strong leadership, sound judgment, and a deep commitment to the public interest. Her contributions have had a lasting impact on the Oversight Council’s work. I am pleased to welcome Erica Teklits, an active Oversight Council member and the outgoing Chair of the Nominating Committee, who was appointed Vice-Chair effective March 3, 2026. Erica brings valuable experience and insight to t"
+ },
+ "https://www.frascanada.ca/en/sustainability/projects/amendments-csds2-ghg-emissions/in-brief-amendments-csds2-amendments-ghg-emissions": {
+  "what_happened": "On May 20, 2026, the Canadian Sustainability Standards Board (CSSB) opened a consultation on an Exposure Draft proposing amendments to CSDS 2, Climate-related Disclosures, to adopt the ISSB's amendments to IFRS S2 on greenhouse gas emissions disclosures, with a comment deadline of July 20, 2026.",
+  "touches": "none (RioCan's annual ESG and climate-related reporting; RioCan's ESG report notes it is reviewing the implications of potential future adoption of CSDS)",
+  "effect": "No immediate change to rent, occupancy or property costs; if adopted, it would change how RioCan measures and discloses GHG emissions, including Scope 3 Category 15 financed emissions, adding disclosure work and cost for a TSX-listed landlord.",
+  "direction": "bad",
+  "way": "rules_costs",
+  "headline": "CSSB consults on amendments to Canadian GHG disclosure standard CSDS 2",
+  "summary": "The CSSB is seeking feedback by July 20, 2026 on proposed amendments to CSDS 2 that would align Canadian climate-related disclosures with the ISSB's amendments to IFRS S2 on greenhouse gas emissions. The proposals clarify relief for Scope 3 Category 15 emissions and allow flexibility in industry classification for financed emissions.",
+  "topic": "Disclosure Standards",
+  "status": "Consultation",
+  "confirmed": true,
+  "next_step": "RioCan's ESG and finance teams should review the Exposure Draft and consider submitting feedback by July 20, 2026, given RioCan's stated review of potential CSDS adoption.",
+  "relevance_score": 2,
+  "rubric": "rel3",
+  "substantive": true,
+  "steps": {
+   "extracted": {
+    "event": "On May 20, 2026, the Canadian Sustainability Standards Board (CSSB) opened a consultation seeking feedback on the Exposure Draft 'Proposed Amendments to CSDS 2: Amendments to Greenhouse Gas (GHG) Emissions Disclosures', with a comment deadline of July 20, 2026.",
+    "event_type": "consultation",
+    "companies": [
+     "Canadian Sustainability Standards Board",
+     "International Sustainability Standards Board",
+     "Connect.FRASCanada.ca"
+    ],
+    "places": [
+     "Toronto, ON",
+     "145 King Street West, Suite 500, Toronto, ON M5H 1J8"
+    ],
+    "numbers": [
+     "May 20, 2026",
+     "July 20, 2026",
+     "145 King Street West",
+     "Suite 500",
+     "M5H 1J8",
+     "IFRS S2",
+     "CSDS 2",
+     "Scope 3 Category 15",
+     "paragraph 29C"
+    ],
+    "official_or_final": false
+   },
+   "facts": [
+    "Place: Toronto is in RioCan's GTA region (83 properties, 57.6% of fair value)."
+   ],
+   "gate": {
+    "relevant": true,
+    "reason": "The CSSB's proposed amendments to GHG emissions disclosure standards (CSDS 2, based on IFRS S2) are an ESG reporting standard that would apply to RioCan as a TSX-listed landlord, and the consultation is based in Toronto where RioCan holds most of its properties.",
+    "not_relevant_reason": null
+   },
+   "checks": []
+  },
+  "why_it_matters": "Touches: none (RioCan's annual ESG and climate-related reporting; RioCan's ESG report notes it is reviewing the implications of potential future adoption of CSDS). No immediate change to rent, occupancy or property costs; if adopted, it would change how RioCan measures and discloses GHG emissions, including Scope 3 Category 15 financed emissions, adding disclosure work and cost for a TSX-listed landlord. Direction: bad.",
+  "evidence_pages": [
+   "ESG report p. 10",
+   "ESG report p. 18",
+   "ESG report p. 2"
+  ],
+  "retrieval": "hybrid",
+  "source_text": "Home Overview Project Listing Proposed Amendments to CSDS 2: Amendments to Greenhouse Gas Emissions Disclosures In-Brief: Proposed Amendments to CSDS 2: Amendments to Greenhouse Gas (GHG) Emissions Disclosures Canadian Sustainability Disclosure Standards Overview Project Listing Documents for Comment Effective Dates Resources In-Brief: Proposed Amendments to CSDS 2: Amendments to Greenhouse Gas (GHG) Emissions Disclosures May 20, 2026 News, In Brief Project Information Project objectives: To adopt, with appropriate Canadian modification, the International Sustainability Standards Board’s (ISSB) final amendments to IFRS S2 Climate-related Disclosures: Amendments to Greenhouse Gas Emissions Disclosures (Amendments to IFRS S2) by making corresponding amendments to Canadian Sustainability Disclosure Standard (CSDS) 2, Climate-related Disclosures . Current stage: Engaging communities – seeking feedback on the Exposure Draft, “ Proposed Amendments to CSDS 2: Amendments to Greenhouse Gas (GHG) Emissions Disclosures ” Next steps: Deliberating feedback Comment deadline: July 20, 2026 How to respond: You can provide feedback to the Canadian Sustainability Standards Board (CSSB) on the proposals in a variety of ways: Participate in the Connect.FRASCanada.ca survey . Connect directly with the CSSB by attending a discussion session on this Exposure Draft. Session dates and registration information will be posted to the project page . Write a response letter and upload it via our online form . Response letters can be addressed to: Jo-Anne Matear Director, Sustainability Standards Canadian Sustainability Standards Board 145 King Street West, Suite 500 Toronto, ON M5H 1J8 Note: Response letters will be posted online shortly after the Exposure Draft closes for comment. Confidentiality can be requested when uploading letters via the online form. Why did the CSSB undertake this project? The CSSB’s response letter on the ISSB’s proposed amendments suggested several changes, some of which were reflected in the ISSB’s final amendments to IFRS S2. This includes providing entities with flexibility in choosing a widely accepted industry classification method appropriate for their business, if it is a system other than Global Industry Classification Standards (GICS). This project supports the CSSB’s commitment to: maintaining alignment with the global baseline to the fullest extent possible; promoting high‑quality, decision‑useful climate‑related disclosures in Canada; and ensuring Canadian standards remain practical and fit for purpose. What are the key proposals? The CSSB proposes to adopt the ISSB’s amendments to IFRS S2 into CSDS 2, with Canadian modification as appropriate 1. Alignment with ISSB amendments on greenhouse gas (GHG) emissions disclosures The proposed amendments to CSDS 2 reflect the ISSB’s final amndments as below. The ISSB explains its reasons for making these amendments to IFRS S2 in its Basis for Conclusions . Scope 3 Category 15 GHG emissions (deriv"
+ },
+ "https://connect.frascanada.ca/cssb-amendments-to-ifrs-s2": {
+  "headline": "Respond Now: CSSB Survey on ISSB's Proposed Amendments to the SASB Standards and IFRS S2 Industry-based Guidance",
+  "summary": "The Canadian Sustainability Standards Board is seeking feedback by June 19, 2026 on Phase 1 Part 2 of the ISSB's Exposure Draft proposing targeted amendments to the SASB Standards and IFRS S2 Industry-based Guidance for Electric Utilities & Power Generators and Agricultural Products, Meat, Poultry & Dairy.",
+  "what_happened": "The Canadian Sustainability Standards Board is seeking feedback by June 19, 2026 on Phase 1 Part 2 of the ISSB's Exposure Draft proposing targeted amendments to the SASB Standards and IFRS S2 Industry-based Guidance for Electric Utilities & Power Generators and Agricultural Products, Meat, Poultry & Dairy.",
+  "touches": "none",
+  "effect": "No effect on RioCan found.",
+  "direction": "unclear",
+  "way": "none",
+  "topic": "Consultation",
+  "status": "Announcement",
+  "confirmed": false,
+  "next_step": "No action needed.",
+  "relevance_score": 0,
+  "rubric": "rel3",
+  "substantive": false,
+  "steps": {
+   "extracted": {
+    "event": "The Canadian Sustainability Standards Board is seeking feedback by June 19, 2026 on Phase 1 Part 2 of the ISSB's Exposure Draft proposing targeted amendments to the SASB Standards and IFRS S2 Industry-based Guidance for Electric Utilities & Power Generators and Agricultural Products, Meat, Poultry & Dairy.",
+    "event_type": "consultation",
+    "companies": [
+     "Canadian Sustainability Standards Board",
+     "International Sustainability Standards Board",
+     "Google Analytics"
+    ],
+    "places": [
+     "Canada"
+    ],
+    "numbers": [
+     "June 19, 2026",
+     "November 2025",
+     "Phase 1 Part 2",
+     "Phase 1 Part 1"
+    ],
+    "official_or_final": false
+   },
+   "facts": [
+    "No RioCan property, tenant, competing landlord or RioCan city is named in the record."
+   ],
+   "gate": {
+    "relevant": false,
+    "reason": "The record is a CSSB consultation on ISSB sustainability disclosure standards for electric utilities and agricultural products, with no link to RioCan, its properties, tenants, competitors, or cities.",
+    "not_relevant_reason": "no_link"
+   },
+   "checks": []
+  },
+  "why_it_matters": "Touches: none. No effect on RioCan found. Direction: unclear.",
+  "evidence_pages": [
+   "ESG report p. 11",
+   "ESG report p. 2",
+   "ESG report p. 8"
+  ],
+  "retrieval": "hybrid",
+  "source_text": "Our website uses cookies We use cookies to ensure our site functions properly and to store limited information about your usage. You may give or withdraw consent at any time. To find out more, read our privacy policy and cookie policy . Necessary Only Accept All Manage cookies A cookie is information stored on your computer by a website you visit. Cookies often store your settings for a website, such as your preferred language or location. This allows the site to present you with information customized to fit your needs. As per the GDPR law, companies need to get your explicit approval to collect your data. Some of these cookies are ‘strictly necessary’ to provide the basic functions of the website and can not be turned off, while others if present, have the option of being turned off . Learn more about our Privacy and Cookie policies. These can be managed also from our cookie policy page. Strictly necessary cookies(always on): Necessary for enabling core functionality. The website cannot function properly without these cookies. This cannot be turned off. e.g. Sign in, Language Analytics cookies: Analytical cookies help us to analyse user behaviour, mainly to see if the users are able to find and act on things that they are looking for. They allow us to recognise and count the number of visitors and to see how visitors move around our website when they are using it. Tools used: Google Analytics Analytics cookies: Save & close Cancel Skip To Skip to main content Jump to navigation Skip to tools Skip to additional project info Search IE10 and below are not supported. Google Chrome Mozilla Firefox Contact us for any help on browser support CSSB Survey on the ISSB Exposure Draft: “Proposed amendments to the SASB Standards and IFRS S2 Industry-based Guidance” Share CSSB Survey on the ISSB Exposure Draft: “Proposed amendments to the SASB Standards and IFRS S2 Industry-based Guidance” on Facebook Share CSSB Survey on the ISSB Exposure Draft: “Proposed amendments to the SASB Standards and IFRS S2 Industry-based Guidance” on X (formerly Twitter) Share CSSB Survey on the ISSB Exposure Draft: “Proposed amendments to the SASB Standards and IFRS S2 Industry-based Guidance” on Linkedin Email CSSB Survey on the ISSB Exposure Draft: “Proposed amendments to the SASB Standards and IFRS S2 Industry-based Guidance” link Consultation has concluded Have your say on enhancing the SASB Standards The Canadian Sustainability Standards Board (CSSB) is seeking feedback on Phase 1 Part 2 of the International Sustainability Standards Board’s (ISSB) project to enhance the SASB Standards in the Exposure Draft, “ Proposed amendments to the SASB Standards and IFRS S2 Industry-based Guidance .” The SASB Standards are industry-based educational materials referenced in IFRS S1 and IFRS S2, to support consistent and aligned international applicability. The CSSB issued its response to Phase 1 Part 1 in November 2025 and is now gathering Canadian input on Phase 1 Part 2. As part of Pha"
+ }
+}

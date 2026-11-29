@@ -1,0 +1,24 @@
+{
+  "id": "cssb-ghg-proposal-2026-05-20",
+  "mode": "Prepared example",
+  "guidance": {
+    "title": "CSSB proposed amendments to CSDS 2 greenhouse gas disclosures",
+    "publisher": "Canadian Sustainability Standards Board",
+    "published": "2026-05-20",
+    "stage": "Exposure draft (proposal)",
+    "url": "https://www.frascanada.ca/en/sustainability/projects/amendments-csds2-ghg-emissions/in-brief-amendments-csds2-amendments-ghg-emissions",
+    "change": "The CSSB proposed conditional relief for using global warming potential values other than the latest IPCC 100-year values when a jurisdictional authority or exchange requires different values. The proposal also suggested a January 1, 2028 effective date for the Canadian amendments. These were proposals on the cited page, not a determination of RioCan's obligations."
+  },
+  "comparison": {
+    "finding": "Review needed",
+    "applicability": "Unclear pending final guidance and a check of whether any jurisdictional or exchange requirement applies to RioCan.",
+    "explanation": "RioCan's 2026 ESG Supplement says it used global warming potential values from the IPCC Fourth Assessment Report to calculate CO2e. This is a relevant disclosure to inspect against the proposal, but the document alone does not establish whether the proposed conditional relief applies or whether RioCan has a reporting gap.",
+    "review_action": "Confirm the applicable reporting framework, the source of RioCan's GWP values, and the final wording and date of the CSSB amendment before deciding whether any disclosure update is needed.",
+    "evidence_refs": [
+      {
+        "label": "2026 ESG Supplement · Climate!A32",
+        "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+      }
+    ]
+  }
+}
