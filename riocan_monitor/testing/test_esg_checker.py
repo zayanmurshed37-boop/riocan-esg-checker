@@ -4,6 +4,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -138,6 +139,8 @@ class EsgCheckerTests(unittest.TestCase):
         self.assertEqual("2026 ESG Supplement · Climate!A32", result["comparison"]["evidence_refs"][0]["label"])
         self.assertIn("Official disclosure guidance text", result["guidance"]["source_excerpt"])
         self.assertEqual(64, len(result["guidance"]["source_sha256"]))
+        self.assertEqual(2, len(result["disclosure_sources"]))
+        self.assertTrue(all(len(source["sha256"]) == 64 for source in result["disclosure_sources"]))
         self.assertEqual(result, cached)
 
     def test_prepared_gresb_example_is_source_linked_and_offline(self):
@@ -164,6 +167,49 @@ class EsgCheckerTests(unittest.TestCase):
                                                max_chars=450, focus="2025 GRESB Recognition")
         self.assertIn("2025 GRESB Recognition", focused)
         self.assertIn("[PDF page 3]", focused)
+
+    def test_focused_pdf_excludes_the_next_unrelated_update(self):
+        pages = [SimpleNamespace(extract_text=lambda: "Building Certifications Summary: "
+                 "The 2028 timeline changes. Reporting Impact: None in 2026. "
+                 "Future Development: No other change. Reclassification of GHG Scope Summary: "
+                 "Scope 3 emissions move to Scopes 1–2.")]
+        with patch.object(fetcher, "_download", return_value=b"pdf"), \
+             patch("pypdf.PdfReader", return_value=SimpleNamespace(pages=pages)):
+            text = fetcher.get_article_text("https://www.gresb.com/updates.pdf",
+                                            focus="Building Certifications")
+        self.assertIn("2028 timeline", text)
+        self.assertNotIn("Reclassification of GHG Scope", text)
+
+    def test_legal_duty_wording_is_not_passed_through(self):
+        text = guidance_checker._safe_applicability(
+            "The GRESB update is not binding on RioCan unless it participates.")
+        self.assertNotIn("binding on RioCan", text)
+        self.assertIn("does not establish a legal duty", text)
+
+    def test_social_only_update_skips_environmental_comparison(self):
+        item = {"url": "https://www.gresb.com/updates", "title": "Human capital option",
+                "date": "2026-01-01", "outlet": "GRESB"}
+        extraction = {"stage": "Final", "change": "New human capital gender option for staff",
+                      "effective_date": "2026", "applicability": "GRESB participants"}
+        with tempfile.TemporaryDirectory() as directory, \
+             patch.object(guidance_checker, "CHECKS_PATH", str(Path(directory) / "checks.json")), \
+             patch.object(guidance_checker, "HAS_API_KEY", True), \
+             patch("fetcher.get_article_text", return_value="Official GRESB update " * 20), \
+             patch.object(guidance_checker, "_ask_ai", return_value=extraction) as ask:
+            result = guidance_checker.compare_monitored_update(item)
+        self.assertEqual("Outside current screen", result["comparison"]["finding"])
+        self.assertEqual([], result["comparison"]["evidence_refs"])
+        ask.assert_called_once()
+
+    def test_focused_pdf_isolates_a_single_amendment_bullet(self):
+        pages = [SimpleNamespace(extract_text=lambda: "What changed? • Clarify Scope 3 Category 15 "
+                 "measurement for financed emissions • Introduce unrelated GWP relief")]
+        with patch.object(fetcher, "_download", return_value=b"pdf"), \
+             patch("pypdf.PdfReader", return_value=SimpleNamespace(pages=pages)):
+            text = fetcher.get_article_text("https://www.ifrs.org/amendments.pdf",
+                                            focus="Scope 3 Category 15")
+        self.assertIn("Clarify Scope 3", text)
+        self.assertNotIn("GWP relief", text)
 
     def test_public_evidence_search_uses_no_model_and_returns_real_sources(self):
         with patch("embeddings.embed") as embed:

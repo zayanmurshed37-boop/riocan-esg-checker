@@ -1,0 +1,180 @@
+{
+  "checked_at": "2026-11-29T14:51-05:00",
+  "cases": [
+    {
+      "id": "G01",
+      "source_ok": true,
+      "source_sha256": "eaa0eb9d71fb36d628b5628fa2285b4c4dff7fddcef8909ef706df22d1565b6a",
+      "source_location": "[PDF page 4] Embodied Carbon Summary: Scoring of content introduced in 2025 across Perform",
+      "error": ""
+    },
+    {
+      "id": "G02",
+      "source_ok": true,
+      "source_sha256": "55b1c750417c52428c5b6a1af04ced6faf80716b34f9bb190a90c0b0d19356a3",
+      "source_location": "[PDF page 6] Net-Zero Targets Summary: Targeted updates to strengthen credibility of net-z",
+      "error": ""
+    },
+    {
+      "id": "G03",
+      "source_ok": true,
+      "source_sha256": "42c291544cff3bee264de971498778326fabdf759095e72d09a12d4c30f5eb84",
+      "source_location": "[PDF page 7] Indicator Retirement and Weighting Adjustments Summary: Retirement of outdate",
+      "error": ""
+    },
+    {
+      "id": "G04",
+      "source_ok": true,
+      "source_sha256": "6816520aeb36449772415dc01dae5b3922e82f04c44ee1135d2ba00affb0a642",
+      "source_location": "[PDF page 7] Building Certifications Summary: Revised timeline for implementing ongoing de",
+      "error": ""
+    },
+    {
+      "id": "G05",
+      "source_ok": true,
+      "source_sha256": "040744a00878d082f1f234ac4b8aa17261586416022944682abae241e1d6abd7",
+      "source_location": "[PDF page 9] Reclassification of GHG Scope Summary: Reclassification of GHG emissions from",
+      "error": ""
+    },
+    {
+      "id": "G06",
+      "source_ok": true,
+      "source_sha256": "719f4ccb76360b736cc3ae682db6bc525a53cfae0f1b37855bed5518246a062e",
+      "source_location": "[PDF page 10] Ownership Period in Aggregation Summary: Adjustment of the aggregation model",
+      "error": ""
+    },
+    {
+      "id": "G07",
+      "source_ok": true,
+      "source_sha256": "8410d2fa62edcdd6526c85eabbc8f85920bf4463055fa452d40030a3d42c38a3",
+      "source_location": "[PDF page 11] Estimation Guidelines Summary: Clarification of estimation guidelines to ens",
+      "error": ""
+    },
+    {
+      "id": "G08",
+      "source_ok": true,
+      "source_sha256": "273b591b4ebf1c0e75e6d4a21575a21b74c683e9768ce19b828cffd7d923e285",
+      "source_location": "[PDF page 12] Renewable Energy Procurement Types Summary: Introduction of two new renewabl",
+      "error": ""
+    },
+    {
+      "id": "G09",
+      "source_ok": true,
+      "source_sha256": "a3c68ca75e2fe313cb6259f15c6b355444c7664072312fd241b2a0643b553d1c",
+      "source_location": "[PDF page 12] Gender Field (SE5) Summary: Introduction of an “Other” gender option, allowi",
+      "error": ""
+    },
+    {
+      "id": "G10",
+      "source_ok": true,
+      "source_sha256": "7189e2e95afaa06fa84c37aab09434540b8aaf8f7c8c6410360d0ba8d85b62ef",
+      "source_location": "[PDF page 18] Local Infrastructure Summary: Improved indicator design to enable more flexi",
+      "error": ""
+    },
+    {
+      "id": "G11",
+      "source_ok": true,
+      "source_sha256": "779de0f738694471bb7cb2e1e9a81fe5fc8acc0abc86cf96dc96d34d006f542b",
+      "source_location": "[PDF page 18] Lease Contracts Summary: Clarified indicator statement. Background and Purpo",
+      "error": ""
+    },
+    {
+      "id": "I01",
+      "source_ok": true,
+      "source_sha256": "480be1beca46546291b1a63835e510de9a50072351225d6ec39bfc74f66eff57",
+      "source_location": "[PDF document context] Targeted amendments to IFRS S2—At a glance From 1 January 2027, wit",
+      "error": ""
+    },
+    {
+      "id": "I02",
+      "source_ok": true,
+      "source_sha256": "3fab5a2a462cced4961aa460af3baf196429b8125cb7d01cbbc6210d67ce0b8a",
+      "source_location": "[PDF document context] Targeted amendments to IFRS S2—At a glance From 1 January 2027, wit",
+      "error": ""
+    },
+    {
+      "id": "I03",
+      "source_ok": true,
+      "source_sha256": "0c46b3892fe78af703ff6ef8d1a0e709a9dc98cb999de3ed8b1dbefbe1fa3249",
+      "source_location": "[PDF document context] Targeted amendments to IFRS S2—At a glance From 1 January 2027, wit",
+      "error": ""
+    },
+    {
+      "id": "I04",
+      "source_ok": true,
+      "source_sha256": "d8430b2e922314249f865f60cf862c8527914513677ed5eb0448d76b25a42993",
+      "source_location": "[PDF document context] Targeted amendments to IFRS S2—At a glance From 1 January 2027, wit",
+      "error": ""
+    },
+    {
+      "id": "C01",
+      "source_ok": true,
+      "source_sha256": "0bcb5518ff28a52478ab2187ba7fa1332e479b35f9d76bc815d71fea4fadd9ed",
+      "source_location": "Home Overview Project Listing Proposed Amendments to CSDS 2: Amendments to Greenhouse Gas ",
+      "error": ""
+    },
+    {
+      "id": "C02",
+      "source_ok": true,
+      "source_sha256": "62f638e287f90f7ce8040e8aec7ddb234c868613e974e6dd2bf393ac7393f4cb",
+      "source_location": "Home Overview Project Listing Nature-related Disclosures CSSB In Brief – A plain and simpl",
+      "error": ""
+    },
+    {
+      "id": "R01",
+      "source_ok": true,
+      "source_sha256": "e743958f9679d6aa993288008792dd3a3978d3152bc0b820d3294d5c3ace8e84",
+      "source_location": "The consultation ran from February to April 2026 and received more than 260 survey respons",
+      "error": ""
+    },
+    {
+      "id": "R02",
+      "source_ok": true,
+      "source_sha256": "705b6c995b1639a1a4f230ac465fdd2a9d4412b8088aaffdc87a266e34a9c70f",
+      "source_location": "Phrase search Word search Follow - November 2026 ISSB Update and podcast now available × Y",
+      "error": ""
+    },
+    {
+      "id": "R03",
+      "source_ok": true,
+      "source_sha256": "6fea7d3c4385b0d933aa0d0c46256308e6425f5c9d18085bdfb37e403d9346ee",
+      "source_location": "Our industry is engaged in an important dialogue to improve the efficiency and resilience ",
+      "error": ""
+    },
+    {
+      "id": "H01",
+      "source_ok": true,
+      "source_sha256": "a717d997fd51982e53f8ce66e3d07f98fe23beb6a2f222cce14cad2d0f19808b",
+      "source_location": "[PDF page 13] Update to Climate Scenarios (RM5) Summary: Update of climate scenarios to re",
+      "error": ""
+    },
+    {
+      "id": "H02",
+      "source_ok": true,
+      "source_sha256": "e4de48f6543540d47b840c5e59302e68043576806e42bb07cebc90cbe83728f6",
+      "source_location": "Phrase search Word search Follow - ISSB proposes updates to its digital sustainability tax",
+      "error": ""
+    },
+    {
+      "id": "H03",
+      "source_ok": true,
+      "source_sha256": "541e5218a48651817d1ceb31d0bf6639d24f560e59b52f11f9b2efbe451410b5",
+      "source_location": "The 2026 Standard Methodology Insights r eport gives each GRESB P articipant a tailored vi",
+      "error": ""
+    },
+    {
+      "id": "H04",
+      "source_ok": true,
+      "source_sha256": "26e5a3cc53a79f542e4662168a5f96aa613053cf7306053a1ee21bb9b31d8e93",
+      "source_location": "Home Overview Resources CSSB Survey: Assessing the Path Forward for Public Sector Sustaina",
+      "error": ""
+    },
+    {
+      "id": "H05",
+      "source_ok": true,
+      "source_sha256": "af7b169ab1c061f3a66edff2362874a3c2f742d6111c3916378a30f6b048a14d",
+      "source_location": "Skip to content Search OSC announces new members of Advisory Council to CEO OSC November 2",
+      "error": ""
+    }
+  ]
+}

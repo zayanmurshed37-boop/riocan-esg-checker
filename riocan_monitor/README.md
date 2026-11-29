@@ -2,6 +2,8 @@
 
 Checks public sources every day, finds what is new, explains why it matters to RioCan, and shows it on a dashboard organised by **checker** (type of news) and **region**.
 
+For the ESG tool's day-to-day workflow, read the [ESG operator guide](OPERATE_ESG_CHECKER.md). For tested behavior and limits, read the [ESG acceptance report](testing/ESG_ACCEPTANCE_REPORT.md).
+
 **Team:** _names and student numbers to be added_
 
 ## Quick start (5 minutes)
@@ -10,6 +12,8 @@ Checks public sources every day, finds what is new, explains why it matters to R
 3. **Windows:** double-click **`run.bat`**. **Mac:** open Terminal in this folder and run `sh run_mac.sh`. The first start installs the packages (1–2 minutes), then the dashboard opens at http://localhost:8501.
 4. Without an API key, use **Sample** mode. In the ESG tab, replay the dated November 29 live screen or paste new guidance wording into **Search RioCan's public disclosures** to find source passages without an AI call.
 5. Only if you need a fresh Live run, copy `.env.example` to `.env` and add your OpenRouter key after `OPENROUTER_API_KEY=`. Never share or submit `.env`. Live checks use credits and need network access.
+
+In Live mode, **Enter an official guidance URL** lets you check one new CSSB, IFRS/ISSB, OSC or GRESB page or PDF directly. A section heading focuses a multi-update PDF. This avoids running the broader news monitor for a single ESG question.
 
 The ZIP contains RioCan's public source files, the embedding index and a dated saved live ESG screen in `sample_data/`. It does not contain the local `.env` key, local reviewer state or the working copy's `data/last_gap_check.json`.
 

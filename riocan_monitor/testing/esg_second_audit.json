@@ -1,0 +1,375 @@
+{
+  "model": "openai/gpt-4.1-mini",
+  "batches": [
+    {
+      "ids": "C01,C02,G01,G02,G03",
+      "input_sha256": "e34c8ca55586dccb42dd403c323e02e7ba8fa3715429cbbfc416206ffcf28e78",
+      "cases": [
+        {
+          "id": "C01",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "RioCan shows awareness of CSDS but no evidence of adopting the proposed amendments or applicability of conditional reliefs."
+        },
+        {
+          "id": "C02",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "RioCan reports under other frameworks and is reviewing CSDS adoption; no evidence of adopting the proposed ISSB nature-related disclosures."
+        },
+        {
+          "id": "G01",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "unsupported",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "RioCan's disclosures do not address the Development Component or asset-level upfront carbon reporting required by the 2027 GRESB Standard."
+        },
+        {
+          "id": "G02",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": false,
+          "issue": "RioCan participates in GRESB and discloses net-zero targets but does not confirm adoption of the new asset-level flagging or single-target requirement."
+        },
+        {
+          "id": "G03",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "RioCan's GRESB participation is established but no evidence on indicator-level reporting or impact of retirements and reweighting."
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 5364,
+        "completion_tokens": 426,
+        "total_tokens": 5790,
+        "cost": 0.0028272,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0028272,
+          "upstream_inference_prompt_cost": 0.0021456,
+          "upstream_inference_completions_cost": 0.0006816
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    {
+      "ids": "G04,G05,G06,G07,G08",
+      "input_sha256": "ad22482fb637dc576ad7a81e87504d194456e8c892103fc0bcc7958b41992ffb",
+      "cases": [
+        {
+          "id": "G04",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "The source confirms the timeline revision to 2028 with no impact in 2026-27, but RioCan excerpts do not address adoption or impact."
+        },
+        {
+          "id": "G05",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "The source confirms reclassification of landlord-controlled tenant emissions; RioCan uses operational control but does not confirm adoption of the 2026 change."
+        },
+        {
+          "id": "G06",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "The source confirms aggregation model update with no 2026 reporting impact; RioCan participates but does not confirm adoption or affected assets."
+        },
+        {
+          "id": "G07",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "The source clarifies estimation guidelines; RioCan describes estimation practices referencing GRESB but does not confirm adoption of the 2026 clarification."
+        },
+        {
+          "id": "G08",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "The source adds renewable procurement types; RioCan participates in GRESB but does not describe adoption or use of new procurement categories."
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 4964,
+        "completion_tokens": 434,
+        "total_tokens": 5398,
+        "cost": 0.00268,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00268,
+          "upstream_inference_prompt_cost": 0.0019856,
+          "upstream_inference_completions_cost": 0.0006944
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    {
+      "ids": "I03,I04,R01,R02,R03",
+      "input_sha256": "3bd696afb1ed537e9bedf0d90676e6d4e193ea4c2dc77dec980e04b87d76268b",
+      "cases": [
+        {
+          "id": "I03",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "Applicability to RioCan is unestablished as it does not report under IFRS S2 or have partial entity GHG measurement differences."
+        },
+        {
+          "id": "I04",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "Applicability to RioCan is unproven since IFRS S2 adoption or jurisdictional mandate is not established."
+        },
+        {
+          "id": "R01",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "Proposed GRESB changes are not yet adopted or required for RioCan, so no immediate action is warranted."
+        },
+        {
+          "id": "R02",
+          "stage_supported": true,
+          "change_supported": false,
+          "citation_support": "none",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "No concrete change in disclosure guidance was established by the ISSB update."
+        },
+        {
+          "id": "R03",
+          "stage_supported": true,
+          "change_supported": false,
+          "citation_support": "none",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "The article provides advice but does not announce any new or amended disclosure requirements."
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3464,
+        "completion_tokens": 398,
+        "total_tokens": 3862,
+        "cost": 0.0020224,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0020224,
+          "upstream_inference_prompt_cost": 0.0013856,
+          "upstream_inference_completions_cost": 0.0006368
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    {
+      "ids": "G09,G10,G11,H01,H02",
+      "input_sha256": "bdc5d419a1e99d53e898f39111cad07fb097fe3d1fee1096b7a364a3f1781e36",
+      "cases": [
+        {
+          "id": "G09",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "none",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "The update concerns social reporting outside the environmental scope; no environmental disclosure comparison was made."
+        },
+        {
+          "id": "G10",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "The change is a reporting design update with no scoring impact; RioCan's residential asset monitoring or use of RES2 is unestablished."
+        },
+        {
+          "id": "G11",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "The clarification has no reporting or scoring impact; RioCan's adoption of the revised RES6 wording is unproven."
+        },
+        {
+          "id": "H01",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "The scenario list update is voluntary and relevant only if RioCan uses these scenarios; use of the discontinued CRREM 2°C scenario is unconfirmed."
+        },
+        {
+          "id": "H02",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "No evidence RioCan reports under ISSB Standards or uses the IFRS Sustainability Disclosure Taxonomy; applicability is unestablished."
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 4343,
+        "completion_tokens": 419,
+        "total_tokens": 4762,
+        "cost": 0.0018316,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 1920,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0018316,
+          "upstream_inference_prompt_cost": 0.0011612,
+          "upstream_inference_completions_cost": 0.0006704
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    },
+    {
+      "ids": "H03,H04,H05,I01,I02",
+      "input_sha256": "4f81fbcc7cf499f914987b0238ef521e33aaa7680f9f3f779429587f83ed86e5",
+      "cases": [
+        {
+          "id": "H03",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "RioCan's participation and GHG reporting are confirmed, but no evidence shows reporting the Base Building + Tenant Spaces split or current classification of Tenant Spaces–Landlord Controlled emissions."
+        },
+        {
+          "id": "H04",
+          "stage_supported": false,
+          "change_supported": false,
+          "citation_support": "none",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "No concrete disclosure change established; announcement concerns public sector only and is unrelated to RioCan."
+        },
+        {
+          "id": "H05",
+          "stage_supported": false,
+          "change_supported": false,
+          "citation_support": "none",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "Routine announcement with no GHG measurement or disclosure change relevant to RioCan."
+        },
+        {
+          "id": "I01",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "RioCan is considering CSDS adoption but has not adopted IFRS S2 or confirmed Scope 3 Category 15 financed emissions reporting."
+        },
+        {
+          "id": "I02",
+          "stage_supported": true,
+          "change_supported": true,
+          "citation_support": "partial",
+          "duty_or_scope_issue": false,
+          "finding_defensible": true,
+          "issue": "No evidence RioCan applies IFRS S2 or reports financed emissions; disclosure focuses on operational emissions."
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 3739,
+        "completion_tokens": 410,
+        "total_tokens": 4149,
+        "cost": 0.0021516,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0021516,
+          "upstream_inference_prompt_cost": 0.0014956,
+          "upstream_inference_completions_cost": 0.000656
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      }
+    }
+  ]
+}

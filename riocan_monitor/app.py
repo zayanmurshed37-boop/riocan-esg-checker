@@ -1,5 +1,6 @@
 """Dashboard.  Start with:  streamlit run app.py   (or double-click run.bat)"""
 from collections import Counter
+from datetime import datetime
 
 import streamlit as st
 
@@ -80,6 +81,14 @@ def iso_date(d):
         return datetime.strptime(d, "%B %d, %Y").strftime("%Y-%m-%d")
     except (TypeError, ValueError):
         return (d or "")[:10]
+
+
+def _valid_iso_date(value):
+    try:
+        datetime.strptime(value, "%Y-%m-%d")
+        return True
+    except ValueError:
+        return False
 
 
 def rank_key(i):
@@ -301,14 +310,41 @@ with tab_gap:
         "Prepared GRESB 2026 scope update": ("gresb", "gresb-ghg-scope-2026-prepared"),
         "Prepared CSSB proposal example": ("cssb", "cssb-ghg-proposal-2026-05-20"),
     }
+    custom_choice = "Enter an official guidance URL"
     choices = list(prepared_choices) + [
         f"{item['date']} · {item['title']}" for item in guidance_items
-    ]
+    ] + [custom_choice]
     selected_guidance = st.selectbox("Guidance update", choices)
     prepared = prepared_choices.get(selected_guidance)
     chosen_item = (guidance_items[choices.index(selected_guidance) - len(prepared_choices)]
-                   if prepared is None else None)
-    if st.button("Compare selected guidance", type="primary"):
+                   if prepared is None and selected_guidance != custom_choice else None)
+    custom_url = ""
+    if selected_guidance == custom_choice:
+        st.caption("Use a public CSSB, IFRS/ISSB, OSC or GRESB page or PDF. One fresh comparison may use "
+                   "two OpenRouter chat calls and one embedding call; unchanged sources are cached.")
+        with st.form("custom_guidance_form"):
+            custom_url = st.text_input("Official guidance URL", placeholder="https://...", max_chars=2000).strip()
+            custom_title = st.text_input("Guidance title", max_chars=300).strip()
+            custom_date = st.text_input("Publication date (YYYY-MM-DD, if known)", max_chars=10).strip()
+            custom_focus = st.text_input("PDF section to focus on (optional)", max_chars=200).strip()
+            submitted = st.form_submit_button("Compare official guidance", type="primary")
+        if submitted:
+            if offline:
+                st.error("Select Live mode to fetch an official source. Prepared examples work offline.")
+            elif not custom_url or len(custom_title) < 5:
+                st.error("Enter the official URL and a descriptive title before comparing.")
+            elif custom_date and (len(custom_date) != 10 or
+                                  not _valid_iso_date(custom_date)):
+                st.error("Use YYYY-MM-DD for the publication date, or leave it blank.")
+            else:
+                try:
+                    st.session_state["guidance_comparison"] = compare_monitored_update({
+                        "url": custom_url, "title": custom_title, "date": custom_date or "unknown",
+                        "outlet": "Official guidance", "focus": custom_focus,
+                    })
+                except Exception as e:
+                    st.error(f"Comparison could not complete: {e}")
+    elif st.button("Compare selected guidance", type="primary"):
         try:
             if chosen_item and offline:
                 raise RuntimeError("Select Live mode to fetch a monitored source; prepared examples work offline.")
@@ -320,7 +356,9 @@ with tab_gap:
     comparison_result = st.session_state.get("guidance_comparison")
     if comparison_result and ((prepared and comparison_result["id"] == prepared[1]) or
                               (chosen_item and comparison_result["mode"] == "Live" and
-                               comparison_result["guidance"]["url"] == chosen_item["url"].split("#revised-")[0])):
+                               comparison_result["guidance"]["url"] == chosen_item["url"].split("#revised-")[0]) or
+                              (selected_guidance == custom_choice and comparison_result["mode"] == "Live" and
+                               comparison_result["guidance"]["url"] == custom_url.split("#revised-")[0])):
         guidance = comparison_result["guidance"]
         comparison = comparison_result["comparison"]
         st.info(f"{comparison_result['mode']} · {guidance['stage']} · Published {guidance['published']}")
@@ -335,8 +373,12 @@ with tab_gap:
         if guidance.get("source_excerpt"):
             with st.expander("Guidance text captured for this comparison"):
                 st.caption(f"Retrieved {guidance.get('retrieved_at', 'earlier')} · "
-                           f"SHA-256 {guidance.get('source_sha256', '')[:12]}")
+                           f"Extracted-text SHA-256 {guidance.get('source_sha256', '')[:12]}")
                 st.write(guidance["source_excerpt"])
+        if comparison_result.get("disclosure_sources"):
+            with st.expander("RioCan public documents used for this comparison"):
+                for source in comparison_result["disclosure_sources"]:
+                    st.markdown(f"- [{source['name']}]({source['url']}) · file SHA-256 `{source['sha256'][:12]}`")
         st.markdown(f"**Screening suggestion: {comparison['finding']}**")
         st.markdown(f"**Applicability to RioCan:** {comparison['applicability']}")
         st.markdown(f"**Closest disclosure:** {comparison['explanation']}")

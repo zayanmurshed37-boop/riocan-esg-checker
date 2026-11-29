@@ -23,4 +23,4 @@ On Windows, use `run.bat` as described in the prototype README. Without an OpenR
 - `MGOC50 RioCan Minimum Expectations-1.pdf`: required MVP features, including portable demo, source updates, RAG, OpenRouter, dashboard and 100+ labelled records.
 - `MGOC50 RioCan Technical Implementation-1.pdf`: implementation guidance for collection, change detection, relevance and testing. It describes approaches to consider, not a requirement to use its example code verbatim.
 
-The prototype was extracted from `riocan_monitor.zip`. Its sample mode was tested on November 28, 2026; the dashboard loaded, a check completed, and a repeat check added no duplicate items. Live fetching and OpenRouter calls were not exercised in that test.
+The prototype was extracted from `riocan_monitor.zip`. On November 29, 2026, the ESG checker passed 18 focused tests, opened from a clean ZIP without a key or local database, and completed a 25-case official-source screening check. Live fetching and OpenRouter were exercised; see the [acceptance report](riocan_monitor/testing/ESG_ACCEPTANCE_REPORT.md) for results and limits.

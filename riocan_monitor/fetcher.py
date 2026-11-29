@@ -196,18 +196,46 @@ def get_article_text(url, max_chars=6000, focus=""):
             for page_number, page in enumerate(reader.pages, start=1):
                 excerpt = " ".join((page.extract_text() or "").split())
                 if excerpt:
-                    pieces.append(f"[PDF page {page_number}] {excerpt}")
+                    pieces.append((page_number, excerpt))
                     length += len(excerpt)
                 if not focus and length >= max_chars:
                     break
-            text = " ".join(pieces)
             if focus:
-                index = text.casefold().find(focus.casefold())
-                if index < 0:
+                candidates = []
+                for position, (page_number, excerpt) in enumerate(pieces):
+                    index = excerpt.casefold().find(focus.casefold())
+                    if index >= 0:
+                        nearby = excerpt[index:index + 350].casefold()
+                        score = (2 if "summary:" in nearby else 0) + (1 if page_number > 1 else 0)
+                        candidates.append((score, position, index))
+                if not candidates:
                     raise ValueError(f"PDF focus section was not found: {focus}")
-                page_start = text.rfind("[PDF page ", 0, index)
-                start = max(0, page_start)
-                return text[start:start + max_chars]
+                _, position, index = max(candidates)
+                page_number, excerpt = pieces[position]
+                prior_bullet = excerpt.rfind("•", max(0, index - 120), index)
+                start = prior_bullet + 1 if prior_bullet >= 0 else index
+                selected = f"[PDF page {page_number}] {excerpt[start:]}"
+                for next_number, next_excerpt in pieces[position + 1:]:
+                    if len(selected) >= min(max_chars, 8000):
+                        break
+                    selected += f" [PDF page {next_number}] {next_excerpt}"
+                first_summary = selected.find(" Summary:")
+                if first_summary >= 0:
+                    next_summary = selected.find(" Summary:", first_summary + len(" Summary:"))
+                    if next_summary >= 0:
+                        current_section = selected[:next_summary]
+                        last_sentence = current_section.rfind(".")
+                        selected = (current_section[:last_sentence + 1]
+                                    if 0 <= next_summary - last_sentence <= 150 else current_section)
+                else:
+                    next_bullet = selected.find(" • ")
+                    if next_bullet >= 0:
+                        selected = selected[:next_bullet]
+                    if prior_bullet >= 0:
+                        context = pieces[0][1].split(" • ", 1)[0][:600]
+                        selected = f"[PDF document context] {context} [Selected section] {selected}"
+                return selected[:min(max_chars, 8000)]
+            text = " ".join(f"[PDF page {number}] {excerpt}" for number, excerpt in pieces)
             return text[:max_chars]
         main = _clean_soup(_download(url))
         return " ".join(main.get_text(" ", strip=True).split())[:max_chars]

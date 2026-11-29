@@ -1,15 +1,28 @@
 @echo off
+setlocal
 cd /d "%~dp0"
-python --version >nul 2>&1
+python -c "import sys; sys.exit(sys.version_info < (3, 11))" >nul 2>&1
 if errorlevel 1 (
-    echo Python was not found. Install it from https://www.python.org/downloads/
-    echo IMPORTANT: tick "Add Python to PATH" during installation.
+    echo Python 3.11 or newer is required. Install it from https://www.python.org/downloads/ and tick Add Python to PATH.
     pause
-    exit /b
+    exit /b 1
 )
-echo Installing required packages (first time only takes 1-2 minutes)...
-python -m pip install -q -r requirements.txt
+if not exist ".venv\Scripts\python.exe" (
+    python -m venv .venv
+    if errorlevel 1 (
+        echo Could not create the local Python environment.
+        pause
+        exit /b 1
+    )
+)
+echo Installing required packages...
+".venv\Scripts\python.exe" -m pip install -q -r requirements.txt
+if errorlevel 1 (
+    echo Package installation failed. Check the internet connection and try again.
+    pause
+    exit /b 1
+)
 echo Starting the dashboard...
 start "" /b cmd /c "timeout /t 6 >nul & start http://localhost:8501"
-python -m streamlit run app.py --server.headless true --server.address 127.0.0.1
+".venv\Scripts\python.exe" -m streamlit run app.py --server.headless true --server.address 127.0.0.1
 pause

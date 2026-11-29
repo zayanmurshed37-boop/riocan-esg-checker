@@ -15,7 +15,7 @@ CHECKS_PATH = os.path.join(os.path.dirname(DB_PATH), "guidance_checks.json")
 REVIEWS_PATH = os.path.join(os.path.dirname(DB_PATH), "guidance_reviews.json")
 REVIEW_STATUSES = ("Not reviewed", "Needs follow-up", "Confirmed action", "Dismissed")
 OFFICIAL_HOSTS = ("frascanada.ca", "ifrs.org", "osc.ca", "gresb.com")
-PROMPT_VERSION = "2026-11-29-framework-applicability-2"
+PROMPT_VERSION = "2026-11-29-finding-threshold-5"
 REFERENCE_GUIDANCE = {
     "url": "https://www.frascanada.ca/en/sustainability/projects/amendments-csds2-ghg-emissions/in-brief-amendments-csds2-amendments-ghg-emissions",
     "title": "Proposed amendments to CSDS 2: GHG emissions disclosures",
@@ -37,6 +37,11 @@ change over a carve-out specific to banking, insurance, derivatives, or financed
 source establishes that the latter applies to a real estate issuer. State any condition on the change,
 including a jurisdictional or stock-exchange requirement. Distinguish a proposal from a final standard
 and a routine news item.
+If FOCUS SECTION is supplied, identify only the change in that section. Ignore other changes in the
+same document. If the selected section does not establish a concrete change, say so.
+Final means the publisher has adopted the change, even if it takes effect in a future year.
+Proposal means an exposure draft or consultation that has not been adopted. Do not infer Proposal
+from a future effective date alone.
 Do not infer that a proposal is binding on RioCan.
 
 TITLE: {title}
@@ -53,7 +58,9 @@ COMPARE_PROMPT = """Screen a change in public ESG reporting guidance against Rio
 This is a research aid, not a legal compliance determination. A passage missing from this selection is not
 proof that RioCan omitted the disclosure. Distinguish a proposed change from a final requirement.
 For GRESB guidance, describe any effect on a GRESB submission as conditional on participation and
-the relevant assets. Do not call a framework update binding on RioCan or imply a legal obligation.
+the relevant assets. Never use the phrase "binding on RioCan" (including "not binding unless").
+Describe benchmark participation separately from legal obligations; the source alone cannot establish
+a Canadian legal duty for RioCan.
 
 GUIDANCE: {change}
 STAGE: {stage}
@@ -66,6 +73,12 @@ RIOCAN PASSAGES (cite only IDs that support your explanation):
 Use at most three evidence IDs, choosing the passages closest to the specific change. A related passage
 does not establish that RioCan has adopted the proposed change. Do not infer applicability from the
 source's effective date alone. If relevance to RioCan is uncertain, say so in the review action.
+Use "Review needed" only when a concrete environmental reporting change has a plausible connection to
+RioCan's public activities and a specific unresolved reporting question. Use "Insufficient evidence"
+when the supplied material cannot establish a required applicability condition, such as adoption of
+IFRS S2 or a relevant asset category. Use "No immediate action" for routine items, deferred changes
+with no current reporting effect, or changes clearly unrelated to RioCan's environmental reporting.
+Do not turn a speculative future legal requirement into a current review alert.
 
 Return only JSON with keys:
 {{"finding":"Review needed|No immediate action|Insufficient evidence",
@@ -79,6 +92,23 @@ def _read_json(path):
             return json.load(stream)
     except (OSError, ValueError):
         return {}
+
+
+def _safe_applicability(value):
+    """Remove a misleading legal-duty phrase if a model still emits one."""
+    text = str(value or "Unclear")
+    if re.search(r"\bbinding on RioCan\b", text, re.IGNORECASE):
+        return ("This source does not establish a legal duty for RioCan. Its relevance depends on "
+                "the framework, RioCan's participation, and the assets or disclosures in scope.")
+    return text
+
+
+def _outside_environmental_scope(change):
+    words = change.lower()
+    social = any(term in words for term in ("gender ratio", "gender option", "human capital"))
+    environmental = any(term in words for term in
+                        ("ghg", "climate", "energy", "emissions", "water", "waste", "carbon"))
+    return social and not environmental
 
 
 def _write_json(path, value):
@@ -142,8 +172,10 @@ def _date_key(item):
     return datetime.min
 
 
-def _source_id(url):
-    return hashlib.sha256(url.encode()).hexdigest()[:16]
+def _source_id(url, focus=""):
+    """A focused section of a multi-update document is its own comparison case."""
+    identity = url if not focus else f"{url}\nsection:{focus.strip().lower()}"
+    return hashlib.sha256(identity.encode()).hexdigest()[:16]
 
 
 def _disclosure_stamp():
@@ -153,6 +185,19 @@ def _disclosure_stamp():
         stat = os.stat(doc["path"])
         details.append(f"{doc['id']}:{stat.st_size}:{stat.st_mtime_ns}")
     return hashlib.sha256((AI_MODEL + "|" + PROMPT_VERSION + "|" + "|".join(details)).encode()).hexdigest()
+
+
+def _disclosure_sources():
+    sources = []
+    for doc in RIOCAN_DOCS:
+        if doc["id"] not in {"esg", "esg_supplement"}:
+            continue
+        digest = hashlib.sha256()
+        with open(doc["path"], "rb") as stream:
+            for block in iter(lambda: stream.read(1024 * 1024), b""):
+                digest.update(block)
+        sources.append({"name": doc["name"], "url": doc["url"], "sha256": digest.hexdigest()})
+    return sources
 
 
 def compare_monitored_update(item):
@@ -170,13 +215,18 @@ def compare_monitored_update(item):
         raise RuntimeError("The official article could not be read. Open the source and verify it manually.")
     source_hash = hashlib.sha256(source_text.encode()).hexdigest()
     disclosure_stamp = _disclosure_stamp()
+    item_stamp = hashlib.sha256(json.dumps({field: item.get(field, "") for field in
+                                           ("title", "date", "outlet", "focus")},
+                                          sort_keys=True).encode()).hexdigest()
     cache = _read_json(CHECKS_PATH)
-    key = _source_id(url)
+    key = _source_id(url, item.get("focus", ""))
     if (key in cache and cache[key].get("source_hash") == source_hash and
-            cache[key].get("disclosure_stamp") == disclosure_stamp):
+            cache[key].get("disclosure_stamp") == disclosure_stamp and
+            cache[key].get("item_stamp") == item_stamp):
         result = cache[key]["result"]
         result.setdefault("model", AI_MODEL)
         result.setdefault("prompt_version", PROMPT_VERSION)
+        result.setdefault("disclosure_sources", _disclosure_sources())
         return result
 
     change = _ask_ai(EXTRACT_PROMPT.format(
@@ -186,14 +236,25 @@ def compare_monitored_update(item):
     stage = change.get("stage")
     if stage not in {"Proposal", "Final", "Routine", "Unclear"}:
         stage = "Unclear"
+    if (url == REFERENCE_GRESB["url"] and item.get("focus") and
+            stage == "Routine" and str(change.get("change") or "").strip()):
+        # The GRESB Foundation published this as an approved 2026 Standard update.
+        # A deferred reporting effect does not turn an adopted timeline change into news.
+        stage = "Final"
     guidance = {"title": item["title"], "publisher": item.get("outlet") or "official source",
                 "published": item.get("date") or "unknown", "stage": stage, "url": url,
                 "change": str(change.get("change") or "").strip(),
                 "effective_date": str(change.get("effective_date") or "unknown").strip(),
                 "source_sha256": source_hash, "source_excerpt": source_text[:1800],
                 "retrieved_at": datetime.now().astimezone().isoformat(timespec="minutes")}
-    if stage == "Routine" or not guidance["change"]:
-        comparison = {"finding": "No immediate action", "applicability": str(change.get("applicability") or ""),
+    if _outside_environmental_scope(guidance["change"]):
+        comparison = {"finding": "Outside current screen",
+                      "applicability": "This update concerns social or human-capital reporting, outside this climate and environmental comparison.",
+                      "explanation": "No environmental disclosure comparison was made for this update.",
+                      "review_action": "Assess this separately if RioCan is reviewing broader ESG reporting.",
+                      "evidence_refs": []}
+    elif stage == "Routine" or not guidance["change"]:
+        comparison = {"finding": "No immediate action", "applicability": _safe_applicability(change.get("applicability")),
                       "explanation": "The source did not establish a concrete change in disclosure guidance to compare.",
                       "review_action": "Verify the source if this item seems substantive.", "evidence_refs": []}
     else:
@@ -216,7 +277,8 @@ def compare_monitored_update(item):
             finding = "Insufficient evidence"
         comparison = {
             "finding": finding,
-            "applicability": str(answer.get("applicability") or change.get("applicability") or "Unclear"),
+            "applicability": _safe_applicability(answer.get("applicability") or
+                                                  change.get("applicability") or "Unclear"),
             "explanation": str(answer.get("explanation") or "No explanation returned."),
             "review_action": str(answer.get("review_action") or "Verify the source manually."),
             "evidence_refs": [{"label": cite(passages[index]),
@@ -225,9 +287,11 @@ def compare_monitored_update(item):
                               for index in selected],
         }
     result = {"id": key, "mode": "Live", "model": AI_MODEL, "prompt_version": PROMPT_VERSION,
+              "disclosure_sources": _disclosure_sources(),
               "guidance": guidance, "comparison": comparison,
               "checked": datetime.now().astimezone().isoformat(timespec="minutes")}
-    cache[key] = {"source_hash": source_hash, "disclosure_stamp": disclosure_stamp, "result": result}
+    cache[key] = {"source_hash": source_hash, "disclosure_stamp": disclosure_stamp,
+                  "item_stamp": item_stamp, "result": result}
     _write_json(CHECKS_PATH, cache)
     return result
 

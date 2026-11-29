@@ -2,6 +2,8 @@
 
 The existing 147-record test set measures news relevance. It does not establish the accuracy of the ESG guidance comparison. Keep this evaluation separate.
 
+**2026-11-29 status:** A 20-case development set and five-case holdout have been run with official public sources; see [ESG_ACCEPTANCE_REPORT.md](ESG_ACCEPTANCE_REPORT.md). Source-stage expectations and citation addresses were checked, and a second AI model read selected excerpts. No qualified independent expert has labelled the full set, so these results remain structural and source-support checks, not a verified ESG finding-accuracy rate. The user does not need to perform an expert review to operate the screening dashboard.
+
 The first offline review packet is `testing/ESG_REVIEW_PACKET.md`: one live CSSB comparison and nine baseline topics. It preserves the AI suggestions, source links and blank reviewer decisions. Reviewing it does not use OpenRouter. Do not count its items as labelled benchmark cases until a person has checked the sources and recorded a decision.
 
 ## Cases to label

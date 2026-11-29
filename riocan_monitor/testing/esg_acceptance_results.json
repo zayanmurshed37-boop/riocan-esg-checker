@@ -1,0 +1,2308 @@
+{
+  "checked_at": "2026-11-29T14:48-05:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "prompt_version": "2026-11-29-finding-threshold-5",
+  "cases": {
+    "G01": {
+      "expected_stage": "Final",
+      "stage": "Final",
+      "finding": "No immediate action",
+      "guidance": {
+        "title": "GRESB 2026 embodied carbon update",
+        "publisher": "GRESB",
+        "published": "2025-10-29",
+        "stage": "Final",
+        "url": "https://cdn.svc.gresb.com/gresb-prd-public/2025/Foundation/Real_Estate_Standard_2026_Updates.pdf",
+        "change": "The GRESB Foundation approved a shift from portfolio-level to asset-level reporting for upfront carbon emissions in the Development Component, to be implemented through four new asset-level data fields (scope of upfront carbon measurement, upfront carbon emission value, percentage of EPDs coverage or equivalent, and optional upfront carbon offsets).",
+        "effective_date": "2027",
+        "source_sha256": "eaa0eb9d71fb36d628b5628fa2285b4c4dff7fddcef8909ef706df22d1565b6a",
+        "source_excerpt": "[PDF page 4] Embodied Carbon Summary: Scoring of content introduced in 2025 across Performance and Development Components. Consistent with strategic direction, shift to asset-level reporting for upfront carbon beginning in 2027. Background and Purpose: Embodied carbon represents a very significant portion of a building’s whole life cycle footprint. As a result, this topic has been a key focus for the GRESB Foundation in recent years, leading to a series of developments for the Standard across multiple years. Description of Update: The 2025 Standard saw several non-scored developments aiming to make embodied carbon more prominent in the Standard across all three Components. Updates included a review of existing indicators, the introduction of new indicators, and the addition of new validation requirements. As announced in November 2024, these developments are now scored in the 2026 Standard, impacting both the Performance and Development Components (see overview table below and Appendix 1 for indicator designs). In line with the Standard’s strategic direction towards performance-based scoring, the GRESB Foundation approved a shift from portfolio-level to asset-level reporting for upfront carbon emissions starting in 2027. This change is intended to ensure that quantitative measurements are assessed within their appropriate context (e.g., sector, location), enabling more accurate performance evaluation and reward in subsequent versions of the Standard. This shift is intended to be implemented through the introduction of four new data entry fields at the asset level, including: o Scope of upfront carbon measurement o Upfront carbon emission value o Percentage of EPDs coverage (or equivalent) o Any upfront carbon offsets (optional) Reporting Impact: No reporting impact in 2",
+        "retrieved_at": "2026-11-29T14:40-05:00"
+      },
+      "comparison": {
+        "finding": "No immediate action",
+        "applicability": "The GRESB Development Component change is a benchmark requirement effective 2027, conditional on GRESB participation and relevant development assets, and does not create a Canadian legal duty or a 2026 reporting impact for RioCan.",
+        "explanation": "The cited passages show RioCan's GRESB engagement and its operational GHG reporting context: E3 states RioCan maintained Sector Leader status in the 2025 GRESB Real Estate Assessment – Standing Investments and ranked first among Canadian peers in the Public Disclosure Assessment; E7 describes a Data Management Plan for operational assets referencing the GHG Protocol and GRESB guidance for boundary consolidation; E11 describes measuring Scope 1, Scope 2 and select Scope 3 emissions from operational assets. None of these passages address the Development Component, upfront carbon, asset-level upfront carbon data fields, EPD coverage, or upfront carbon offsets, so they do not establish adoption of the changed guidance.",
+        "review_action": "No immediate check is required for 2026; if RioCan participates in the GRESB Development Component for reporting year 2027, a reviewer should confirm whether any development projects will need the four new asset-level upfront carbon fields.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 4",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=4"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A22",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A8",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 1298,
+          "completion_tokens": 146,
+          "total_tokens": 1444,
+          "cost": 0.00016464,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 24,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00016464,
+            "upstream_inference_prompt_cost": 7.704e-05,
+            "upstream_inference_completions_cost": 8.76e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 128,
+          "total_tokens": 128,
+          "cost": 2.56e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.56e-06,
+            "upstream_inference_prompt_cost": 2.56e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2669,
+          "completion_tokens": 263,
+          "total_tokens": 2932,
+          "cost": 0.000432707,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000432707,
+            "upstream_inference_prompt_cost": 0.000274907,
+            "upstream_inference_completions_cost": 0.0001578
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "G02": {
+      "expected_stage": "Final",
+      "stage": "Final",
+      "finding": "Review needed",
+      "guidance": {
+        "title": "GRESB 2026 net zero target update",
+        "publisher": "GRESB",
+        "published": "2025-10-29",
+        "stage": "Final",
+        "url": "https://cdn.svc.gresb.com/gresb-prd-public/2025/Foundation/Real_Estate_Standard_2026_Updates.pdf",
+        "change": "GRESB's 2026 Standard requires participants to flag which assets within their portfolios are included in their entity-level net-zero target reported under indicator T1.2, and no longer permits multiple net-zero targets per entity.",
+        "effective_date": "2026",
+        "source_sha256": "55b1c750417c52428c5b6a1af04ced6faf80716b34f9bb190a90c0b0d19356a3",
+        "source_excerpt": "[PDF page 6] Net-Zero Targets Summary: Targeted updates to strengthen credibility of net-zero targets and interoperability with industry frameworks, supported by new asset-level flagging. Background and Purpose: Net zero continues to be the highest priority topic for development in the GRESB Standard. The GRESB Foundation has identified opportunities for enhancing the credibility of net- zero targets set by participants along with the usability of the indicator data for investors. Description of Update: The 2026 Standard includes three targeted updates: 1. Indicator T1.2 no longer allows multiple net-zero targets to be reported per entity, aligning with reporting behavior of the vast majority of participants. 2. Participants can now flag which assets within their portfolios are included in their entity-level net- zero targets, resulting in new output insight plotting targets against actual portfolio performance. 3. Refinement of existing fields in T1.2 to promote interoperability with evolving frameworks used by investors to contextualize progress toward net zero. For details on indicator design, see Appendix 2. Reporting Impact: In addition to new fields available in indicator T1.2, participants are now required to flag which assets within their portfolios are included in their entity-level target reported. Scoring Impact: No scoring impact in 2026 (aside from a weighting adjustment for indicator T1.2—see next section). Future Development: Considering the importance of this topic for the GRESB Foundation, further refinements to this indicator are anticipated in the future.",
+        "retrieved_at": "2026-11-29T14:40-05:00"
+      },
+      "comparison": {
+        "finding": "Review needed",
+        "applicability": "GRESB's 2026 Standard change applies to GRESB participants and concerns entity-level net-zero target reporting (indicator T1.2) and asset-level inclusion; RioCan publicly participates in GRESB assessments, so the change has a plausible connection to its benchmarking submissions, conditional on participation and the relevant assets.",
+        "explanation": "RioCan's passages confirm GRESB participation and recognition (E2: 2025 GRESB Real Estate Assessment Sector Leader status and Public Disclosure Assessment 'A' rating) and describe net-zero target assumptions and portfolio boundaries (E4: net-zero targets subject to uncertainty, including changes in portfolio boundaries or external requirements; E6: portfolio boundaries include all owned and stabilized assets). However, none of the cited passages state whether RioCan's entity-level net-zero target under T1.2 flags which assets are included, or whether RioCan maintains multiple net-zero targets per entity. The passages therefore show GRESB engagement and target/boundary disclosure context but do not establish adoption of the specific 2026 T1.2 flagging requirement or the single-target limitation.",
+        "review_action": "Confirm with the ESG reporting team whether RioCan's next GRESB submission will report a single entity-level net-zero target under T1.2 and identify which portfolio assets are flagged as included, reconciling that asset list to the stabilized-asset boundary described in the Supplement.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 4",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=4"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A69",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A30",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 628,
+          "completion_tokens": 121,
+          "total_tokens": 749,
+          "cost": 9.6411e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 9.6411e-05,
+            "upstream_inference_prompt_cost": 2.7804e-05,
+            "upstream_inference_completions_cost": 6.8607e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 101,
+          "total_tokens": 101,
+          "cost": 2.02e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.02e-06,
+            "upstream_inference_prompt_cost": 2.02e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2486,
+          "completion_tokens": 310,
+          "total_tokens": 2796,
+          "cost": 0.00033534,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00033534,
+            "upstream_inference_prompt_cost": 0.00022374,
+            "upstream_inference_completions_cost": 0.0001116
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "G03": {
+      "expected_stage": "Final",
+      "stage": "Final",
+      "finding": "No immediate action",
+      "guidance": {
+        "title": "GRESB 2026 indicator retirement and weighting update",
+        "publisher": "GRESB",
+        "published": "2025-10-29",
+        "stage": "Final",
+        "url": "https://cdn.svc.gresb.com/gresb-prd-public/2025/Foundation/Real_Estate_Standard_2026_Updates.pdf",
+        "change": "The GRESB 2026 Standard retires indicators LE3 and SE2.2 and adjusts the scoring weights of indicators RM6.1-4, SE5, RA3-5, and T1.2, reallocating points to higher-priority issues.",
+        "effective_date": "2026",
+        "source_sha256": "42c291544cff3bee264de971498778326fabdf759095e72d09a12d4c30f5eb84",
+        "source_excerpt": "[PDF page 7] Indicator Retirement and Weighting Adjustments Summary: Retirement of outdated indicators and reallocation of scoring weight to strengthen performance expectations. Background and Purpose: The GRESB Standard is continuously reviewed to ensure the materiality and relevance of its indicators. These reviews aim to reduce the reporting burden for participants and streamline the reporting process over time, while enabling the reallocation of points to higher-priority issues. Description of Update: As announced in November 2024, the 2026 Standard includes several adjustments, including the retirement of existing indicators no longer deemed relevant and the adjustment of scoring weights to elevate performance expectations. These updates are as follows: • Indicators retired: LE3, SE2.2 • Indicators with adjusted weights: RM6.1-4, SE5, RA3-5, T1.2 Reporting Impact: Small reduction in reporting burden through the complete retirement of two indicators. Scoring Impact: In 2026, the expected impact on participants’ scores in the Standing Investments Benchmark ranges between -4p and 2.85p, with an average decrease of ~0.6p. The scoring impact analysis does not indicate a significant difference between predominant regions and sectors. Future Development: The GRESB Foundation undertakes annual reviews of the Standard to further refine the reporting scope and enhance the efficiency of the process for participants. There are no indicator retirement or weighting adjustments for the 2027 Standard known to date. However, similar updates are targeted for the 2028 Standard (subject to the GRESB Real Estate Public Consultation). See section Summary of updates & Impact analysis for a complete overview.",
+        "retrieved_at": "2026-11-29T14:40-05:00"
+      },
+      "comparison": {
+        "finding": "No immediate action",
+        "applicability": "The GRESB 2026 Standard change affects GRESB Standing Investments Benchmark participants and their scored indicators, and RioCan publicly reports participation in the GRESB Real Estate Assessment (Standing Investments), so any effect on RioCan's GRESB submission would be conditional on its continued participation and the assets included in that submission.",
+        "explanation": "The cited passages show RioCan's public GRESB engagement and recognition rather than the specific indicator-level reporting affected by the 2026 Standard. E1 states RioCan maintained Sector Leader status in the 2025 GRESB Real Estate Assessment – Standing Investments and earned an 'A' Public Disclosure rating, describing continued engagement with GRESB for comparability, transparency, and investor dialogue. E2 similarly reports 2025 GRESB recognition, including ranking first among North American retail peers in the 2025 GRESB Real Estate Assessment (Standing Investments) and maintaining an 'A' Public Disclosure rating. E4 explains that RioCan's Data Management Plan contributes to consistent performance indicators for GRESB and public reporting, and that RioCan references GRESB guidance for operational control boundaries. These passages do not identify which GRESB indicators RioCan reports, how retirements of LE3 and SE2.2 or reweighting of RM6.1-4, SE5, RA3-5, and T1.2 would affect its submission, or whether the relevant assets are in scope for the 2026 Standard.",
+        "review_action": "No immediate review is required based on this source alone; if RioCan continues to participate in the GRESB Standing Investments Benchmark for 2026, a reviewer may later confirm which indicators are reported and how the retired and reweighted indicators affect the submission.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 4",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=4"
+          },
+          {
+            "label": "2026 ESG Report p. 3",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=3"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A22",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 681,
+          "completion_tokens": 136,
+          "total_tokens": 817,
+          "cost": 0.00014972,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00014972,
+            "upstream_inference_prompt_cost": 8.172e-05,
+            "upstream_inference_completions_cost": 6.8e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 116,
+          "total_tokens": 116,
+          "cost": 2.32e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.32e-06,
+            "upstream_inference_prompt_cost": 2.32e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2375,
+          "completion_tokens": 398,
+          "total_tokens": 2773,
+          "cost": 0.000725805,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000725805,
+            "upstream_inference_prompt_cost": 0.000463125,
+            "upstream_inference_completions_cost": 0.00026268
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "G05": {
+      "expected_stage": "Final",
+      "stage": "Final",
+      "finding": "Review needed",
+      "guidance": {
+        "title": "GRESB 2026 GHG scope reclassification",
+        "publisher": "GRESB",
+        "published": "2025-10-29",
+        "stage": "Final",
+        "url": "https://cdn.svc.gresb.com/gresb-prd-public/2025/Foundation/Real_Estate_Standard_2026_Updates.pdf",
+        "change": "The 2026 GRESB Standard reclassifies GHG emissions from energy used in landlord-controlled tenant spaces from Scope 3 to Scopes 1–2, aligning with the GHG Protocol's operational control approach, and updates reporting guidance and validation checks accordingly.",
+        "effective_date": "2026 reporting",
+        "source_sha256": "040744a00878d082f1f234ac4b8aa17261586416022944682abae241e1d6abd7",
+        "source_excerpt": "[PDF page 9] Reclassification of GHG Scope Summary: Reclassification of GHG emissions from landlord-controlled tenant spaces to Scopes 1–2 to align with the GHG Protocol and eliminate framework reconciliation issues. Background and Purpose: The 2025 Standard classifies GHG emissions from energy used in landlord- controlled tenant spaces as Scope 3. This classification is based on the location of energy consumption (within tenant-dedicated areas). This diverges from the GHG Protocol’s operational control approach, which attributes emissions based on who has the authority to introduce and implement operating policies. This misalignment has caused confusion among members and required participants to reconcile differing scope treatments across frameworks. Description of Update: The 2026 Standard reclassifies GHG emissions from landlord-controlled tenant spaces as Scopes 1–2 and updates the reporting guidance and validation checks accordingly. This update improves alignment with the GHG Protocol, restores appropriate incentives, and removes the need for reconciliation work across frameworks. Reporting Impact: The vast majority of assets are not impacted by this update, as they do not include any energy consumption within landlord-controlled tenant spaces. A small proportion of operational assets (~3.1%) will be required to reclassify relevant GHG emissions from Scope 3 to Scopes 1–2 as part of their 2026 reporting, for both the current and previous reporting years. Going forward, this reclassification removes the need for unnecessary reconciliation work across frameworks (e.g., CDP, PCAF, EPRA). Given the specific and limited scope of this update, GRESB plans targeted outreach to the relevant stakeholders as part of its external communication, as follows: o Q4 2025: Particip",
+        "retrieved_at": "2026-11-29T14:40-05:00"
+      },
+      "comparison": {
+        "finding": "Review needed",
+        "applicability": "GRESB's 2026 Standard reclassifies landlord-controlled tenant energy emissions from Scope 3 to Scopes 1–2, which plausibly affects RioCan's GRESB submission for operational assets where RioCan has operational control, conditional on participation and the relevant assets.",
+        "explanation": "RioCan's passages show it uses the operational control approach for boundary consolidation and references GRESB guidance in defining operational control [E4], and it separately reports Scope 1 and Scope 2 emissions for assets under operational control [E7] alongside Scope 3 emissions for spaces not under operational control [E6]. RioCan also reports GRESB participation and recognition [E3]. These passages establish the existing boundary and reporting structure but do not show that RioCan has adopted the 2026 GRESB reclassification or restated prior years accordingly.",
+        "review_action": "Confirm with RioCan's ESG reporting team whether the 2026 GRESB submission will reclassify energy from landlord-controlled tenant spaces into Scopes 1–2, and whether current and prior-year Scope 1, Scope 2, and Scope 3 figures (including the Scope 3 total in E12) will be restated for affected operational assets.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A22",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A33",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A32",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 784,
+          "completion_tokens": 134,
+          "total_tokens": 918,
+          "cost": 9.3864e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 768,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 9.3864e-05,
+            "upstream_inference_prompt_cost": 5.424e-06,
+            "upstream_inference_completions_cost": 8.844e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 116,
+          "total_tokens": 116,
+          "cost": 2.32e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.32e-06,
+            "upstream_inference_prompt_cost": 2.32e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2848,
+          "completion_tokens": 276,
+          "total_tokens": 3124,
+          "cost": 0.00035568,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00035568,
+            "upstream_inference_prompt_cost": 0.00025632,
+            "upstream_inference_completions_cost": 9.936e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "G06": {
+      "expected_stage": "Final",
+      "stage": "Final",
+      "finding": "No immediate action",
+      "guidance": {
+        "title": "GRESB 2026 ownership period aggregation",
+        "publisher": "GRESB",
+        "published": "2025-10-29",
+        "stage": "Final",
+        "url": "https://cdn.svc.gresb.com/gresb-prd-public/2025/Foundation/Real_Estate_Standard_2026_Updates.pdf",
+        "change": "The 2026 GRESB Standard adjusts the aggregation model to incorporate asset-specific ownership periods, along with other factors, into the weighting factor calculation, improving accuracy for assets held for less than a full reporting year.",
+        "effective_date": "2026",
+        "source_sha256": "719f4ccb76360b736cc3ae682db6bc525a53cfae0f1b37855bed5518246a062e",
+        "source_excerpt": "[PDF page 10] Ownership Period in Aggregation Summary: Adjustment of the aggregation model to account for asset-specific ownership periods, improving accuracy for assets held for less than a full reporting year. Background and Purpose: The 2024 Standard made asset-level assessment a key criterion for performance indicators, enabling a more detailed and rigorous evaluation of sustainability practices. As part of this update, the aggregation model was overhauled, resulting in limitations identified in specific scenarios where an asset was owned for less than a full reporting year. Description of Update: The 2026 Standard addresses this limitation by incorporating asset-specific ownership periods—along with several other factors—into the calculation of the weighting factor used in the aggregation model. Reporting Impact: No reporting impact in 2026. Scoring Impact: The scope of this inaccuracy is limited, since the vast majority of assets in the benchmark are held for most of the reporting year and therefore would not require adjustment. Overall, only about 2% of all assets are expected to be materially affected, highlighting the limited practical impact of this issue. The 2026 scoring impact will be restricted to those assets—owned for less than a full reporting year—and will be proportional to actual ownership duration. Given the specific and limited scope of this update, GRESB plans targeted outreach to the relevant stakeholders as part of its external communication, as follows: o Q2 2026: Participants and Investor Members with access to the affected entities, to inform them of the adjustment reflected in the 2026 GRESB outputs. Future Development: None identified to date. [PDF page 11] 3.",
+        "retrieved_at": "2026-11-29T14:40-05:00"
+      },
+      "comparison": {
+        "finding": "No immediate action",
+        "applicability": "The 2026 GRESB Standard's asset-specific ownership-period weighting change could affect RioCan's GRESB submission only if RioCan participates and holds affected assets, and the source states the 2026 reporting impact is nil with only about 2% of assets expected to be materially affected.",
+        "explanation": "The cited passages show RioCan participates in GRESB and references GRESB guidance for operational control and consistent performance indicators, but they do not describe the 2026 aggregation methodology or any asset-specific ownership-period weighting. E1 confirms GRESB participation and recognition in the 2025 assessment, E4 shows RioCan references GRESB guidance for operational control and data management, and E5 describes RioCan's calendar-year reporting and portfolio boundary approach. None of these passages establish that RioCan has adopted the 2026 GRESB Standard change or that it has assets materially affected in 2026.",
+        "review_action": "Confirm whether RioCan's next GRESB submission uses the 2026 Standard and whether any assets held for less than a full reporting year would be materially affected by the revised weighting calculation.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 4",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=4"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A22",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A30",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 654,
+          "completion_tokens": 121,
+          "total_tokens": 775,
+          "cost": 9.7737e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 9.7737e-05,
+            "upstream_inference_prompt_cost": 2.913e-05,
+            "upstream_inference_completions_cost": 6.8607e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 102,
+          "total_tokens": 102,
+          "cost": 2.04e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.04e-06,
+            "upstream_inference_prompt_cost": 2.04e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2452,
+          "completion_tokens": 255,
+          "total_tokens": 2707,
+          "cost": 0.00042174,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00042174,
+            "upstream_inference_prompt_cost": 0.00029424,
+            "upstream_inference_completions_cost": 0.0001275
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "G07": {
+      "expected_stage": "Final",
+      "stage": "Final",
+      "finding": "Review needed",
+      "guidance": {
+        "title": "GRESB 2026 estimation methodology guidance",
+        "publisher": "GRESB",
+        "published": "2025-10-29",
+        "stage": "Final",
+        "url": "https://cdn.svc.gresb.com/gresb-prd-public/2025/Foundation/Real_Estate_Standard_2026_Updates.pdf",
+        "change": "GRESB clarified its estimation guidelines in the 2026 Standard so that asset-level data estimation is only allowed when the available data covers the same performance aspect (Energy, GHG, Water, or Waste), area type (Base Building, Tenant Spaces, or Whole Building), and utility type (for energy: fuels, electricity, and district heating and cooling).",
+        "effective_date": "2026",
+        "source_sha256": "8410d2fa62edcdd6526c85eabbc8f85920bf4463055fa452d40030a3d42c38a3",
+        "source_excerpt": "[PDF page 11] Estimation Guidelines Summary: Clarification of estimation guidelines to ensure consistent application by participants. Background and Purpose: The 2025 Standard provides general estimation guidelines to be followed when performance data is partially unavailable, ensuring consistent, credible, and fair reporting among participants (see Appendix 6). Member feedback indicated a potential risk of confusion in interpreting one condition in these guidelines—specifically regarding the requirement that estimated data must be of the same scope as the actual performance data used as a basis for estimation. Description of Update: Without changing their original intent, the estimation guidelines have been clarified in the 2026 Standard to ensure consistent application at the utility level. • Old guidance: Estimation of asset-level data is only allowed when the available data covers the same performance aspect (Energy, GHG, Water, or Waste) and area type (Base Building, Tenant Spaces, or Whole Building). • Revised guidance: Estimation of asset-level data is only allowed when the available data covers the same performance aspect (Energy, GHG, Water, or Waste), area type (Base Building, Tenant Spaces, or Whole Building), and utility type (for energy, this means fuels, electricity, and district heating and cooling). Reporting Impact: Minimal reporting impact, if any, is expected in 2026. GRESB engaged with several managers and partners involved in asset-level data reporting and confirmed consistent application of the guidelines across the board. Any reporting impact would only occur where participants had not properly applied the previous estimation guidelines. Scoring Impact: Limited to no scoring impact in 2026 (see above). Future Development: None identified to date. ",
+        "retrieved_at": "2026-11-29T14:40-05:00"
+      },
+      "comparison": {
+        "finding": "Review needed",
+        "applicability": "RioCan reports to GRESB and its public ESG Supplement describes asset-level estimation practices for energy and GHG data, so the 2026 GRESB estimation clarification has a plausible connection to how RioCan describes its reporting methodology.",
+        "explanation": "RioCan's Supplement states that for public reporting it applies estimates to fill time coverage gaps via a third-party data management platform, using asset data extrapolation and US Energy Information Administration industry benchmarks, and that no estimates were used this year (E4). It also describes time-based estimation for downstream-leased Scope 3 energy data (E5) and references GRESB guidance in defining operational control for boundary consolidation (E6). These passages show RioCan's current estimation and GRESB-referenced practices, but they do not state whether RioCan has adopted the 2026 GRESB clarification requiring alignment by performance aspect, area type, and utility type.",
+        "review_action": "Check whether RioCan's GRESB submission and public reporting methodology documents have been updated to reflect the 2026 GRESB estimation clarification, specifically whether any asset-level estimates align by performance aspect, area type, and utility type, and whether the 'no estimates used' statement in E4 remains accurate for the relevant reporting year.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A32",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A33",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A22",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 659,
+          "completion_tokens": 156,
+          "total_tokens": 815,
+          "cost": 0.000161477,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000161477,
+            "upstream_inference_prompt_cost": 6.7877e-05,
+            "upstream_inference_completions_cost": 9.36e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 136,
+          "total_tokens": 136,
+          "cost": 2.72e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.72e-06,
+            "upstream_inference_prompt_cost": 2.72e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2766,
+          "completion_tokens": 280,
+          "total_tokens": 3046,
+          "cost": 0.000452898,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000452898,
+            "upstream_inference_prompt_cost": 0.000284898,
+            "upstream_inference_completions_cost": 0.000168
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "G08": {
+      "expected_stage": "Final",
+      "stage": "Final",
+      "finding": "No immediate action",
+      "guidance": {
+        "title": "GRESB 2026 renewable energy procurement options",
+        "publisher": "GRESB",
+        "published": "2025-10-29",
+        "stage": "Final",
+        "url": "https://cdn.svc.gresb.com/gresb-prd-public/2025/Foundation/Real_Estate_Standard_2026_Updates.pdf",
+        "change": "The 2026 GRESB Standard adds two renewable energy procurement types to the dropdown list in the GRESB Asset Spreadsheet and Asset Portal (Energy section): Financial Power Purchase Agreement (financial/virtual PPA) and Unbundled procurement of Energy Attribute Certificates (EACs), with reporting guidance updated accordingly.",
+        "effective_date": "2026",
+        "source_sha256": "273b591b4ebf1c0e75e6d4a21575a21b74c683e9768ce19b828cffd7d923e285",
+        "source_excerpt": "[PDF page 12] Renewable Energy Procurement Types Summary: Introduction of two new renewable energy procurement types to improve accuracy of results and usability for participants. Background and Purpose: The 2025 Standard introduced asset-level data points necessary to capture the quality of renewable energy procurement: Procurement Type, Market-Based Claim, and two key dimensions of market-based electricity procurement—Proximity and Vintage. Member feedback indicated that certain renewable energy procurement scenarios were not fully accommodated by the current list of options, leading to confusion for some participants and the need for workarounds during reporting (e.g., selecting “Mixed”). Description of Update: The 2026 Standard introduces two additional procurement types to the dropdown list in the GRESB Asset Spreadsheet and the GRESB Asset Portal (Energy section): 1. Financial Power Purchase Agreement (financial/virtual PPA) 2. Unbundled procurement of Energy Attribute Certificates (EACs) Reporting guidance has been updated accordingly. Reporting Impact: Improved usability and more accurate reporting for participants. No additional reporting burden in 2026. Scoring Impact: No scoring impact in 2026. Future Development: Data collected in 2026 on this indicator will be reviewed to assess market readiness and inform future updates to the Standard. Any confirmed updates will be communicated to the industry in advance of implementation through future Standard Updates documents.",
+        "retrieved_at": "2026-11-29T14:40-05:00"
+      },
+      "comparison": {
+        "finding": "No immediate action",
+        "applicability": "The 2026 GRESB Standard change affects the renewable energy procurement dropdown options in the GRESB Energy section for reporting participants, and RioCan publicly reports to GRESB, so the change is conditionally relevant to RioCan's GRESB submission if it participates and holds relevant assets.",
+        "explanation": "The cited passages show RioCan participates in the GRESB Real Estate Assessment and Public Disclosure Assessment and references GRESB guidance for operational control boundaries, but they do not describe renewable energy procurement categories or the specific dropdown options in the GRESB Energy section. The guidance change is a voluntary benchmark reporting option with no scoring impact in 2026, and the passages do not establish that RioCan has adopted or must adopt the new procurement types.",
+        "review_action": "If RioCan participates in GRESB for 2026, confirm with the reporting team whether any renewable energy procurement at relevant assets should be classified under the new Financial PPA or Unbundled EAC dropdown options; otherwise no action is needed.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 3",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=3"
+          },
+          {
+            "label": "2026 ESG Report p. 4",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=4"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A22",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 599,
+          "completion_tokens": 151,
+          "total_tokens": 750,
+          "cost": 0.00010827,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00010827,
+            "upstream_inference_prompt_cost": 5.391e-05,
+            "upstream_inference_completions_cost": 5.436e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 134,
+          "total_tokens": 134,
+          "cost": 2.68e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.68e-06,
+            "upstream_inference_prompt_cost": 2.68e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2366,
+          "completion_tokens": 246,
+          "total_tokens": 2612,
+          "cost": 0.000391298,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000391298,
+            "upstream_inference_prompt_cost": 0.000243698,
+            "upstream_inference_completions_cost": 0.0001476
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "G09": {
+      "expected_stage": "Final",
+      "stage": "Final",
+      "finding": "Outside current screen",
+      "guidance": {
+        "title": "GRESB 2026 human capital reporting option",
+        "publisher": "GRESB",
+        "published": "2025-10-29",
+        "stage": "Final",
+        "url": "https://cdn.svc.gresb.com/gresb-prd-public/2025/Foundation/Real_Estate_Standard_2026_Updates.pdf",
+        "change": "GRESB's 2026 Standard adds an \"Other\" gender option to indicator SE5 (Human Capital), allowing participants to report the percentage of personnel identifying as a gender other than women or men, for both governance bodies and employees.",
+        "effective_date": "2026",
+        "source_sha256": "a3c68ca75e2fe313cb6259f15c6b355444c7664072312fd241b2a0643b553d1c",
+        "source_excerpt": "[PDF page 12] Gender Field (SE5) Summary: Introduction of an “Other” gender option, allowing participants to report personnel who identify outside traditional binary categories. Background and Purpose: Indicator SE5 (Human Capital) collects data on gender ratios within an entity’s governance bodies and across all employees, along with the underlying percentages of personnel identifying as women and men. Member feedback indicated that some organizations monitor gender identities beyond the traditional binary categories and wish to report these to GRESB. [PDF page 13] Description of Update: The 2026 Standard introduces an additional “Other” option under gender ratio in indicator SE5, representing the percentage of personnel identifying as a gender other than women or men, for both governance bodies and the organization’s employees. Reporting Impact: Participants who monitor additional gender identities are now able to report these accordingly. Scoring Impact: No scoring impact in 2026. Future Development: None identified to date.",
+        "retrieved_at": "2026-11-29T14:40-05:00"
+      },
+      "comparison": {
+        "finding": "Outside current screen",
+        "applicability": "This update concerns social or human-capital reporting, outside this climate and environmental comparison.",
+        "explanation": "No environmental disclosure comparison was made for this update.",
+        "review_action": "Assess this separately if RioCan is reviewing broader ESG reporting.",
+        "evidence_refs": []
+      },
+      "citations_checked": 0,
+      "citations_resolved": 0,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 520,
+          "completion_tokens": 114,
+          "total_tokens": 634,
+          "cost": 0.00012196,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00012196,
+            "upstream_inference_prompt_cost": 5.356e-05,
+            "upstream_inference_completions_cost": 6.84e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "G10": {
+      "expected_stage": "Final",
+      "stage": "Final",
+      "finding": "No immediate action",
+      "guidance": {
+        "title": "GRESB 2026 residential local infrastructure update",
+        "publisher": "GRESB",
+        "published": "2025-10-29",
+        "stage": "Final",
+        "url": "https://cdn.svc.gresb.com/gresb-prd-public/2025/Foundation/Real_Estate_Standard_2026_Updates.pdf",
+        "change": "The 2026 GRESB Standard introduces separate tick boxes for livability and walkability within Indicator RES2 (Local Infrastructure), allowing participants to report on only one of the two metrics when that is the only one monitored.",
+        "effective_date": "2026",
+        "source_sha256": "7189e2e95afaa06fa84c37aab09434540b8aaf8f7c8c6410360d0ba8d85b62ef",
+        "source_excerpt": "[PDF page 18] Local Infrastructure Summary: Improved indicator design to enable more flexible reporting scenarios. Background and Purpose: Indicator RES2 (Local Infrastructure) collects quantitative data on livability and walkability scores of residential assets at the portfolio level. The current indicator design does not allow participants to report on either livability or walkability separately when only one of the two is monitored. Description of Update: The 2026 Standard addresses this constraint by introducing separate tick boxes to each option. Reporting Impact: Participants monitoring only one of the two options are now able to report appropriately. Scoring Impact: No scoring impact in 2026. Future Development: None identified to date.",
+        "retrieved_at": "2026-11-29T14:40-05:00"
+      },
+      "comparison": {
+        "finding": "No immediate action",
+        "applicability": "The 2026 GRESB Standard change affects how GRESB participants report residential livability and walkability data under Indicator RES2, which is relevant to RioCan only to the extent it participates in GRESB and holds residential assets.",
+        "explanation": "RioCan's passages confirm active GRESB participation and recognition in the 2025 GRESB Real Estate Assessment (E1, E3), and describe GRESB-aligned data management and operational control definitions (E4). However, none of the cited passages address Indicator RES2, livability, walkability, or residential asset-level social reporting. The change is a reporting design update with no scoring impact in 2026, and the passages do not establish that RioCan monitors either metric or holds relevant residential assets.",
+        "review_action": "Confirm whether RioCan's GRESB submission includes residential assets and whether livability or walkability is monitored for those assets; if so, verify that the 2026 RES2 tick-box format is reflected in the next submission.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 3",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=3"
+          },
+          {
+            "label": "2026 ESG Report p. 4",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=4"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A22",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 459,
+          "completion_tokens": 144,
+          "total_tokens": 603,
+          "cost": 0.000133677,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000133677,
+            "upstream_inference_prompt_cost": 4.7277e-05,
+            "upstream_inference_completions_cost": 8.64e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 116,
+          "total_tokens": 116,
+          "cost": 2.32e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.32e-06,
+            "upstream_inference_prompt_cost": 2.32e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2741,
+          "completion_tokens": 248,
+          "total_tokens": 2989,
+          "cost": 0.000280407,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000280407,
+            "upstream_inference_prompt_cost": 0.000139791,
+            "upstream_inference_completions_cost": 0.000140616
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "G11": {
+      "expected_stage": "Final",
+      "stage": "Final",
+      "finding": "No immediate action",
+      "guidance": {
+        "title": "GRESB 2026 residential lease contract update",
+        "publisher": "GRESB",
+        "published": "2025-10-29",
+        "stage": "Final",
+        "url": "https://cdn.svc.gresb.com/gresb-prd-public/2025/Foundation/Real_Estate_Standard_2026_Updates.pdf",
+        "change": "GRESB revised indicator RES6 (Lease Contracts) to clarify that sustainability elements may be included in either the standard lease contracts or their related appendices (not necessarily both), changing the wording from 'standard lease contracts and related appendices' to 'standard lease contracts and/or related appendices.'",
+        "effective_date": "2026",
+        "source_sha256": "779de0f738694471bb7cb2e1e9a81fe5fc8acc0abc86cf96dc96d34d006f542b",
+        "source_excerpt": "[PDF page 18] Lease Contracts Summary: Clarified indicator statement. Background and Purpose: Indicator RES6 (Lease Contracts) collects information on sustainability elements incorporated into lease contracts and related appendices. Member feedback indicated confusion regarding the scope of inclusion for such clauses, particularly around whether they are expected to appear in both the lease contracts and related appendices. Description of Update: Without changing its original intent, the indicator statement has been revised to clarify that such clauses are expected to be included in either the contract or related appendices. This distinction is intentional, as including such clauses in the contract itself is not permitted in some jurisdictions. • Old statement: Does the entity include ESG-specific elements in its standard lease contracts and related appendices? [PDF page 19] • Revised statement: Does the entity include sustainability elements in its standard lease contracts and/or related appendices? Reporting Impact: No reporting impact in 2026. Scoring Impact: No scoring impact in 2026. Future Development: None identified to date. [PDF page 20] 6. Appendices Appendix 1 – Embodied carbon 2026 Standard (TC3) [PDF page 21] 2026 Standard (TC4) [PDF page 22] 2026 Standard (DMA2) [PDF page 23] 2026 Standard (DWS1) [PDF page 24] Appendix 2 – Net-Zero Targets Fields inclusions and exclusions Field Update Rationale Target scope None Necessary to understand what is included in the target Embodied carbon Remove Inconsistent boundary between Standing investment & Development projects Baseline year None Necessary to plot performance against targets Baseline year performance Add Necessary to plot performance against targets Interim year & target (%) Remove Replaced by short- and me",
+        "retrieved_at": "2026-11-29T14:41-05:00"
+      },
+      "comparison": {
+        "finding": "No immediate action",
+        "applicability": "GRESB's RES6 clarification concerns how sustainability elements in lease contracts are reported to GRESB, which is relevant to RioCan only if it participates in GRESB and holds the relevant assets, and the source states the clarification has no reporting or scoring impact in 2026.",
+        "explanation": "RioCan's passages show GRESB engagement and lease-related sustainability activity, but not adoption of the revised RES6 wording. E3 states RioCan maintained Sector Leader status in the 2025 GRESB Real Estate Assessment and engages with GRESB for comparability and transparency. E1 describes a non-binding MOU with RBC on environmental sustainability lease clauses and related data sharing, not standard lease contract or appendix reporting under RES6. E5 states the Leasing department includes green lease clauses, but does not address whether sustainability elements appear in standard lease contracts, related appendices, or both.",
+        "review_action": "Confirm whether RioCan participates in the 2026 GRESB Real Estate Assessment and, if so, whether its RES6 submission describes sustainability elements in standard lease contracts, related appendices, or both.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 4",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=4"
+          },
+          {
+            "label": "2026 ESG Report p. 18",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=18"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Governance!A8",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 782,
+          "completion_tokens": 147,
+          "total_tokens": 929,
+          "cost": 0.0001233,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0001233,
+            "upstream_inference_prompt_cost": 7.038e-05,
+            "upstream_inference_completions_cost": 5.292e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 126,
+          "total_tokens": 126,
+          "cost": 2.52e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.52e-06,
+            "upstream_inference_prompt_cost": 2.52e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2097,
+          "completion_tokens": 253,
+          "total_tokens": 2350,
+          "cost": 0.00037814,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00037814,
+            "upstream_inference_prompt_cost": 0.00025164,
+            "upstream_inference_completions_cost": 0.0001265
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "I01": {
+      "expected_stage": "Final",
+      "stage": "Final",
+      "finding": "Insufficient evidence",
+      "guidance": {
+        "title": "IFRS S2 Scope 3 Category 15 amendment",
+        "publisher": "ISSB",
+        "published": "2025-12",
+        "stage": "Final",
+        "url": "https://www.ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-s2/s2-targeted-amendments-at-a-glance.pdf",
+        "change": "The ISSB amended IFRS S2 to clarify that an entity may limit the measurement and disclosure of Scope 3 Category 15 greenhouse gas emissions to financed emissions as defined in IFRS S2.",
+        "effective_date": "2027-01-01, with early application permitted",
+        "source_sha256": "480be1beca46546291b1a63835e510de9a50072351225d6ec39bfc74f66eff57",
+        "source_excerpt": "[PDF document context] Targeted amendments to IFRS S2—At a glance From 1 January 2027, with early application permitted The ISSB has issued amendments to greenhouse gas emissions disclosure requirements in IFRS S2 Climate-related Disclosures. Where are the changes documented? Visit ifrs.org When are the changes effective? Educational material under development about the amendments What help will be available? To provide a timely response to specific application challenges identified during implementation of IFRS S2 What is the purpose of the amendments? [Selected section] [PDF page 1]  Clarify that an entity is permitted to limit measurement and disclosure of Scope 3 Category 15 GHG emissions to financed emissions​ as defined in IFRS S2",
+        "retrieved_at": "2026-11-29T14:41-05:00"
+      },
+      "comparison": {
+        "finding": "Insufficient evidence",
+        "applicability": "The IFRS S2 amendment would matter to RioCan only if RioCan applies IFRS S2 (e.g., through CSDS adoption) and has Scope 3 Category 15 financed emissions, and the supplied passages do not establish either condition.",
+        "explanation": "RioCan's disclosure states it is reviewing and considering the implications of potential future adoption of the CSDS [E1], which is the pathway by which IFRS S2 could become applicable in Canada, but this shows consideration, not adoption. RioCan reports Scope 1, Scope 2, and select Scope 3 emissions [E4] and discloses a Scope 3 total [E12], but the passages do not identify Scope 3 Category 15 financed emissions or confirm that IFRS S2 is applied. The amendment is a targeted clarification of IFRS S2 rather than a general GHG measurement change, and the source alone cannot establish a Canadian legal duty for RioCan.",
+        "review_action": "Confirm whether RioCan has adopted or plans to adopt IFRS S2 or CSDS, and if so, whether it has any Scope 3 Category 15 financed emissions that would fall within the amended clarification.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 2",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=2"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A8",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A42:G42",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 475,
+          "completion_tokens": 135,
+          "total_tokens": 610,
+          "cost": 9.6546e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 9.6546e-05,
+            "upstream_inference_prompt_cost": 2.0001e-05,
+            "upstream_inference_completions_cost": 7.6545e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 110,
+          "total_tokens": 110,
+          "cost": 2.2e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.2e-06,
+            "upstream_inference_prompt_cost": 2.2e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2553,
+          "completion_tokens": 277,
+          "total_tokens": 2830,
+          "cost": 0.000287262,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000287262,
+            "upstream_inference_prompt_cost": 0.000130203,
+            "upstream_inference_completions_cost": 0.000157059
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "I02": {
+      "expected_stage": "Final",
+      "stage": "Final",
+      "finding": "Insufficient evidence",
+      "guidance": {
+        "title": "IFRS S2 financed emissions classification amendment",
+        "publisher": "ISSB",
+        "published": "2025-12",
+        "stage": "Final",
+        "url": "https://www.ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-s2/s2-targeted-amendments-at-a-glance.pdf",
+        "change": "Permit use of alternative classification systems beyond the Global Industry Classification Standard to disaggregate information about financed emissions",
+        "effective_date": "1 January 2027, with early application permitted",
+        "source_sha256": "3fab5a2a462cced4961aa460af3baf196429b8125cb7d01cbbc6210d67ce0b8a",
+        "source_excerpt": "[PDF document context] Targeted amendments to IFRS S2—At a glance From 1 January 2027, with early application permitted The ISSB has issued amendments to greenhouse gas emissions disclosure requirements in IFRS S2 Climate-related Disclosures. Where are the changes documented? Visit ifrs.org When are the changes effective? Educational material under development about the amendments What help will be available? To provide a timely response to specific application challenges identified during implementation of IFRS S2 What is the purpose of the amendments? [Selected section] [PDF page 1]  Permit use of alternative classification systems—beyond the Global Industry Classification Standard—to disaggregate information about financed emissions",
+        "retrieved_at": "2026-11-29T14:41-05:00"
+      },
+      "comparison": {
+        "finding": "Insufficient evidence",
+        "applicability": "The IFRS S2 permission to use alternative classification systems for financed emissions would matter to RioCan only if RioCan reports financed emissions under IFRS S2, and the supplied passages do not establish that RioCan reports financed emissions or has adopted IFRS S2/CSDS.",
+        "explanation": "The cited passages show RioCan's climate reporting is framed around TCFD, SASB, and select Scope 1, Scope 2, and select Scope 3 GHG emissions from operational assets, with no financed-emissions disclosure or IFRS S2 adoption shown. E1 states RioCan is reviewing potential future adoption of CSDS, which is not the same as applying IFRS S2 or reporting financed emissions. E11 describes measuring operational-asset Scope 1, Scope 2, and select Scope 3 emissions, and E4 describes Scope 1 and 2 emissions from energy consumed at real estate assets under operational control, none of which establishes a financed-emissions reporting practice.",
+        "review_action": "Confirm whether RioCan has adopted IFRS S2 or CSDS and whether it reports financed emissions; if neither is true, this final IFRS S2 permission has no current reporting effect for RioCan.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 2",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=2"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A32",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A8",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 484,
+          "completion_tokens": 123,
+          "total_tokens": 607,
+          "cost": 0.000102,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 24,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000102,
+            "upstream_inference_prompt_cost": 2.82e-05,
+            "upstream_inference_completions_cost": 7.38e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 99,
+          "total_tokens": 99,
+          "cost": 1.98e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 1.98e-06,
+            "upstream_inference_prompt_cost": 1.98e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2348,
+          "completion_tokens": 284,
+          "total_tokens": 2632,
+          "cost": 0.0006453,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0006453,
+            "upstream_inference_prompt_cost": 0.00045786,
+            "upstream_inference_completions_cost": 0.00018744
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "I03": {
+      "expected_stage": "Final",
+      "stage": "Final",
+      "finding": "Insufficient evidence",
+      "guidance": {
+        "title": "IFRS S2 GHG Protocol jurisdictional relief amendment",
+        "publisher": "ISSB",
+        "published": "2025-12",
+        "stage": "Final",
+        "url": "https://www.ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-s2/s2-targeted-amendments-at-a-glance.pdf",
+        "change": "The ISSB amended IFRS S2 to clarify the availability of the jurisdictional relief from using the GHG Protocol Standard where only part of an entity is required to use a different method for measuring GHG emissions.",
+        "effective_date": "2027-01-01, with early application permitted",
+        "source_sha256": "0c46b3892fe78af703ff6ef8d1a0e709a9dc98cb999de3ed8b1dbefbe1fa3249",
+        "source_excerpt": "[PDF document context] Targeted amendments to IFRS S2—At a glance From 1 January 2027, with early application permitted The ISSB has issued amendments to greenhouse gas emissions disclosure requirements in IFRS S2 Climate-related Disclosures. Where are the changes documented? Visit ifrs.org When are the changes effective? Educational material under development about the amendments What help will be available? To provide a timely response to specific application challenges identified during implementation of IFRS S2 What is the purpose of the amendments? [Selected section] [PDF page 1]  Clarify availability of the jurisdictional relief from using the GHG Protocol Standard, if only part of an entity is required to use a different method for measuring GHG emissions",
+        "retrieved_at": "2026-11-29T14:41-05:00"
+      },
+      "comparison": {
+        "finding": "Insufficient evidence",
+        "applicability": "The IFRS S2 amendment applies to entities reporting under IFRS S2, and RioCan's disclosure states it is only reviewing and considering potential future adoption of the Canadian Sustainability Disclosure Standards, so the required applicability condition is not established.",
+        "explanation": "RioCan's passages show it reports content informed by SASB and TCFD recommendations and is reviewing potential future CSDS adoption [E1][E2]. Its GHG accounting references the GHG Protocol Corporate Standard and Scope 2 Guidance, with operational control boundaries and market-based public disclosure [E4][E7]. The supplied material does not show that RioCan reports under IFRS S2 or that only part of its operations is required to use a different GHG measurement method, so the amended jurisdictional relief cannot be assessed against RioCan's current disclosure.",
+        "review_action": "Confirm whether RioCan has adopted or is required to apply IFRS S2 or CSDS, and if so, whether any part of its operations is subject to a different GHG measurement method that would engage the amended jurisdictional relief.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 2",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=2"
+          },
+          {
+            "label": "2026 ESG Report p. 2",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=2"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A22",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 473,
+          "completion_tokens": 136,
+          "total_tokens": 609,
+          "cost": 0.00016676,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00016676,
+            "upstream_inference_prompt_cost": 7.156e-05,
+            "upstream_inference_completions_cost": 9.52e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 114,
+          "total_tokens": 114,
+          "cost": 2.28e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.28e-06,
+            "upstream_inference_prompt_cost": 2.28e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2567,
+          "completion_tokens": 250,
+          "total_tokens": 2817,
+          "cost": 0.000272667,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000272667,
+            "upstream_inference_prompt_cost": 0.000130917,
+            "upstream_inference_completions_cost": 0.00014175
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "I04": {
+      "expected_stage": "Final",
+      "stage": "Final",
+      "finding": "Insufficient evidence",
+      "guidance": {
+        "title": "IFRS S2 GWP jurisdictional relief amendment",
+        "publisher": "ISSB",
+        "published": "2025-12",
+        "stage": "Final",
+        "url": "https://www.ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-s2/s2-targeted-amendments-at-a-glance.pdf",
+        "change": "The ISSB issued amendments to IFRS S2 introducing a jurisdictional relief from the requirement to use GWP values from the latest IPCC Assessment Report when converting GHG emissions.",
+        "effective_date": "1 January 2027, with early application permitted",
+        "source_sha256": "d8430b2e922314249f865f60cf862c8527914513677ed5eb0448d76b25a42993",
+        "source_excerpt": "[PDF document context] Targeted amendments to IFRS S2—At a glance From 1 January 2027, with early application permitted The ISSB has issued amendments to greenhouse gas emissions disclosure requirements in IFRS S2 Climate-related Disclosures. Where are the changes documented? Visit ifrs.org When are the changes effective? Educational material under development about the amendments What help will be available? To provide a timely response to specific application challenges identified during implementation of IFRS S2 What is the purpose of the amendments? [Selected section] [PDF page 1]  Introduce a jurisdictional relief from using GWP values from the latest IPCC Assessment Report for converting GHG emissions Financed emissions metrics in three SASB Standards have been aligned with corresponding amended requirements in IFRS S2 December 2025 What have the amendments changed?",
+        "retrieved_at": "2026-11-29T14:41-05:00"
+      },
+      "comparison": {
+        "finding": "Insufficient evidence",
+        "applicability": "The IFRS S2 amendment on GWP values would affect RioCan only if a Canadian jurisdiction or exchange adopts or requires IFRS S2, and the supplied passages do not establish that adoption.",
+        "explanation": "RioCan's disclosure states it is reviewing and considering the implications of potential future adoption of the Canadian Sustainability Disclosure Standards (E1), and its GHG inventory currently uses IPCC Fourth Assessment Report GWP values (E4). The passages do not show that RioCan has adopted IFRS S2 or that the amendment is currently applicable to its reporting.",
+        "review_action": "Check whether Canadian securities regulators or the relevant stock exchange have adopted or required IFRS S2, and if so, whether RioCan's GWP methodology would need to change for the 1 January 2027 effective date.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 2",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=2"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A32",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 2,
+      "citations_resolved": 2,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 491,
+          "completion_tokens": 150,
+          "total_tokens": 641,
+          "cost": 9.7419e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 384,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 9.7419e-05,
+            "upstream_inference_prompt_cost": 1.2369e-05,
+            "upstream_inference_completions_cost": 8.505e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 127,
+          "total_tokens": 127,
+          "cost": 2.54e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.54e-06,
+            "upstream_inference_prompt_cost": 2.54e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2621,
+          "completion_tokens": 196,
+          "total_tokens": 2817,
+          "cost": 0.000244803,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000244803,
+            "upstream_inference_prompt_cost": 0.000133671,
+            "upstream_inference_completions_cost": 0.000111132
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "C01": {
+      "expected_stage": "Proposal",
+      "stage": "Proposal",
+      "finding": "No immediate action",
+      "guidance": {
+        "title": "CSSB proposed CSDS 2 GHG emissions amendments",
+        "publisher": "CSSB",
+        "published": "2026-05-20",
+        "stage": "Proposal",
+        "url": "https://www.frascanada.ca/en/sustainability/projects/amendments-csds2-ghg-emissions/in-brief-amendments-csds2-amendments-ghg-emissions",
+        "change": "The CSSB proposes to adopt the ISSB's final amendments to IFRS S2 into CSDS 2, including a Canadian modification setting the amendments' effective date at January 1, 2028 (one year later than the ISSB's January 1, 2027 date), with earlier application permitted.",
+        "effective_date": "January 1, 2028 (proposed; earlier application permitted)",
+        "source_sha256": "0bcb5518ff28a52478ab2187ba7fa1332e479b35f9d76bc815d71fea4fadd9ed",
+        "source_excerpt": "Home Overview Project Listing Proposed Amendments to CSDS 2: Amendments to Greenhouse Gas Emissions Disclosures In-Brief: Proposed Amendments to CSDS 2: Amendments to Greenhouse Gas (GHG) Emissions Disclosures Canadian Sustainability Disclosure Standards Overview Project Listing Documents for Comment Effective Dates Resources In-Brief: Proposed Amendments to CSDS 2: Amendments to Greenhouse Gas (GHG) Emissions Disclosures May 20, 2026 News, In Brief Project Information Project objectives: To adopt, with appropriate Canadian modification, the International Sustainability Standards Board’s (ISSB) final amendments to IFRS S2 Climate-related Disclosures: Amendments to Greenhouse Gas Emissions Disclosures (Amendments to IFRS S2) by making corresponding amendments to Canadian Sustainability Disclosure Standard (CSDS) 2, Climate-related Disclosures . Current stage: Engaging communities – seeking feedback on the Exposure Draft, “ Proposed Amendments to CSDS 2: Amendments to Greenhouse Gas (GHG) Emissions Disclosures ” Next steps: Deliberating feedback Comment deadline: July 20, 2026 How to respond: You can provide feedback to the Canadian Sustainability Standards Board (CSSB) on the proposals in a variety of ways: Participate in the Connect.FRASCanada.ca survey . Connect directly with the CSSB by attending a discussion session on this Exposure Draft. Session dates and registration information will be posted to the project page . Write a response letter and upload it via our online form . Response letters can be addressed to: Jo-Anne Matear Director, Sustainability Standards Canadian Sustainability Standards Board 145 King Street West, Suite 500 Toronto, ON M5H 1J8 Note: Response letters will be posted online shortly after the Exposure Draft closes for comment. Confidentiality c",
+        "retrieved_at": "2026-11-29T14:41-05:00"
+      },
+      "comparison": {
+        "finding": "No immediate action",
+        "applicability": "The CSSB proposal is an exposure draft open for comment until July 20, 2026, with a proposed effective date of January 1, 2028, and the most general GHG-measurement change (use of a non-GHG-Protocol framework or non-100-year GWP values where a jurisdictional authority or stock exchange requires it) has no established applicability to RioCan.",
+        "explanation": "RioCan's disclosure states it is 'currently reviewing and considering the implications of potential future adoption of the Canadian Sustainability Disclosure Standards' (E1), which shows awareness of CSDS but not adoption of the proposed amendments. RioCan's GHG inventory currently references the GHG Protocol Corporate Standard and Scope 2 Guidance (E4) and uses IPCC Fourth Assessment Report GWP values (E6), so the proposal's conditional reliefs are not shown to apply. The other key amendments in the proposal (permanent Scope 3 Category 15 financed-emissions relief and non-GICS industry classification for commercial banking or insurance) are specific to banking, insurance, derivatives, and financed emissions and are not established as applying to a real estate issuer.",
+        "review_action": "Monitor the CSSB exposure draft outcome and, if finalized, confirm whether any Canadian jurisdictional or stock-exchange requirement would permit or require a GHG measurement framework or GWP values other than those RioCan currently uses under the GHG Protocol and IPCC Fourth Assessment Report.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 2",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=2"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A22",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A32",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2420,
+          "completion_tokens": 267,
+          "total_tokens": 2687,
+          "cost": 0.000198777,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 2304,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000198777,
+            "upstream_inference_prompt_cost": 4.7388e-05,
+            "upstream_inference_completions_cost": 0.000151389
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 238,
+          "total_tokens": 238,
+          "cost": 4.76e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 4.76e-06,
+            "upstream_inference_prompt_cost": 4.76e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2618,
+          "completion_tokens": 322,
+          "total_tokens": 2940,
+          "cost": 0.000316092,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000316092,
+            "upstream_inference_prompt_cost": 0.000133518,
+            "upstream_inference_completions_cost": 0.000182574
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "C02": {
+      "expected_stage": "Proposal",
+      "stage": "Proposal",
+      "finding": "No immediate action",
+      "guidance": {
+        "title": "CSSB nature-related disclosures exposure draft",
+        "publisher": "CSSB",
+        "published": "2026-11-04",
+        "stage": "Proposal",
+        "url": "https://www.frascanada.ca/en/sustainability/projects/nature-related-disclosures/cssb-in-brief-nature-related-disclosures",
+        "change": "The ISSB has published for comment an Exposure Draft of IFRS Sustainability Disclosure Practice Statement 1, Nature-related Disclosures, which would add incremental nature-related disclosure requirements (including two cross-industry metrics on the amount and percentage of assets or business activities vulnerable to nature-related risks and aligned with nature-related opportunities) to supplement IFRS S1 and IFRS S2; the CSSB has opened a Canadian consultation on whether and how to apply it in Canada.",
+        "effective_date": "unknown",
+        "source_sha256": "62f638e287f90f7ce8040e8aec7ddb234c868613e974e6dd2bf393ac7393f4cb",
+        "source_excerpt": "Home Overview Project Listing Nature-related Disclosures CSSB In Brief – A plain and simple overview of the Exposure Draft on nature-related disclosures Canadian Sustainability Disclosure Standards Overview Project Listing Documents for Comment Effective Dates Resources CSSB In Brief – A plain and simple overview of the Exposure Draft on nature-related disclosures November 4, 2026 News, In Brief Background The International Sustainability Standards Board (ISSB) has published for comment Exposure Draft, “IFRS Sustainability Disclosure Practice Statement 1, Nature-related Disclosures .” The proposed Practice Statement is intended to support entities applying IFRS Sustainability Disclosure Standards in identifying, assessing and disclosing material information about nature-related risks and opportunities that could reasonably be expected to affect an entity’s prospects. Nature encompasses a broad range of environmental matters and the relationships between entities and the natural environment. Nature-related risks and opportunities may arise through an entity’s dependencies and impacts on nature and may affect an entity’s prospects. The proposed Practice Statement contains requirements that are intended to help entities determine what nature-related information is material to primary users of general-purpose financial reports and how to properly disclose that information. The proposed requirements will supplement requirements in IFRS S1 General Requirements for Disclosure of Sustainability-related Financial Information and IFRS S2 Climate-related Disclosures . The proposed Practice Statement should be read together with the Accompanying Guidance and Basis for Conclusions . Respondents are encouraged to consider the full package of materials when providing feedback. What is",
+        "retrieved_at": "2026-11-29T14:42-05:00"
+      },
+      "comparison": {
+        "finding": "No immediate action",
+        "applicability": "The ISSB Practice Statement is a proposal and would be voluntary, and CSDS 1/CSDS 2 are voluntary in Canada unless mandated, so no current reporting requirement applies to RioCan.",
+        "explanation": "RioCan's passages show it currently reports against SASB and TCFD frameworks and is reviewing potential future CSDS adoption [E1][E2], and that it participates with GRESB for comparability and transparency [E3]. These passages do not show adoption of the proposed ISSB nature-related Practice Statement or its two cross-industry nature metrics, and the proposal itself is not final.",
+        "review_action": "Monitor the ISSB Exposure Draft and CSSB consultation outcomes, and check whether RioCan's ongoing materiality assessment update [E3] identifies nature-related dependencies or impacts that would fall within existing CSDS 1 scope if adopted.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 2",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=2"
+          },
+          {
+            "label": "2026 ESG Report p. 2",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=2"
+          },
+          {
+            "label": "2026 ESG Report p. 4",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=4"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2308,
+          "completion_tokens": 259,
+          "total_tokens": 2567,
+          "cost": 0.00040646,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00040646,
+            "upstream_inference_prompt_cost": 0.00027696,
+            "upstream_inference_completions_cost": 0.0001295
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 247,
+          "total_tokens": 247,
+          "cost": 4.94e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 4.94e-06,
+            "upstream_inference_prompt_cost": 4.94e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2133,
+          "completion_tokens": 200,
+          "total_tokens": 2333,
+          "cost": 0.0008799,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0008799,
+            "upstream_inference_prompt_cost": 0.0006399,
+            "upstream_inference_completions_cost": 0.00024
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "R01": {
+      "expected_stage": "Proposal",
+      "stage": "Proposal",
+      "finding": "No immediate action",
+      "guidance": {
+        "title": "GRESB Road to Performance consultation findings",
+        "publisher": "GRESB",
+        "published": "2026",
+        "stage": "Proposal",
+        "url": "https://www.gresb.com/gresb-real-estate-standard-road-to-performance-public-consultation/",
+        "change": "GRESB is consulting on moving its Real Estate Standard toward a more performance-focused approach, with broad support for a dual approach to performance assessment, a staged implementation model, and prioritizing energy and GHG emissions metrics.",
+        "effective_date": "Q4 2026 (finalized updates expected to be published; updates would apply from the 2028 Standard, assessing 2027 data)",
+        "source_sha256": "e743958f9679d6aa993288008792dd3a3978d3152bc0b820d3294d5c3ace8e84",
+        "source_excerpt": "The consultation ran from February to April 2026 and received more than 260 survey responses, alongside feedback gathered from online and in-person roundtables. The feedback confirms a clear market expectation: GRESB should continue moving toward a more performance-focused Real Estate Standard that rewards real-world performance, focuses on the metrics that matter, and reduces unnecessary complexity. Respondents showed broad support for the 13 recommendations consulted on, with particularly strong support for maintaining a dual approach to performance assessment , introducing changes through a staged model, and focusing first on energy and GHG emissions. Get the full findings The next steps following the Road to Performance public consultation The findings report summarizes the consultation findings and how the feedback is informing the next stage of the GRESB Foundation’s work. It does not set out final decisions. GRESB expects to publish the finalized updates to the GRESB Real Estate Standard in Q4 2026. These updates will apply from the 2028 Standard, assessing 2027 data. If you have any questions, comments, or additional feedback on the Road to Performance consultation, please email [email protected] . You can review the closed Road to Performance Public Consultation from early 2026 below. Access the Public Consultation Paper Discover the key insights from more than 260 consultation responses. Read the findings",
+        "retrieved_at": "2026-11-29T14:42-05:00"
+      },
+      "comparison": {
+        "finding": "No immediate action",
+        "applicability": "GRESB's consultation findings report is a proposal, not a final standard, and would apply only to RioCan's future GRESB submissions if RioCan continues to participate and the relevant assets are in scope.",
+        "explanation": "RioCan's passages show it participates in the GRESB Real Estate Assessment and Public Disclosure Assessment, references GRESB guidance for operational control, and uses GRESB-aligned performance indicators, but they do not show that RioCan has adopted or is required to adopt the proposed performance-focused changes.",
+        "review_action": "Monitor GRESB's final 2028 Standard publication and, if RioCan continues to participate, confirm whether the finalized energy and GHG performance metrics affect the relevant assets and submission scope.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 4",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=4"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A22",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Environment!A8",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 582,
+          "completion_tokens": 163,
+          "total_tokens": 745,
+          "cost": 0.000117879,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000117879,
+            "upstream_inference_prompt_cost": 2.5458e-05,
+            "upstream_inference_completions_cost": 9.2421e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 117,
+          "total_tokens": 117,
+          "cost": 2.34e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.34e-06,
+            "upstream_inference_prompt_cost": 2.34e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2725,
+          "completion_tokens": 187,
+          "total_tokens": 2912,
+          "cost": 0.000654795,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000654795,
+            "upstream_inference_prompt_cost": 0.000531375,
+            "upstream_inference_completions_cost": 0.00012342
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "R02": {
+      "expected_stage": "Routine",
+      "stage": "Routine",
+      "finding": "No immediate action",
+      "guidance": {
+        "title": "November 2026 ISSB Update podcast announcement",
+        "publisher": "ISSB",
+        "published": "2026-11-24",
+        "stage": "Routine",
+        "url": "https://www.ifrs.org/news-and-events/news/2026/11/november-2026-issb-update-and-podcast-now-available/",
+        "change": "",
+        "effective_date": "unknown",
+        "source_sha256": "705b6c995b1639a1a4f230ac465fdd2a9d4412b8088aaffdc87a266e34a9c70f",
+        "source_excerpt": "Phrase search Word search Follow - November 2026 ISSB Update and podcast now available × You need to Sign in to use this feature Close The ISSB Update , which summarises the November 2026 International Sustainability Standards Board (ISSB) meeting , is now available. You can also listen to Chair Emmanuel Faber and Vice-Chair Sue Lloyd in the latest episode of the ISSB podcast . In this episode, they discuss recent developments at the ISSB including the ISSB’s attendance at COP31 in Turkiye, progress in the adoption and implementation of ISSB Standards and the ISSB November Board meeting. You can find all our podcasts on our podcast page . They are also available on Spotify, Apple Podcasts and our YouTube channel . Related information International Sustainability Standards Board IFRS Foundation work plan Followable tags IFRS Sustainability Standards development Applying IFRS Sustainability standards IFRS S1 General Requirements for Disclosure of Sustainability-related Financial Information IFRS S2 Climate-related Disclosures November 2026 ISSB Update and podcast now available × You need to Sign in to use this feature Close Something went wrong × Your action was not processed, please try again later Close Related news October 2026 ITCG meeting summary and November 2026 IFRIC agenda and meeting papers now available November 2026 Transition Implementation Group on IFRS S1 and IFRS S2 agenda and meeting papers now available November 2026 Sustainability Consultative Committee agenda and meeting papers now available November 2026 International Sustainability Standards Board agenda and meeting papers now available October 2026 ISSB Update and podcast now available Your privacy IFRS Foundation cookies We use cookies on ifrs.org to ensure the best user experience possible. For ex",
+        "retrieved_at": "2026-11-29T14:42-05:00"
+      },
+      "comparison": {
+        "finding": "No immediate action",
+        "applicability": "This is a routine announcement that the November 2026 ISSB Update and podcast are available; it summarizes a board meeting and mentions COP31 attendance, adoption/implementation progress, and the November Board meeting, but it does not establish any concrete change to GHG measurement or disclosure guidance relevant to a Canadian real estate investment trust.",
+        "explanation": "The source did not establish a concrete change in disclosure guidance to compare.",
+        "review_action": "Verify the source if this item seems substantive.",
+        "evidence_refs": []
+      },
+      "citations_checked": 0,
+      "citations_resolved": 0,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 1018,
+          "completion_tokens": 83,
+          "total_tokens": 1101,
+          "cost": 0.0001215,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0001215,
+            "upstream_inference_prompt_cost": 9.162e-05,
+            "upstream_inference_completions_cost": 2.988e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "R03": {
+      "expected_stage": "Routine",
+      "stage": "Routine",
+      "finding": "No immediate action",
+      "guidance": {
+        "title": "GRESB article on advantages of decarbonizing today",
+        "publisher": "GRESB",
+        "published": "2026-11-23",
+        "stage": "Routine",
+        "url": "https://www.gresb.com/advantages-of-decarbonizing-today/",
+        "change": "",
+        "effective_date": "unknown",
+        "source_sha256": "6fea7d3c4385b0d933aa0d0c46256308e6425f5c9d18085bdfb37e403d9346ee",
+        "source_excerpt": "Our industry is engaged in an important dialogue to improve the efficiency and resilience of real assets through transparency and industry collaboration. This article is a contribution to this larger conversation and does not necessarily reflect GRESB’s position. With 2027 just weeks away, corporate decarbonization targets for 2030 are closer than ever. With only a few years to spare, decarbonizing ahead of 2030 has its advantages both ecologically and fiscally. While the subsequent wide-scale net zero 2050 milestone seems distant, the real-time effects between now and then are crucial, and a steadily graduated approach to meeting those goals matters. Thinking ahead has lasting and significant impacts. Early emission reductions decrease warming outcomes. Plus, the sooner companies embrace and implement their strategy, the better off they are at adjusting to any new set of carbon reduction measures while retaining assets. Decarbonization can save energy, money, and carbon. Many electrified alternatives, such as heat pumps, can be more than twice as efficient as fossil fuel equipment. Why act now? The advantages of scaling back carbon emissions now are immediately realized by way of efficiency, which ultimately translates to operational cost savings. Simply put, what is better for the environment can be better for your bottom line. Factoring in the production, transportation, and on-site usage that goes into fossil fuel dependence, electrification improves efficiency by eliminating transportation factors and delivering significantly higher on-site efficiency, both of which otherwise rack up costs financially and environmentally. Where it is paired with renewable, localized energy sourcing, it also lowers the carbon intensity of the energy used. Grants and incentives are s",
+        "retrieved_at": "2026-11-29T14:43-05:00"
+      },
+      "comparison": {
+        "finding": "No immediate action",
+        "applicability": "This is a GRESB partner article offering decarbonization advice and does not announce any new or amended disclosure guidance, so it does not change environmental reporting requirements for a Canadian real estate investment trust such as RioCan.",
+        "explanation": "The source did not establish a concrete change in disclosure guidance to compare.",
+        "review_action": "Verify the source if this item seems substantive.",
+        "evidence_refs": []
+      },
+      "citations_checked": 0,
+      "citations_resolved": 0,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 1183,
+          "completion_tokens": 62,
+          "total_tokens": 1245,
+          "cost": 6.0014e-05,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1152,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 6.0014e-05,
+            "upstream_inference_prompt_cost": 1.9714e-05,
+            "upstream_inference_completions_cost": 4.03e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "G04": {
+      "expected_stage": "Final",
+      "stage": "Final",
+      "finding": "No immediate action",
+      "guidance": {
+        "title": "GRESB 2026 building certification update",
+        "publisher": "GRESB",
+        "published": "2025-10-29",
+        "stage": "Final",
+        "url": "https://cdn.svc.gresb.com/gresb-prd-public/2025/Foundation/Real_Estate_Standard_2026_Updates.pdf",
+        "change": "The timeline for updating the quality criteria applied to the reporting and scoring of building certifications in the GRESB Standard was revised to 2028, with no reporting or scoring impact in 2026 or 2027.",
+        "effective_date": "2028",
+        "source_sha256": "6816520aeb36449772415dc01dae5b3922e82f04c44ee1135d2ba00affb0a642",
+        "source_excerpt": "[PDF page 7] Building Certifications Summary: Revised timeline for implementing ongoing developments of building certifications to 2028 for consistency with other anticipated Standard revisions. Background and Purpose: Building certifications are considered by the GRESB Foundation to be an important area for development within the Standard. Given the topic’s breadth and complexity, it has been developed through a multi-year plan initiated in 2022. In early 2024, the GRESB Foundation requested an assessment of the criteria used to evaluate certification schemes for recognition within the GRESB Standard. Following this review and a public consultation process held in mid-2024, revised criteria were developed to enhance the quality of certification schemes recognized in the Standard. The final Building Certification Evaluation Criteria were approved by the GRESB Foundation and published in December 2024. [PDF page 8] From early 2025, the revised criteria have been applied to reassess building certifications recognized in the Standard, initially focusing on brand-related requirements. A rolling list of recognized brands is publicly available and updated monthly. Description of Update: To remain consistent with other significant updates targeted for implementation in the 2028 Standard, the timeline for updating the quality criteria applied to the reporting and scoring of building certifications has been revised to 2028. Reporting Impact: No reporting impact in 2026 or 2027. Scoring Impact: No scoring impact in 2026 or 2027. Future Development: No additional developments relating to building certifications are known to date. However, this topic has been identified by the GRESB Foundation as an area for longer-term evolution of the Standard (subject to the GRESB Real Estate Pu",
+        "retrieved_at": "2026-11-29T14:45-05:00"
+      },
+      "comparison": {
+        "finding": "No immediate action",
+        "applicability": "The GRESB building certification quality criteria update is deferred to 2028 with no reporting or scoring impact in 2026 or 2027, so it does not affect RioCan's current GRESB submissions or public ESG reporting.",
+        "explanation": "RioCan's passages show active GRESB participation and recognition, including Sector Leader status and an 'A' Public Disclosure rating in the 2025 GRESB Real Estate Assessment (E2, E3), and describe using GRESB guidance for operational control boundary setting (E5). None of these passages address the timing or content of the building certification quality criteria update, and the guidance itself states there is no reporting or scoring impact in 2026 or 2027.",
+        "review_action": "No immediate check is required; if RioCan participates in GRESB, a reviewer may note the 2028 criteria update for future reporting cycles, but no current submission change is needed.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 4",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=4"
+          },
+          {
+            "label": "2026 ESG Report p. 3",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=3"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A22",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 672,
+          "completion_tokens": 124,
+          "total_tokens": 796,
+          "cost": 0.000100356,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000100356,
+            "upstream_inference_prompt_cost": 3.0048e-05,
+            "upstream_inference_completions_cost": 7.0308e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 105,
+          "total_tokens": 105,
+          "cost": 2.1e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.1e-06,
+            "upstream_inference_prompt_cost": 2.1e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2221,
+          "completion_tokens": 230,
+          "total_tokens": 2451,
+          "cost": 0.00057149,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00057149,
+            "upstream_inference_prompt_cost": 0.00042199,
+            "upstream_inference_completions_cost": 0.0001495
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "H01": {
+      "expected_stage": "Final",
+      "stage": "Final",
+      "finding": "No immediate action",
+      "guidance": {
+        "title": "GRESB 2026 climate scenario list update",
+        "publisher": "GRESB",
+        "published": "2025-10-29",
+        "stage": "Final",
+        "url": "https://cdn.svc.gresb.com/gresb-prd-public/2025/Foundation/Real_Estate_Standard_2026_Updates.pdf",
+        "change": "GRESB updated the list of climate scenarios available for use in indicator RM5 (Climate Resilience) in its 2026 Standard, incorporating the latest NGFS climate and economic data and removing the CRREM 2°C scenario because CRREM discontinued it.",
+        "effective_date": "2026 Standard (2026 reporting year); no scoring impact in 2026",
+        "source_sha256": "a717d997fd51982e53f8ce66e3d07f98fe23beb6a2f222cce14cad2d0f19808b",
+        "source_excerpt": "[PDF page 13] Update to Climate Scenarios (RM5) Summary: Update of climate scenarios to reflect the latest Network for Greening the Financial System (NGFS) data and discontinuation of the 2°C scenario from CRREM. Background and Purpose: Indicator RM5 (Climate Resilience) lists climate scenarios available for participants to use in their assessment of transition and physical climate risks. Description of Update: The list of climate scenarios available in RM5 has been updated in the 2026 Standard, including: o NGFS: The latest release now incorporates the most recent climate and economic data for both short-term and long-term climate scenarios o CRREM: The CRREM Foundation has discontinued the provision of the 2°C scenario, citing an inability to guarantee full scientific quality. CRREM may reinstate or add new scenarios over time. Reporting Impact: Participants are now able to select the latest climate scenarios available as part of their reporting. Scoring Impact: No scoring impact in 2026. Future Development: None identified to date. [PDF page 14] Summary of Updates and Impact Analysis Summary of updates The table below provides an overview of all updates to the 2026 Standard. No updates are currently planned for the 2027 Standard (see Introduction); however, this may be subject to change prior to the publication of the final 2027 Standard Updates document (~Q4 2026). 2025 Standard 2026 Standard 2027 Standard* Aspects Indicator Scoring weight (p) Update description Weight change Scoring weight (p) Update description Weight change Scoring weight (p) Management Component Leadership LE1 0 0 None known to date 0 LE2 1 1 1 LE3 2 Indicator retired -2 - - LE4 1 1 1 LE5 1 1 1 LE6 2 2 2 Policies PO1 1.5 1.5 1.5 PO2 1.5 1.5 1.5 PO3 1.5 1.5 1.5 Reporting RP1 3.5 3.5 3.5 RP2.1 0.2",
+        "retrieved_at": "2026-11-29T14:48-05:00"
+      },
+      "comparison": {
+        "finding": "No immediate action",
+        "applicability": "GRESB's 2026 RM5 climate-scenario list update applies only to organizations that participate in GRESB and assess the relevant assets; it is a voluntary benchmark standard, not a Canadian legal or stock-exchange disclosure requirement.",
+        "explanation": "The cited passages show RioCan engages with GRESB and uses GRESB guidance in its reporting: E2 states RioCan maintained Sector Leader status and an 'A' Public Disclosure rating in the 2025 GRESB Real Estate Assessment and describes continued engagement with GRESB for comparability and transparency; E5 states RioCan references GRESB guidance to define operational control for boundary consolidation; E7 states RioCan's net-zero commitments are informed by internal modelling and external climate scenarios aligned with 1.5°C pathways. None of these passages identifies which climate scenarios RioCan uses in a GRESB RM5 submission or confirms use of the CRREM 2°C scenario, so the supplied material does not establish that the 2026 scenario-list change affects RioCan's disclosed reporting.",
+        "review_action": "If RioCan participates in GRESB for the 2026 reporting year, confirm with the sustainability reporting team which climate scenarios are used in the RM5 climate resilience response and whether the CRREM 2°C scenario was previously relied on; otherwise no action is needed.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 4",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=4"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A22",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A69",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2229,
+          "completion_tokens": 175,
+          "total_tokens": 2404,
+          "cost": 0.000334587,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000334587,
+            "upstream_inference_prompt_cost": 0.000229587,
+            "upstream_inference_completions_cost": 0.000105
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 131,
+          "total_tokens": 131,
+          "cost": 2.62e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.62e-06,
+            "upstream_inference_prompt_cost": 2.62e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2784,
+          "completion_tokens": 299,
+          "total_tokens": 3083,
+          "cost": 0.0003456,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 24,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0003456,
+            "upstream_inference_prompt_cost": 0.0001662,
+            "upstream_inference_completions_cost": 0.0001794
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "H02": {
+      "expected_stage": "Proposal",
+      "stage": "Proposal",
+      "finding": "Insufficient evidence",
+      "guidance": {
+        "title": "ISSB proposed sustainability taxonomy update",
+        "publisher": "ISSB",
+        "published": "2026-07",
+        "stage": "Proposal",
+        "url": "https://www.ifrs.org/news-and-events/news/2026/07/issb-proposes-update-ifrs-sustainability-disclosure-taxonomy/",
+        "change": "The ISSB published a proposed update to the IFRS Sustainability Disclosure Taxonomy to reflect the December 2025 targeted amendments to IFRS S2 on greenhouse gas emissions disclosures, enabling companies to tag GHG emissions information digitally; the taxonomy update itself introduces no new disclosure requirements.",
+        "effective_date": "unknown",
+        "source_sha256": "e4de48f6543540d47b840c5e59302e68043576806e42bb07cebc90cbe83728f6",
+        "source_excerpt": "Phrase search Word search Follow - ISSB proposes updates to its digital sustainability taxonomy × You need to Sign in to use this feature Close The International Sustainability Standards Board (ISSB) has today published IFRS Sustainability Disclosure Taxonomy—Proposed Update 1 Amendments to Greenhouse Gas Emissions Disclosures . This proposal considers updates to the IFRS Sustainability Disclosure Taxonomy (ISSB Taxonomy) reflecting Amendments to Greenhouse Gas Emissions Disclosures , which made targeted amendments to IFRS S2 Climate-related Disclosures in December 2025 . The ISSB Taxonomy neither introduces new requirements nor affects a company’s compliance with ISSB Standards. The December 2025 amendments to IFRS S2 were developed in response to implementation challenges identified as companies began applying the Standard. They provided reliefs and clarifications in relation to greenhouse gas emissions disclosures while maintaining decision-useful information for investors. The ISSB Taxonomy supports digital financial reporting by enabling companies to assign tags to information prepared in accordance with ISSB Standards. Tagging makes reported information computer-readable, enabling investors and other capital providers to search, extract, compare and analyse sustainability-related disclosures more efficiently. The deadline for comments on this proposed update to the ISSB Taxonomy is 28 September 2026. ISSB Vice-Chair Sue Lloyd said: Providing a high-quality digital taxonomy is an important aspect of our work to enable investors to compare sustainability-related financial disclosures. This proposed update reflects the targeted amendments we made to IFRS S2 last year and will help ensure that investors can continue to efficiently analyse sustainability-related financ",
+        "retrieved_at": "2026-11-29T14:48-05:00"
+      },
+      "comparison": {
+        "finding": "Insufficient evidence",
+        "applicability": "The proposed ISSB taxonomy update would only matter to RioCan if it reports under ISSB Standards (IFRS S1/S2), and the supplied passages do not establish that RioCan has adopted or reports under those standards.",
+        "explanation": "The cited passages show RioCan's reporting is informed by SASB and TCFD and that RioCan is reviewing potential future adoption of the Canadian Sustainability Disclosure Standards (E1, E3), while its GHG data is prepared under the GHG Protocol and used for GRESB and public reporting (E7). None of these passages shows that RioCan reports under ISSB Standards or would digitally tag GHG disclosures using the IFRS Sustainability Disclosure Taxonomy, so the proposed taxonomy update's relevance to RioCan cannot be established from the supplied material.",
+        "review_action": "Confirm whether RioCan has adopted or plans to adopt ISSB Standards (IFRS S1/S2) or CSDS for GHG disclosure, and if so, whether digital tagging under the IFRS Sustainability Disclosure Taxonomy is being considered; otherwise no reporting effect is identified.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 2",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=2"
+          },
+          {
+            "label": "2026 ESG Report p. 2",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=2"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A22",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 1249,
+          "completion_tokens": 166,
+          "total_tokens": 1415,
+          "cost": 0.000353115,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000353115,
+            "upstream_inference_prompt_cost": 0.000243555,
+            "upstream_inference_completions_cost": 0.00010956
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 153,
+          "total_tokens": 153,
+          "cost": 3.06e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 3.06e-06,
+            "upstream_inference_prompt_cost": 3.06e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2676,
+          "completion_tokens": 240,
+          "total_tokens": 2916,
+          "cost": 0.00030372,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 24,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00030372,
+            "upstream_inference_prompt_cost": 0.00015972,
+            "upstream_inference_completions_cost": 0.000144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "H03": {
+      "expected_stage": "Routine",
+      "stage": "Final",
+      "finding": "Review needed",
+      "guidance": {
+        "title": "GRESB 2026 methodology insights article",
+        "publisher": "GRESB",
+        "published": "2025",
+        "stage": "Final",
+        "url": "https://www.gresb.com/insights/2026-standard-methodology-insights/",
+        "change": "Starting in the 2026 GRESB Real Estate Standard, participants must reclassify emissions from Tenant Spaces–Landlord Controlled from Scope 3 to Scope 1 and 2; this applies only to assets reporting the Base Building + Tenant Spaces split.",
+        "effective_date": "2026 reporting cycle",
+        "source_sha256": "541e5218a48651817d1ceb31d0bf6639d24f560e59b52f11f9b2efbe451410b5",
+        "source_excerpt": "The 2026 Standard Methodology Insights r eport gives each GRESB P articipant a tailored view of how the updates to the 2026 Real Estate Standard could affect their scoring , using their 2025 Assessment submission as the reference point. It covers both Standing Investments and Development. Background – Why this report? In 2024, when announcing the 2025 Standard Updates, GRESB committed to providing better mechanisms to help participants understand and anticipate how standard updates may influence their GRESB Score. Alongside the release of the 2026 Real Estate Standard Updates , GRESB has published the 2026 Standard Methodology Insights Report to increase transparency around methodological evolution, provide early insights into potential score effects, and support market readiness ahead of the 2026 reporting cycle. The analysis uses the data submitted for the 2025 Assessment and is illustrative rather than predictive. The 2026 GRESB results will depend on the actual 2026 Assessment submissions, applicable benchmarks, validation outcomes of evidence and inputs, and broader developments in market maturity and reporting behavior, which cannot be modeled in advance. Scope What it covers The scope of this report covers two types of scoring changes as announced in the 2026 Standard Updates: (1) The General Standard Updates and the (2) Technical Refinements in methodology. General Standard updates This type of change relates to the topics of indicator retirement & weighting adjustments and embodied carbon —scoring changes announced in 2024 and already introduced in the 2025 Standard. The availability of 2025 data allows GRESB to provide an illustrative score recalculation (excluding elements GRESB can’t model in advance such as participant’s input change and evidence validation",
+        "retrieved_at": "2026-11-29T14:48-05:00"
+      },
+      "comparison": {
+        "finding": "Review needed",
+        "applicability": "RioCan participates in the GRESB Real Estate Assessment and reports Scope 1, 2, and 3 GHG data for standing investments, so the 2026 GRESB reclassification of landlord-controlled tenant space emissions could affect its future GRESB submissions if it reports the Base Building + Tenant Spaces split.",
+        "explanation": "RioCan's passages confirm active GRESB participation and recognition in the 2025 GRESB Real Estate Assessment (E1, E3), and describe its GHG inventory boundary using operational control and GRESB guidance (E5). However, none of the cited passages state whether RioCan reports the Base Building + Tenant Spaces split or how it currently classifies Tenant Spaces–Landlord Controlled emissions, so the specific reporting effect of the 2026 GRESB methodology change cannot be confirmed from this selection alone.",
+        "review_action": "Confirm whether RioCan's GRESB Real Estate submission uses the Base Building + Tenant Spaces split and, if so, verify how landlord-controlled tenant space emissions are currently classified between Scope 1/2 and Scope 3 before the 2026 reporting cycle.",
+        "evidence_refs": [
+          {
+            "label": "2026 ESG Report p. 4",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=4"
+          },
+          {
+            "label": "2026 ESG Report p. 3",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-report.pdf#page=3"
+          },
+          {
+            "label": "2026 ESG Supplement (reporting year 2025) · Climate!A22",
+            "url": "https://s29.q4cdn.com/937534249/files/doc_downloads/2026/06/15/RioCan-2026-ESG-Supplement.xlsx"
+          }
+        ]
+      },
+      "citations_checked": 3,
+      "citations_resolved": 3,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2717,
+          "completion_tokens": 145,
+          "total_tokens": 2862,
+          "cost": 0.000220782,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000220782,
+            "upstream_inference_prompt_cost": 0.000138567,
+            "upstream_inference_completions_cost": 8.2215e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        {
+          "endpoint": "embedding",
+          "prompt_tokens": 113,
+          "total_tokens": 113,
+          "cost": 2.26e-06,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 2.26e-06,
+            "upstream_inference_prompt_cost": 2.26e-06,
+            "upstream_inference_completions_cost": 0
+          }
+        },
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 2751,
+          "completion_tokens": 266,
+          "total_tokens": 3017,
+          "cost": 0.000442953,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000442953,
+            "upstream_inference_prompt_cost": 0.000283353,
+            "upstream_inference_completions_cost": 0.0001596
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "H04": {
+      "expected_stage": "Routine",
+      "stage": "Routine",
+      "finding": "No immediate action",
+      "guidance": {
+        "title": "CSSB public sector sustainability survey",
+        "publisher": "CSSB",
+        "published": "2026-10-30",
+        "stage": "Routine",
+        "url": "https://www.frascanada.ca/en/sustainability/resources/cssb-survey-assessing-the-path-forward-public-sector-sustainability-related-disclosures-canada",
+        "change": "",
+        "effective_date": "unknown",
+        "source_sha256": "26e5a3cc53a79f542e4662168a5f96aa613053cf7306053a1ee21bb9b31d8e93",
+        "source_excerpt": "Home Overview Resources CSSB Survey: Assessing the Path Forward for Public Sector Sustainability-related Disclosures in Canada CSSB Overview Project Listing Documents for Comment Effective Dates Resources CSSB Survey: Assessing the Path Forward for Public Sector Sustainability-related Disclosures in Canada October 30, 2026 Resource, News, Article Have Your Say Help shape the future of public sector sustainability-related disclosures in Canada. Take the survey In January 2026, the International Public Sector Accounting Standards Board (IPSASB) published its inaugural sustainability reporting standard, IPSASB Sustainability Reporting Standards (SRS) 1, Climate-related Disclosures (SRS 1). This standard is designed to help governments and public sector entities report climate-related risks and opportunities clearly and consistently, addressing a gap in sustainability-related disclosure. In 2025, the Canadian Sustainability Standards Board (CSSB) assumed lead responsibility for determining the next steps for sustainability-related disclosure standards for Canada’s public sector. The CSSB has begun planning this work and assessing its implications for Canada. This work will continue in close collaboration with the Public Sector Accounting Standards Board (PSAB). To help inform next steps, the CSSB is seeking input from Canadian public sector organizations and users of public sector sustainability-related information through the “CSSB Survey: Assessing the Path Forward for Public Sector Sustainability-related Disclosures in Canada.” All responses will be kept confidential. For this survey, “sustainability-related disclosure standards” refers to sustainability-related disclosure standards issued by the CSSB or another recognized standard setter. These standards guide organizat",
+        "retrieved_at": "2026-11-29T14:49-05:00"
+      },
+      "comparison": {
+        "finding": "No immediate action",
+        "applicability": "This is a CSSB news item announcing a survey on the path forward for public sector sustainability-related disclosures in Canada, not a change to general GHG measurement or disclosure guidance. It concerns Canadian public sector organizations and users of public sector sustainability information, so it does not establish a concrete disclosure change applicable to a Canadian real estate investment trust such as RioCan.",
+        "explanation": "The source did not establish a concrete change in disclosure guidance to compare.",
+        "review_action": "Verify the source if this item seems substantive.",
+        "evidence_refs": []
+      },
+      "citations_checked": 0,
+      "citations_resolved": 0,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 703,
+          "completion_tokens": 89,
+          "total_tokens": 792,
+          "cost": 0.000168636,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 128,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000168636,
+            "upstream_inference_prompt_cost": 0.000110786,
+            "upstream_inference_completions_cost": 5.785e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    },
+    "H05": {
+      "expected_stage": "Routine",
+      "stage": "Routine",
+      "finding": "No immediate action",
+      "guidance": {
+        "title": "OSC advisory council membership announcement",
+        "publisher": "OSC",
+        "published": "2026-11-23",
+        "stage": "Routine",
+        "url": "https://www.osc.ca/en/news-events/news/osc-announces-new-members-advisory-council-ceo",
+        "change": "",
+        "effective_date": "unknown",
+        "source_sha256": "af7b169ab1c061f3a66edff2362874a3c2f742d6111c3916378a30f6b048a14d",
+        "source_excerpt": "Skip to content Search OSC announces new members of Advisory Council to CEO OSC November 23, 2026 For Immediate Release TORONTO – The Ontario Securities Commission (OSC) today announced five new members of its Advisory Council to the CEO. New members to the Council include: Stephen Poloz, Special Advisor, Osler, Hoskin & Harcourt, & ninth Governor of the Bank of Canada John Ruffolo, Founder & Managing Partner, Maverix Private Equity Sinead Bovell, Futurist and Strategic Foresight Advisor Clint Davis, CEO, Cedar Leaf Capital Paul D. Davis, Partner & Head of Capital Markets & Securities, Mergers & Acquisitions, McMillan LLP The Council provides advice to the CEO of the OSC on emerging issues impacting industry, investors, and Ontario's capital markets. The OSC would like to thank outgoing members Neil Gross, Doug Steiner, Poonam Puri, and Gerry Rocchi for their service and valuable contributions. The mandate of the OSC is to provide protection to investors from unfair, improper or fraudulent practices, to foster fair, efficient and competitive capital markets and confidence in the capital markets, to foster capital formation, and to contribute to the stability of the financial system and the reduction of systemic risk. Investors are urged to check the registration of any persons or company offering an investment opportunity and to review the OSC investor materials available at https://www.osc.ca . – 30 – For Media Inquiries: [email protected] For Investor and Industry Inquiries: 1-877-785-1555 (Toll Free) [email protected] Follow us on X Follow us on LinkedIn Follow us on Bluesky Français",
+        "retrieved_at": "2026-11-29T14:49-05:00"
+      },
+      "comparison": {
+        "finding": "No immediate action",
+        "applicability": "This is a routine OSC news release announcing new members of the Advisory Council to the CEO; it contains no GHG measurement or disclosure guidance change, so it does not concern a Canadian real estate investment trust's environmental reporting.",
+        "explanation": "The source did not establish a concrete change in disclosure guidance to compare.",
+        "review_action": "Verify the source if this item seems substantive.",
+        "evidence_refs": []
+      },
+      "citations_checked": 0,
+      "citations_resolved": 0,
+      "citation_problems": [],
+      "usage": [
+        {
+          "endpoint": "chat",
+          "prompt_tokens": 653,
+          "completion_tokens": 62,
+          "total_tokens": 715,
+          "cost": 0.000168255,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.000168255,
+            "upstream_inference_prompt_cost": 0.000127335,
+            "upstream_inference_completions_cost": 4.092e-05
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        }
+      ]
+    }
+  }
+}
