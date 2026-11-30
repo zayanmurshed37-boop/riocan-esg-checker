@@ -4,18 +4,22 @@ Checks public sources every day, finds what is new, explains why it matters to R
 
 For the ESG tool's day-to-day workflow, read the [ESG operator guide](OPERATE_ESG_CHECKER.md). For tested behavior and limits, read the [ESG acceptance report](testing/ESG_ACCEPTANCE_REPORT.md).
 
-**Team:** _names and student numbers to be added_
+**Team:** Zayan Murshed; second team member and both student numbers to be supplied.
 
 ## Quick start (5 minutes)
 1. Unzip the folder anywhere (e.g. the Desktop).
 2. Install Python 3.11 or newer from https://www.python.org/downloads/ (Windows: tick **"Add Python to PATH"**).
 3. **Windows:** double-click **`run.bat`**. **Mac:** open Terminal in this folder and run `sh run_mac.sh`. The first start installs the packages (1–2 minutes), then the dashboard opens at http://localhost:8501.
-4. Without an API key, use **Sample** mode. In the ESG tab, replay the dated November 29 live screen or paste new guidance wording into **Search RioCan's public disclosures** to find source passages without an AI call.
+4. Without an API key, use **Sample** mode. In **ESG review → Guidance comparison**, replay the dated November 29 live screen or paste new guidance wording into **Search RioCan's public disclosures** to find source passages without an AI call.
 5. Only if you need a fresh Live run, copy `.env.example` to `.env` and add your OpenRouter key after `OPENROUTER_API_KEY=`. Never share or submit `.env`. Live checks use credits and need network access.
 
 In Live mode, **Enter an official guidance URL** lets you check one new CSSB, IFRS/ISSB, OSC or GRESB page or PDF directly. A section heading focuses a multi-update PDF. This avoids running the broader news monitor for a single ESG question.
 
 The ZIP contains RioCan's public source files, the embedding index and a dated saved live ESG screen in `sample_data/`. It does not contain the local `.env` key, local reviewer state or the working copy's `data/last_gap_check.json`.
+
+## Workspace layout
+
+The sidebar opens **ESG review**, **Updates**, **Municipal activity**, **Portfolio**, **Digest**, and **Validation**. ESG review has separate views for **Guidance comparison**, **Climate baseline**, and **Disclosure search**. Use **Compare guidance** to open the evidence and follow-up panels; source text, document hashes and model details are under **Source verification & analysis details**. The dashboard starts in Sample mode, even when a key is configured.
 
 ## What it monitors (sources.json)
 
@@ -45,7 +49,7 @@ Not yet covered (limitations): Burlington council agendas and Ottawa's developme
 
 ## ESG guidance comparison
 
-The ESG tab offers two prepared comparisons: a 2026 GRESB Real Estate Standard update about GHG scope classification, and a CSSB proposal on GHG disclosures. Both are dated, source-linked demonstrations and make no OpenRouter call. It also lets a reviewer select a relevant official update saved by the monitor, including a focused GRESB PDF section. In Live mode, it reads the official HTML or PDF, extracts one concrete disclosure-guidance change, retrieves passages from both RioCan ESG documents, and asks OpenRouter for a screening suggestion with source references. An unchanged live comparison is cached, so repeating it does not call the AI again. A result can be saved as Not reviewed, Needs follow-up, Confirmed action or Dismissed. Review status is stored locally in `data/guidance_reviews.json`.
+The **ESG review** workspace offers two prepared comparisons: a 2026 GRESB Real Estate Standard update about GHG scope classification, and a CSSB proposal on GHG disclosures. Both are dated, source-linked demonstrations and make no OpenRouter call. It also lets a reviewer select a relevant official update saved by the monitor, including a focused GRESB PDF section. In Live mode, it reads the official HTML or PDF, extracts one concrete disclosure-guidance change, retrieves passages from both RioCan ESG documents, and asks OpenRouter for a screening suggestion with source references. An unchanged live comparison is cached, so repeating it does not call the AI again. A result can be saved as Not reviewed, Needs follow-up, Confirmed action or Dismissed. Review status is stored locally in `data/guidance_reviews.json`.
 
 The same tab also has **Search RioCan's public disclosures**. A recipient can paste wording from any new guidance item and get source-linked passages from the ESG Report, Supplement and Annual Report using keyword search. This works without an API key or OpenRouter credits; it does not assign a gap or applicability finding.
 
@@ -103,7 +107,7 @@ Every item shows **Primary/Secondary**, a **reliability** level (High = official
 | C2 — workflow v2, keyword search, k=4 | 147 | 65% | 99% | 0.35 | 67% | 57% | 0.61 |
 | **System as built** (C2 + code rules for permits + code filter before agenda items) | 147 | 69% | 99% | 0.32 | 65% | **79%** | **0.71** |
 
-Alert = score 2 or 3. Full results: `testing/report.md`, `testing/summary.json`, and the dashboard's 🧪 Testing tab. Workflow v1 no longer exists, so its results are for the first 118 records only.
+Alert = score 2 or 3. Full results: `testing/report.md`, `testing/summary.json`, and the dashboard's Validation workspace. Workflow v1 no longer exists, so its results are for the first 118 records only.
 
 **What we learned**
 - **Our approach beats "just ask the LLM"** (F1 0.71 vs 0.41, mean error 0.32 vs 0.71). Asking the LLM alone over-alerts (70% of its alerts were not relevant) and calls routine council items "mildly relevant" (13 of 21 routine agenda items and by-laws scored 1 instead of 0).
@@ -141,7 +145,7 @@ Re-run: double-click `evaluate.bat` (results are cached per record; only new met
 
 To build a clean presentation archive, run `python3 package_demo.py` with Python 3.11+. The resulting ZIP is saved in the parent folder's `output/` directory and excludes `.env`, virtual environments and local reviewer state.
 
-No key or no internet? Choose **Sample (offline, pre-computed)** in the sidebar and click **Run checks now**: the dashboard fills with saved real results, and the Testing tab works too.
+No key or no internet? Choose **Sample (offline, pre-computed)** in the sidebar and click **Run checks now**: the dashboard fills with saved real results, and the Validation workspace works too.
 
 ## Daily use
 | File | What it does |

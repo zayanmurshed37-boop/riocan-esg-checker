@@ -9,7 +9,8 @@ toolbarMode = "viewer"
 
 [theme]
 base = "light"
-primaryColor = "#D6001C"
-backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F4F4F4"
-textColor = "#323232"
+primaryColor = "#BD1935"
+backgroundColor = "#F7F8FA"
+secondaryBackgroundColor = "#EEF1F4"
+textColor = "#182D3D"
+font = "sans serif"

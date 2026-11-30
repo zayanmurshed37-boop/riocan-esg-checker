@@ -108,7 +108,10 @@ def _analyse_news(src, item, offline):
 
 def _analyse_news_inner(src, item, offline):
     from riocan_docs import find_relevant
-    if src["kind"] in ("gc_news", "newswire"):  # official releases: the summary plus the full release
+    if offline:
+        # Saved analyses do not need article text. Keep Sample mode usable without a network.
+        text = item.get("snippet") or ""
+    elif src["kind"] in ("gc_news", "newswire"):  # official releases: the summary plus the full release
         text = item.get("snippet", "") + " " + get_article_text(item["url"], max_chars=4000)
     elif src["kind"] in ("html_list", "ifrs_json", "wp_json"):
         text = item.get("snippet") or get_article_text(item["url"])

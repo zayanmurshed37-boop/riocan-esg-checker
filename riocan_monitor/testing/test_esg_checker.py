@@ -14,12 +14,32 @@ import evidence_audit
 import fetcher
 import gap_checker
 import guidance_checker
+import pipeline
 import riocan_docs
+import storage
 from config import RIOCAN_DOCS
 from riocan_docs import _spreadsheet_passages
 
 
 class EsgCheckerTests(unittest.TestCase):
+    def test_sample_update_replays_news_without_network_or_ai(self):
+        with tempfile.TemporaryDirectory() as directory, \
+             patch.object(storage, "DB_PATH", str(Path(directory) / "monitor.db")), \
+             patch.object(storage, "LAST_RUN", str(Path(directory) / "last_run.json")), \
+             patch("requests.sessions.Session.request", side_effect=AssertionError("Sample mode used the network")) as network, \
+             patch("analyzer._ask_ai", side_effect=AssertionError("Sample mode called AI")) as ask, \
+             patch("embeddings.embed", side_effect=AssertionError("Sample mode embedded text")) as embed:
+            added = pipeline.run_checks(offline=True, log=lambda _: None)
+            items = storage.analysed_items()
+            run = storage.last_run()
+        network.assert_not_called()
+        ask.assert_not_called()
+        embed.assert_not_called()
+        self.assertGreater(added, 0)
+        self.assertTrue(any(item["checker"] == "esg" for item in items))
+        self.assertEqual(0, run["errors"])
+        self.assertEqual("Sample", run["mode"])
+
     def test_supplement_contains_the_previously_missed_disclosures(self):
         supplement = next(doc for doc in RIOCAN_DOCS if doc["id"] == "esg_supplement")
         rows = {(p["sheet"], p["cells"]): p["text"] for p in _spreadsheet_passages(supplement)}

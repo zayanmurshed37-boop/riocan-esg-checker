@@ -25,8 +25,15 @@ The second model saw excerpts, not full official documents. Its own flags were s
 - The current saved 25-case outputs record approximately **US$0.0128** of OpenRouter usage. The current second-audit batches record approximately **US$0.0115**. Earlier prompt-development runs and any retries are additional; these figures are not an account-wide spend total.
 - Source-only preflight, Sample mode, and public-disclosure keyword search use no OpenRouter credits. The acceptance runner saves each completed case and skips unchanged source text/model/prompt combinations on replay.
 - A clean Python 3.12 environment installed the pinned packages, and a fresh ZIP extraction opened the dashboard in Sample mode without a key or local database. The Windows launcher was reviewed for Python-version and install-failure handling, but was not executed on Windows.
-- All **18 focused code tests** passed. The Streamlit Sample startup and direct official-URL form opened without exceptions before packaging.
+- All **19 focused code tests** passed. The additional regression test runs the Sample update pipeline with network requests, AI calls and embeddings blocked. The update button loaded eight saved items with zero source errors in Streamlit AppTest; the prepared GRESB comparison also opened without a network request. Sample analysis now skips article downloads, and the Digest tab displays the current 0–3 relevance scale.
+- The fixed ZIP was extracted into a temporary folder and passed all 19 tests, the Sample update button and prepared GRESB comparison with network access blocked. This repeat used the already installed Python 3.12 dependencies; it was not another fresh dependency installation or a Windows trial. No paid AI comparisons were rerun for this fix.
 
 ## Operating boundary
 
 This release is ready for **local public-data ESG screening**. It is not a RioCan-approved disclosure system, a source of legal advice, or proof that every relevant public disclosure was found. Fresh AI checks require the operator's own OpenRouter key. The bundled RioCan source files are dated; a newer report or supplement requires an explicit index refresh. Use the [operator guide](../OPERATE_ESG_CHECKER.md) for startup, source updates, and result interpretation.
+
+## Workspace UI refresh — November 29, 2026
+
+The dashboard now uses sidebar workspaces instead of a row of tabs. ESG review separates guidance comparison, climate baseline and disclosure search; evidence, suggested follow-up and local review notes have dedicated panels. Updates uses summary metrics, a compact filter bar and shorter queue headings. Portfolio separates regions/properties, tenants and source documents. Model details and source hashes remain available in expandable sections.
+
+All **21 tests** passed: the 19 source/screening regression tests and two offline dashboard workflow tests. The latter exercise all six workspaces, the three ESG views, portfolio views, news search/sorting, no-network Sample updates, public evidence search, saved review notes and the direct-URL form. The redesigned screens were also inspected in a desktop browser. No fresh paid AI calls were needed for the UI work. Windows execution remains untested.

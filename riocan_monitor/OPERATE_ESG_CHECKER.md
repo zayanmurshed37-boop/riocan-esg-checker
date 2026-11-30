@@ -7,7 +7,11 @@ This is a **standalone public-data research screen**. It compares official envir
 1. Unzip the release and open the `riocan_monitor` folder.
 2. Install Python 3.11 or newer. On Windows, tick **Add Python to PATH**.
 3. Windows: double-click `run.bat`. Mac/Linux: run `sh run_mac.sh` in a terminal. The launcher creates a local `.venv`, installs the pinned packages, then opens `http://localhost:8501`.
-4. Select the **ESG Gap Checker** tab. Sample mode is the default and needs no key or OpenRouter credits.
+4. Select the **ESG review** workspace. Sample mode is the default and needs no key or OpenRouter credits.
+
+## Workspace navigation
+
+Use the sidebar to open **ESG review**, **Updates**, **Municipal activity**, **Portfolio**, **Digest**, or **Validation**. ESG review separates **Guidance comparison**, **Climate baseline**, and **Disclosure search**. Comparison results place source evidence beside the suggested follow-up and review record. Expand **Source verification & analysis details** for captured text, model information and document hashes.
 
 ## Use without an API key
 
@@ -18,7 +22,7 @@ This is a **standalone public-data research screen**. It compares official envir
 
 1. Copy `.env.example` to `.env` inside `riocan_monitor`. Add your own `OPENROUTER_API_KEY` there. Never put `.env` in GitHub, a ZIP, or a screenshot.
 2. Restart the dashboard and select **Live** in the sidebar.
-3. In the ESG tab, choose a monitored official update or **Enter an official guidance URL**. The direct URL option accepts CSSB/FRASCanada, IFRS/ISSB, OSC, or GRESB pages and PDFs. Enter a descriptive title and the publication date if known. For a PDF with several updates, enter the exact section heading in the focus field.
+3. In **ESG review → Guidance comparison**, choose a monitored official update or **Enter an official guidance URL**. The direct URL option accepts CSSB/FRASCanada, IFRS/ISSB, OSC, or GRESB pages and PDFs. Enter a descriptive title and the publication date if known. For a PDF with several updates, enter the exact section heading in the focus field.
 4. Click **Compare** once. A substantive fresh item normally uses two OpenRouter chat calls and one embedding call. Unchanged source text, model and prompt settings are cached locally. A routine item normally uses one chat call. Do not rerun the full news monitor or nine-topic baseline merely to check one URL.
 5. Read the **official source**, the captured excerpt, the cited RioCan passages, and the date/model fields before using the suggestion. The document hash expander identifies the bundled RioCan files used. “Review needed” is a question to investigate; “Insufficient evidence” means the supplied public material cannot establish applicability or a conclusion; “Outside current screen” means the item is outside this environmental comparison.
 
