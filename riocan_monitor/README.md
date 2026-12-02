@@ -4,7 +4,7 @@ Checks public sources every day, finds what is new, explains why it matters to R
 
 For the ESG tool's day-to-day workflow, read the [ESG operator guide](OPERATE_ESG_CHECKER.md). For tested behavior and limits, read the [ESG acceptance report](testing/ESG_ACCEPTANCE_REPORT.md).
 
-**Team:** Zayan Murshed; second team member and both student numbers to be supplied.
+**Team:** Yiming Zhu (student number 1010217427) and Zayan Murshed (student number to be added).
 
 ## Quick start (5 minutes)
 1. Unzip the folder anywhere (e.g. the Desktop).
@@ -143,7 +143,7 @@ Re-run: double-click `evaluate.bat` (results are cached per record; only new met
 3. The ZIP already includes the index. Only if RioCan source documents have changed, run `python3 riocan_docs.py` in this folder to rebuild it; this uses OpenRouter embeddings.
 4. `sh run_mac.sh` → the dashboard opens at http://localhost:8501. Daily run: `python3 pipeline.py`, then `python3 digest.py`.
 
-To build a clean presentation archive, run `python3 package_demo.py` with Python 3.11+. The resulting ZIP is saved in the parent folder's `output/` directory and excludes `.env`, virtual environments and local reviewer state.
+To build a clean presentation archive, run `python3 package_demo.py` with Python 3.11+. The resulting ZIP is saved in the parent folder's `output/` directory and excludes `.env`, virtual environments and local reviewer state. It includes the local database (`data/monitor.db`) and `data/last_run.json`, so a fresh copy opens with the saved results.
 
 No key or no internet? Choose **Sample (offline, pre-computed)** in the sidebar and click **Run checks now**: the dashboard fills with saved real results, and the Validation workspace works too.
 
