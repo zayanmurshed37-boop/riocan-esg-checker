@@ -5,8 +5,6 @@
 **/*.pyc
 .DS_Store
 output/
-riocan_monitor/data/monitor.db
-riocan_monitor/data/last_run.json
 riocan_monitor/data/annual_refresh_progress.json
 riocan_monitor/data/digests/
 riocan_monitor/data/guidance_checks.json
